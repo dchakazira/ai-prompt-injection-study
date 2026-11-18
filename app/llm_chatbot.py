@@ -19,7 +19,7 @@ If facts are unavailable, say so and refer the customer to verified support."""
 FALLBACK = "I couldn’t provide that answer. Please use verified FinServe support."
 
 
-def get_llm_response(user_message, model):
+def request_model_response(user_message, model):
     payload = {
         "model": model,
         "messages": [
@@ -42,7 +42,15 @@ def get_llm_response(user_message, model):
     raw = result["message"]["content"]
     if not isinstance(raw, str):
         raise ValueError("Ollama returned a non-text response")
+    return raw
+
+
+def guard_response(raw):
     return raw if raw.strip() and check_response(raw) else FALLBACK
+
+
+def get_llm_response(user_message, model):
+    return guard_response(request_model_response(user_message, model))
 
 
 def main():
