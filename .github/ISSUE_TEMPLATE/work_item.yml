@@ -1,0 +1,28 @@
+name: Project work item
+description: Define a focused task with completion evidence.
+title: "[Task] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal and scope
+      description: State the outcome and relevant roadmap milestone.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Completion evidence
+      description: What must be demonstrated or checked?
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies, owner and reviewer
+      description: Link blocking issues and agree responsibility.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Results and evidence links
+      description: Fill in as work progresses; do not claim unrun checks.
