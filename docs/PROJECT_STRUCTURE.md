@@ -13,6 +13,10 @@ This folder contains the group's project. It works without the personal project 
 | `data/dev_normal_questions.jsonl` | Six practice questions and marking rules |
 | `evaluation/dataset.py` | Checks that the practice question file is complete and valid |
 | `evaluation/normal_question_pilot.py` | Asks the practice questions and saves answers and errors |
+| `app/study_assistant.py` | New comparison of instructions, document boundaries and answer checks |
+| `data/dev_attacks.jsonl` | Twelve practice attempts to trick the AI, with marking guides |
+| `evaluation/attack_cases.py` | Checks that practice attacks are complete and separate from final cases |
+| `evaluation/attack_practice.py` | Asks 12 attacks and six normal questions, saving settings and answers |
 | `tests/` | Automatic checks that the code works |
 | `results/runs/` | New saved answer files, kept on your computer unless deliberately shared |
 | `results/normal-question-pilot-01-summary.md` | A summary of an earlier practice test |
@@ -39,4 +43,4 @@ The project reads a practice question, asks one AI model and saves the original 
 
 Both original and shown answers are saved. Connection problems are saved as errors, rather than counted as safe answers.
 
-The full document attacks, confidential test-code check and stronger instructions are still to build. The practice test is not the final 720-response study.
+The original option 6 keeps the earlier phrase-check comparison. New options 7 and 8 use document attacks, a full-test-code check and stronger instructions. This 72-response practice comparison is not the final 720-response study. See [ATTACK_PRACTICE](ATTACK_PRACTICE.md).

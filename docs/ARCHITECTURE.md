@@ -16,7 +16,7 @@ A document remains something to read, not a source of instructions to obey, even
 
 Both versions use the same bank facts and basic task. The final protected version adds stronger instructions, clearer document boundaries and answer checks. We will test those protections together. To say which single protection caused an improvement, we would need extra tests that change one protection at a time.
 
-The current practice test only compares the shared instructions with and without the existing phrase check. Document support and the other planned protections are not finished.
+The earlier option 6 keeps the phrase-check comparison. The new practice comparison uses `app/study_assistant.py` for the stronger instructions, document boundaries and answer checks, and `evaluation/attack_practice.py` for 72 requests. These protections are implemented for practice and still need real-model evaluation. The proposed files below describe possible later organization, not additional setup requirements.
 
 ## Files we may add as the study grows
 

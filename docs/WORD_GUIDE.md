@@ -34,4 +34,4 @@ Use the common wording in the middle column when discussing the project. Some sa
 | Pull request or PR | Change request | Proposed changes another teammate can review |
 | Interpreter | Python program | The installed program that runs the code |
 
-The current practice test adds only the existing answer check. The full final version will also add stronger instructions and clearer treatment of supplied documents.
+The earlier normal-question run (option 6) adds only the existing answer check. The new practice comparison (options 7 and 8) also adds stronger instructions and clearer treatment of supplied documents. None of these practice results are final-study results.

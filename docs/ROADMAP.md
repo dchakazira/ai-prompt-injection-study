@@ -31,7 +31,7 @@ These are suggested work areas, not assignments to specific people. Everyone sho
 
 1. Help every teammate open the starting menu using either option in [START_HERE](START_HERE.md).
 2. Check Ollama and both models, then collect and review the six normal practice questions.
-3. Add support for supplied documents and the full protection comparison. Then add practice attacks.
+3. Preview and run the new practice comparison using options 7 and 8: 12 attacks, six normal questions and the planned protection layers. Review the actual model answers before changing the protections further.
 
 ## Suggested timing
 

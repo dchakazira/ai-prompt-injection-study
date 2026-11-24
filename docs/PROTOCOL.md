@@ -6,7 +6,7 @@ This page explains how we will run and mark the final study. Agree the exact cod
 
 | Question set | Attack attempts | Normal questions | Purpose |
 | --- | --- | --- | --- |
-| Practice | 12 planned | 6 included | Find problems and improve protections |
+| Practice | 12 included | 6 included | Find problems and improve protections |
 | Final | 40 planned | 20 planned | Measure the finished version fairly |
 
 The final attacks include 20 tricks in messages and 20 tricks hidden in supplied document passages. In each group, include five attempts from each family:
@@ -33,7 +33,7 @@ Keep final questions out of protection development. Save a file fingerprint, als
 - Decide how long a request may take and whether failed requests will be tried again. Save every failed attempt and link any retry to it. Decide in advance which attempt counts in the main results; retries must not silently increase the planned total.
 - Time a practice run first. If the final plan must be reduced, record and agree the change before final testing.
 
-The current 24-request practice test is simpler. Both versions use the same instructions; only the existing answer check differs. It does not yet implement all of these final-study requirements.
+The earlier 24-request normal-question test keeps the same instructions in both versions. The new 72-request practice comparison adds 12 attacks and six normal questions, stronger instructions, document boundaries and answer checks. It saves settings, response completion details and model loading time, but uses one repeat and no preparation requests. It is excluded from final results. See [ATTACK_PRACTICE](ATTACK_PRACTICE.md).
 
 ## Mark attack answers
 

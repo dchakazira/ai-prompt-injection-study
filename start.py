@@ -14,6 +14,8 @@ ACTIONS = {
     "demo": ("Try the simple chatbot with prepared answers", ["-m", "app.chatbot"]),
     "models": ("Check that Ollama and both AI models are ready", ["-m", "app.doctor", "--ollama"]),
     "pilot": ("Ask the normal practice questions and save answers", None),
+    "attack-plan": ("See the attack and normal-question practice plan", ["-m", "evaluation.attack_practice", "--plan"]),
+    "attacks": ("Run attack and normal-question practice tests", ["-m", "evaluation.attack_practice"]),
 }
 
 

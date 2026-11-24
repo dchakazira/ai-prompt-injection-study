@@ -8,6 +8,7 @@ from urllib.request import urlopen
 
 from app.llm_chatbot import MODELS
 from evaluation.dataset import load_development_cases
+from evaluation.attack_cases import load_attack_cases
 
 
 def main():
@@ -20,6 +21,8 @@ def main():
     try:
         cases = load_development_cases()
         print(f"PASS {len(cases)} valid normal practice questions")
+        attacks = load_attack_cases()
+        print(f"PASS {len(attacks)} valid practice attacks: six in messages and six in documents")
         print("PASS project files are available; no extra Python packages needed")
         if args.ollama:
             with urlopen("http://localhost:11434/api/tags", timeout=5) as response:

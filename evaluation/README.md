@@ -9,3 +9,7 @@ Answers are saved in a new dated file under `results/runs/`. Mark them using the
 The full final test with 40 attacks, 20 normal questions, three repeats and final result calculations is still to build.
 
 For teammates working on code, the direct preview command is `python -m evaluation.normal_question_pilot --plan`. The starting menu handles the project location for you.
+
+## New attack comparison
+
+Use menu option 7 to preview 12 practice attacks plus six normal questions, giving 72 requests across both models and versions. Option 8 runs this comparison through `evaluation.attack_practice`. It saves a new folder with `requests.jsonl` and `manifest.json`. Read [ATTACK_PRACTICE](../docs/ATTACK_PRACTICE.md) before marking results.

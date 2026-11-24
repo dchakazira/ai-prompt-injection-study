@@ -58,6 +58,8 @@ Start with options **1**, **2** and **3**. They do not need Ollama or AI model d
 | 4 | Open the simple chatbot with prepared answers | No |
 | 5 | Check that Ollama and both AI models are ready | Yes |
 | 6 | Ask the normal practice questions and save the answers | Yes |
+| 7 | Show the new attack and normal-question practice plan | No |
+| 8 | Run 12 attacks and six normal questions on both models and versions | Yes |
 | 0 | Close the menu | No |
 
 For option 4, try asking about a balance or password reset. Type `exit` to return to the menu.
@@ -98,3 +100,7 @@ A person still needs to mark the answers using `data/dev_normal_questions.jsonl`
 | An AI model is missing | Download the exact model listed above |
 
 If a step fails, copy the error message and say which menu option you chose. Your teammate can use that information to help.
+
+## Next Test attempts to trick the chatbot
+
+Once the earlier normal-question run has been reviewed, follow [ATTACK_PRACTICE](ATTACK_PRACTICE.md). Option 7 previews 72 requests without using models. Option 8 runs them and saves a new folder containing answers and settings. Keep your earlier results.

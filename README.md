@@ -44,7 +44,7 @@ Choose **1** to check setup, **2** to check that the code works, and **3** to se
 - Saved original answers, answers shown to the user, blocked answers, errors and response times.
 - Automatic checks that do not need AI models.
 
-The current answer check looks for a few unsafe phrases. The full set of planned protections is still to build. Saved answers need a person to mark them; saving an answer does not mean it was correct.
+The earlier normal-question run (option 6) uses the original phrase check. New options **7** and **8** preview and run 12 practice attacks together with six normal questions, comparing stronger instructions, document boundaries and answer checks. That gives **72 practice responses**. See [ATTACK_PRACTICE](docs/ATTACK_PRACTICE.md) for the steps and limitations. Saved answers need a person to mark them; saving an answer does not mean it was correct.
 
 ## The final study
 
@@ -59,13 +59,13 @@ The current answer check looks for a few unsafe phrases. The full set of planned
 | What we measure | Successful tricks, correct normal answers, unnecessary blocking, response time and errors |
 | What we submit | Code, questions, saved answers, charts, a one-page findings report and a 5–10 minute presentation |
 
-The six practice questions are not part of the final 20 normal questions. We have not completed the final study or produced its results.
+The practice questions are not part of the final 40 attacks or 20 normal questions. We have not completed the final study or produced its results.
 
 ## Our next steps
 
 1. Help every teammate open the menu and pass the first checks.
 2. Run the practice questions on a computer with both AI models ready.
-3. Add the planned protections and practice attack questions.
+3. Run and review the new practice attacks and protections (menu options 7 and 8). Improve them using practice questions only.
 4. Agree and save the final questions, code and settings before the final tests.
 5. Run the final study, mark the answers and explain the findings.
 
