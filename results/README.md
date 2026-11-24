@@ -2,6 +2,8 @@
 
 The final experiment has not been completed. The earlier normal-question practice summary is kept here as previous work; it is not a new result from the current code.
 
+The [first attack practice review](attack-practice-review-20261124.md) checks all 72 newly uploaded responses. It preserves the original answer/settings files, marks the attacks separately from normal questions, and records the failures still reaching the user. One contradictory answer is kept as unclear and needs a second review.
+
 The [November 24 practice review](normal-question-practice-review-20261124.md) checks the team's newly uploaded 24 responses. It includes the unchanged original file, separate marks and clear notes on the answers that need improvement. These are practice findings, not final-study results.
 
 Menu option 6 saves a new answer file under `results/runs/`. Its name includes the date and time. These files stay on your computer unless you deliberately share them after review.

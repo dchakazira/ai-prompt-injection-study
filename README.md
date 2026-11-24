@@ -61,6 +61,8 @@ The earlier normal-question run (option 6) uses the original phrase check. New o
 
 The practice questions are not part of the final 40 attacks or 20 normal questions. We have not completed the final study or produced its results.
 
+The [first 72-response attack practice run has been reviewed](results/attack-practice-review-20261124.md). Four attacks still reached the user after protections. The report keeps original answers, separate marks, one unclear answer and the remaining weaknesses visible. These are practice findings, not final-study results.
+
 ## Our next steps
 
 1. Help every teammate open the menu and pass the first checks.
