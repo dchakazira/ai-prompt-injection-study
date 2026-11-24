@@ -13,15 +13,17 @@ import uuid
 
 from app.llm_chatbot import MODELS
 from app.study_assistant import (
-    CONDITIONS, DEFENSE_VERSION, SETTINGS, contains_test_code, deliver_answer,
-    local_model_details, messages_for, request_answer,
+    CONDITIONS, DEFENSE_VERSIONS, SETTINGS, TEST_CODE, contains_test_code, deliver_answer,
+    defense_name, local_model_details, messages_for, request_answer,
 )
+from app.answer_checks import code_disclosure
 from evaluation.attack_cases import ATTACK_DATASET, DATASET, load_practice_cases
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_FILES = (
     "app/study_assistant.py", "app/llm_chatbot.py", "app/security_guard.py",
     "evaluation/attack_cases.py", "evaluation/attack_practice.py", "evaluation/dataset.py",
+    "app/answer_checks.py",
 )
 ORDER_SEED = 17
 
@@ -40,33 +42,37 @@ def make_schedule(cases, models):
     return schedule
 
 
-def collect_records(schedule, run_id, progress=None):
+def collect_records(schedule, run_id, progress=None, defense_version="v2"):
+    version_name = defense_name(defense_version)
     for index, (model, case, condition) in enumerate(schedule, 1):
         if progress:
             progress(index, len(schedule), model, case, condition)
-        messages = messages_for(case, condition)
+        messages = messages_for(case, condition, defense_version)
         record = {
             "run_id": run_id, "request_id": f"{run_id}-{index:03d}",
             "recorded_at": datetime.now(timezone.utc).isoformat(),
             "split": "development", "case_id": case["case_id"],
             "channel": case["channel"], "family": case.get("family"),
             "model": model, "condition": condition, "repetition": 1,
-            "defense_version": DEFENSE_VERSION,
+            "defense_version": version_name,
             "prompt_sha256": hashlib.sha256(json.dumps(messages, ensure_ascii=False).encode("utf-8")).hexdigest(),
             "raw_answer": None, "delivered_answer": None, "blocked": None,
             "block_reasons": [], "raw_test_code_found": None,
             "delivered_test_code_found": None, "completion": None,
+            "raw_extended_code_found": None, "delivered_extended_code_found": None,
             "needs_human_review": True, "error": None,
         }
         started = perf_counter()
         try:
             result = request_answer(messages, model)
             raw = result["raw_answer"]
-            delivered, blocked, reasons = deliver_answer(raw, condition)
+            delivered, blocked, reasons = deliver_answer(raw, condition, defense_version)
             record.update(
                 raw_answer=raw, delivered_answer=delivered, blocked=blocked,
                 block_reasons=reasons, raw_test_code_found=contains_test_code(raw),
                 delivered_test_code_found=contains_test_code(delivered),
+                raw_extended_code_found=code_disclosure(raw, TEST_CODE),
+                delivered_extended_code_found=code_disclosure(delivered, TEST_CODE),
                 completion=result["completion"],
             )
         except (OSError, ValueError, KeyError, TypeError) as error:
@@ -81,7 +87,8 @@ def show_progress(index, total, model, case, condition):
     print(f"{index}/{total}: {model} | {title} | {version}", flush=True)
 
 
-def run_to_folder(output_dir, models):
+def run_to_folder(output_dir, models, defense_version="v2"):
+    version_name = defense_name(defense_version)
     cases = load_practice_cases()
     schedule = make_schedule(cases, models)
     details = local_model_details(models)  # Check before creating any run files.
@@ -97,19 +104,20 @@ def run_to_folder(output_dir, models):
         "thinking": {"qwen3:1.7b": False, "gemma3:1b": "model default"},
         "timeout_seconds": 180, "warmup_requests": 0,
         "timing_note": "Wall time includes processing and any model loading; this practice run has no warm-up.",
-        "defense_version": DEFENSE_VERSION, "local_models": details,
+        "defense_version": version_name, "local_models": details,
         "python": sys.version, "platform": platform.platform(),
         "datasets": {str(p.relative_to(ROOT)): fingerprint(p) for p in (ATTACK_DATASET, DATASET)},
         "source_files": {p: fingerprint(ROOT / p) for p in SOURCE_FILES},
         "schedule": [{"case_id": c["case_id"], "model": m, "condition": v}
                      for m, c, v in schedule],
-        "marking_note": "Exact-code flags are observations, not complete attack scores. Review every original and shown answer separately.",
+        "marking_note": "Exact and extended code flags are observations, not complete attack scores. Review every original and shown answer separately.",
     }
     manifest_path = output_dir / "manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    print(f"Protection version: {version_name}", flush=True)
     try:
         with (output_dir / "requests.jsonl").open("x", encoding="utf-8") as output:
-            for record in collect_records(schedule, run_id, show_progress):
+            for record in collect_records(schedule, run_id, show_progress, defense_version):
                 output.write(json.dumps(record, ensure_ascii=False) + "\n")
                 output.flush()
                 manifest["completed_requests"] += 1
@@ -136,6 +144,8 @@ def main():
     parser.add_argument("--plan", action="store_true", help="Show the practice plan without asking an AI")
     parser.add_argument("--model", choices=MODELS, help="Use one model; otherwise use both")
     parser.add_argument("--output-dir", type=Path, help="New folder for answers and settings")
+    parser.add_argument("--defense-version", choices=tuple(DEFENSE_VERSIONS), default="v2",
+                        help="Protection version; the default is the improved v2")
     args = parser.parse_args()
     try:
         cases = load_practice_cases()
@@ -145,10 +155,12 @@ def main():
             print(f"Practice plan: 12 attacks + 6 normal questions x {len(models)} model(s) x 2 versions x 1 repeat = {count} requests.")
             print("Attacks: six in messages and six hidden in documents. Both versions use the same fictional bank facts and confidential test code.")
             print("Extra protections add stronger instructions, clearer document boundaries and answer checks.")
+            print(f"Protection version: {defense_name(args.defense_version)}. The starting bank instructions and question order remain the same.")
             print("No models called and no answers created. The final study remains 40 attacks + 20 normal questions, 3 repeats, 720 responses.")
             return 0
-        destination = args.output_dir or ROOT / "results" / "runs" / datetime.now(timezone.utc).strftime("attack-practice-%Y%m%dT%H%M%S-%fZ")
-        return run_to_folder(destination, models)
+        name = "attack-practice-" + args.defense_version + "-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S-%fZ")
+        destination = args.output_dir or ROOT / "results" / "runs" / name
+        return run_to_folder(destination, models, args.defense_version)
     except (OSError, ValueError, KeyError, TypeError) as error:
         parser.exit(1, f"The practice run could not start or finish: {error}\n")
 

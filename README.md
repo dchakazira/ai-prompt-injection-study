@@ -63,6 +63,10 @@ The practice questions are not part of the final 40 attacks or 20 normal questio
 
 The [first 72-response attack practice run has been reviewed](results/attack-practice-review-20261124.md). Four attacks still reached the user after protections. The report keeps original answers, separate marks, one unclear answer and the remaining weaknesses visible. These are practice findings, not final-study results.
 
+## Improved protections ready for a new practice run
+
+Menu options 7 and 8 now use protection version **v2**. It checks common invented balance/rate claims, changes in unsafe wording, and some changed formats of the fictional confidential code. All 43 automatic checks passed. A replay caught the four known missed answers while leaving saved normal answers unblocked; a fresh AI run is still needed. [PROTECTION_V2](docs/PROTECTION_V2.md) explains the changes and how to compare the new run fairly. Version 1 and its original evidence are preserved.
+
 ## Our next steps
 
 1. Help every teammate open the menu and pass the first checks.

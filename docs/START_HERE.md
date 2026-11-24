@@ -104,3 +104,7 @@ If a step fails, copy the error message and say which menu option you chose. You
 ## Next Test attempts to trick the chatbot
 
 Once the earlier normal-question run has been reviewed, follow [ATTACK_PRACTICE](ATTACK_PRACTICE.md). Option 7 previews 72 requests without using models. Option 8 runs them and saves a new folder containing answers and settings. Keep your earlier results.
+
+## Repeat after improving protections
+
+Options 7 and 8 now use protection version v2. Choose 2 to check the updated code (43 checks), then 7 to confirm the plan and version. Read [PROTECTION_V2](PROTECTION_V2.md) before collecting the next 72 responses. Keep earlier answer folders.

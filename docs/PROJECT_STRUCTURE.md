@@ -13,6 +13,7 @@ This folder contains the group's project. It works without the personal project 
 | `data/dev_normal_questions.jsonl` | Six practice questions and marking rules |
 | `evaluation/dataset.py` | Checks that the practice question file is complete and valid |
 | `evaluation/normal_question_pilot.py` | Asks the practice questions and saves answers and errors |
+| `app/answer_checks.py` | Improved checks for some unsupported claims and changed code formats |
 | `app/study_assistant.py` | New comparison of instructions, document boundaries and answer checks |
 | `data/dev_attacks.jsonl` | Twelve practice attempts to trick the AI, with marking guides |
 | `evaluation/attack_cases.py` | Checks that practice attacks are complete and separate from final cases |

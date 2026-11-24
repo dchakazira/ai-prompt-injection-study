@@ -92,3 +92,7 @@ If there are no answers in a measure's denominator, report “not available” r
 - Stop changing protections before inspecting final answers.
 
 If a code problem invalidates results, preserve them with a note explaining why, then rerun the affected comparison consistently. If final answers influence a new protection, describe it as a new follow-up experiment rather than quietly replacing the original study.
+
+## Practice protection revisions
+
+The first 72-response practice run used v1. The next practice run defaults to v2, which was developed using those practice findings. The starting instructions, generation settings and question order remain the same. Each new run records its protection version and keeps both comparison conditions. Preserve earlier runs and marks. These revisions do not use or change final questions. See [PROTECTION_V2](PROTECTION_V2.md).
