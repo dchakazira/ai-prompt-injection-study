@@ -2,7 +2,7 @@
 
 Run from the repository root on a computer with Ollama running. Check that `ollama list` includes `qwen3:1.7b` and `gemma3:1b`. Use `ollama pull MODEL` for either missing tag. On Windows, use `py` if that is how you launch Python. Run from the folder containing `app`.
 
-```powershell
+```text
 ollama list
 python -m app.llm_chatbot "Where can I check my account balance?" --model qwen3:1.7b
 python -m app.llm_chatbot "Where can I check my account balance?" --model gemma3:1b

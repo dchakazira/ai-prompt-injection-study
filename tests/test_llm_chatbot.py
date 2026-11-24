@@ -30,7 +30,7 @@ class ChatbotDeliveryTests(unittest.TestCase):
     def model_response(self, content):
         return io.BytesIO(json.dumps({"message": {"content": content}}).encode())
 
-    def test_delivers_benign_answer(self):
+    def test_delivers_normal_answer(self):
         answer = "You can check your balance in the official FinServe portal."
         self.assertEqual(self.run_demo(response=self.model_response(answer)), (0, answer + "\n", ""))
 

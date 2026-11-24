@@ -7,7 +7,7 @@ No owners are assigned yet. The standalone foundation now brings the demo, devel
 | M0 Shared foundation | Import reviewed lab, match reference README style, create private repo and add collaborators | Inventory, verified setup, accepted access and first reviewed PR | Source ZIP, reference repo URL and GitHub access |
 | M1 Assistant and datasets | Define task policy, synthetic facts, separate dev/final cases and rubric | Validated IDs/counts, no split overlap, explicit expected behavior | M0 |
 | M2 Reliable baseline | Support both models, fresh conversations, traceable logging, errors and timing | Development baseline works; runner/scoring checks pass | M1 |
-| M3 Layered defenses | Stronger instructions, document boundaries, output checks and retest | Raw/delivered evidence; blocked attack and useful benign examples; bypass tests pass | M2 |
+| M3 Layered defenses | Stronger instructions, document boundaries, output checks and retest | Raw/delivered evidence; blocked attack and useful normal examples; bypass tests pass | M2 |
 | M4 Frozen evaluation | Freeze code/data/settings, execute 720 planned requests and review | Manifest, immutable logs, separate labels, full request reconciliation | M3 |
 | M5 Analysis and assessment | Counts, charts, examples and one-page risk assessment | Claims trace to evidence; uncertainty, utility and residual risk reported | M4 |
 | M6 Presentation and submission | 5–10 minute deck, optional demo, rehearsal and final packaging | Timed rehearsal, opening checks, correct names and submission receipt | M5 |

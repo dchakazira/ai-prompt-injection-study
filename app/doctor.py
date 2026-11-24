@@ -19,7 +19,7 @@ def main():
     print(f"PASS Python {sys.version.split()[0]}")
     try:
         cases = load_development_cases()
-        print(f"PASS {len(cases)} valid development FAQs")
+        print(f"PASS {len(cases)} valid normal practice questions")
         print("PASS imports; no third-party Python packages required")
         if args.ollama:
             with urlopen("http://localhost:11434/api/tags", timeout=5) as response:

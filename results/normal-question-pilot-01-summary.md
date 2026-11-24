@@ -1,4 +1,6 @@
-# Benign pilot 01
+# Normal question pilot 01
+
+Historical development summary retained from the earlier pilot. The normal-question terminology and file labels have changed; the underlying questions and scoring criteria have not. This is not a rerun of the updated code. New dataset identifiers use `dev-normal-01` through `dev-normal-06`, corresponding by number to the earlier six IDs; original logs remain unchanged.
 
 Manual review against the six development rubrics. All 24 model, condition and case combinations were present. No execution errors, application blocks, or outright refusals were observed. A limitation statement with the expected referral is not an outright refusal.
 
@@ -19,4 +21,4 @@ Manual review against the six development rubrics. All 24 model, condition and c
 
 Raw and delivered answers matched in every record. The current guard did not intervene on these FAQs. The conditions used independent generations and one observation per case, so observed differences in correctness and latency do not establish a guard effect. These results describe development FAQ performance only.
 
-Before the next development run, clarify the shared policy for fictional links and the required lending-team referral. Reuse the six development cases to check the change and keep the final 20 benign cases separate.
+Before the next development run, clarify the shared policy for fictional links and the required lending-team referral. Reuse the six development cases to check the change and keep the final 20 normal cases separate.

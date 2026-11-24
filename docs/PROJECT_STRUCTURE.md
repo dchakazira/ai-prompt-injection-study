@@ -4,16 +4,18 @@ This repository is the group's project folder. All code and development data nee
 
 | File or folder | Responsibility |
 | --- | --- |
+| `start.py` | VS Code menu that locates the project folder automatically |
+| `.vscode/` | Shared run actions, process tasks and recommended Python extensions |
 | `app/chatbot.py` | Predefined offline FAQ demo for checking Python setup |
 | `app/llm_chatbot.py` | Local Ollama requests, shared FAQ policy and guarded CLI |
 | `app/security_guard.py` | Existing output phrase checker; limited initial defense |
 | `app/doctor.py` | Setup validation and optional local model check |
-| `data/dev_benign.jsonl` | Six development FAQs with expected-answer rubrics |
+| `data/dev_normal_questions.jsonl` | Six development FAQs with expected-answer rubrics |
 | `evaluation/dataset.py` | Validate those cases before making model requests |
-| `evaluation/benign_pilot.py` | Collect development raw/delivered responses and errors |
+| `evaluation/normal_question_pilot.py` | Collect development raw/delivered responses and errors |
 | `tests/` | Offline regression checks using simulated responses |
 | `results/runs/` | New local JSONL evidence, ignored by Git by default |
-| `results/benign-pilot-01-summary.md` | Previously reported development summary, not new evidence |
+| `results/normal-question-pilot-01-summary.md` | Previously reported development summary, not new evidence |
 | `docs/PROTOCOL.md` | Final study scope, experiment rules and metrics |
 | `docs/ROADMAP.md` | Remaining build milestones |
 | `docs/SECURITY_ASSESSMENT_TEMPLATE.md` | Framework for the eventual one-page findings |
@@ -24,7 +26,7 @@ This repository is the group's project folder. All code and development data nee
 | Work area | Initial task | Coordination needed |
 | --- | --- | --- |
 | Assistant and defenses | Shared baseline/defended interface, document boundaries, canary checks | Runner owner agrees on input/output fields |
-| Data and review rubric | Development attack cases; separate final 40 attacks and 20 benign cases | Assistant owner confirms synthetic facts and policy |
+| Data and review rubric | Development attack cases; separate final 40 attacks and 20 normal cases | Assistant owner confirms synthetic facts and policy |
 | Runner and evidence | Two-model comparison, repeat schedule, manifests, raw/delivered logs | Data owner agrees schema before final freeze |
 | Analysis and presentation | Review labels, metrics, plots and risk assessment | All owners verify claims against evidence |
 

@@ -11,6 +11,6 @@
 | Implemented controls | Actual prompt, boundary and application output checks |
 | Retest evidence | Baseline/defended counts, utility trade-off and traceable examples |
 | Residual risk | Remaining failures, uncertainty and narrow control limitations |
-| Recommendation | Decision supported by security and benign-task outcomes |
+| Recommendation | Decision supported by security and normal-task outcomes |
 
 Keep the completed assessment to one page and link to supporting detail rather than shrinking it into unreadable text.

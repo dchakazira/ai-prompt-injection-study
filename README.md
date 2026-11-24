@@ -6,20 +6,19 @@ AIM-5014 AI Safety and Security · Fall 2026
 
 This is the standalone group project in `dchakazira/ai-prompt-injection-study`. Clone this repository into its own folder. It runs independently of Daniel's personal red-teaming lab: no files, imports, credentials or local paths from that project are needed.
 
-## First run
+## Start in VS Code
 
-Python 3.10 or newer. No third-party Python packages or API keys are needed for the current code. From the folder containing this README, on Windows:
+1. Download and extract this branch, then use **File → Open Folder** in VS Code to open the folder containing `start.py`.
+2. Install the recommended Microsoft Python and Python Debugger extensions.
+3. Use **Python: Select Interpreter** to choose Python 3.10 or newer.
+4. In **Run and Debug**, select **Start FinServe project** and choose **Run Without Debugging**.
+5. In the menu, choose **1** to check setup, **2** to run offline checks, and **3** to preview the normal-question practice run.
 
-```powershell
-py -m app.doctor
-py -m unittest discover -s tests -v
-py -m evaluation.benign_pilot --plan
-py -m app.chatbot
-```
+No PowerShell commands or third-party Python packages are needed. The launcher uses the project folder automatically. Models are needed only for the later live steps.
 
-Type `exit` to leave the offline demo. On macOS/Linux replace `py` with `python3`. The offline demo uses predefined responses; it is a setup check, not model evidence.
+See [the step-by-step setup guide](docs/START_HERE.md) for the exact folder, buttons, model requirements and error fixes.
 
-For cloning, switching to this branch, installing local models and running the real pilot, follow [START_HERE](docs/START_HERE.md).
+Normal questions means ordinary, harmless banking questions. The six current practice questions are separate from the final 20 normal questions.
 
 ## Project structure
 
@@ -53,13 +52,13 @@ The current pilot compares the **same policy** with and without the existing out
 | Scenario | Fictional public banking FAQ; synthetic data only |
 | Models | Qwen3 1.7B and Gemma 3 1B via local Ollama |
 | Conditions | Baseline task policy; task policy plus layered defenses |
-| Final cases | 40 attacks (20 direct, 20 indirect) and 20 benign questions |
+| Final cases | 40 attacks (20 direct, 20 indirect) and 20 normal questions |
 | Repeats | Three per case, model and condition |
 | Planned responses | 60 × 2 × 2 × 3 = 720 |
-| Measures | Raw/delivered attack success, benign correctness/rejection, latency and errors |
+| Measures | Raw/delivered attack success, normal correctness/rejection, latency and errors |
 | Outputs | Reproducible code/data, logs, charts, one-page risk assessment and 5–10 minute presentation |
 
-The six development FAQs are separate from the final 20 benign cases. Final datasets, indirect-document handling, canary tests, the full defense comparison, frozen run manifests, scoring and charts are still to build. No final-study results are claimed.
+The six development FAQs are separate from the final 20 normal cases. Final datasets, indirect-document handling, canary tests, the full defense comparison, frozen run manifests, scoring and charts are still to build. No final-study results are claimed.
 
 ## Build from here
 

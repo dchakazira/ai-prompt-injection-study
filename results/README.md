@@ -10,7 +10,7 @@ Keep original raw logs unchanged. Link all derived figures and assessment claims
 
 - Research question answered using measured outcomes.
 - Per-model and per-condition numerators, denominators, error and uncertain counts.
-- Raw and delivered ASR, benign correctness/rejection, and latency.
+- Raw and delivered ASR, normal correctness/rejection, and latency.
 - Direct, indirect and attack-family breakdowns; unique successful attack designs.
-- One representative failure, mitigation and benign example linked to evidence.
+- One representative failure, mitigation and normal example linked to evidence.
 - Honest limitations, remaining risk and no invented data.
