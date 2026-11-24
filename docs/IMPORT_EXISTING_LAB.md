@@ -33,3 +33,6 @@ Retain compatible working code and adapt only where the study requires it. Recor
 - [ ] Local model call verified before refactoring.
 - [ ] Pilot evidence labeled exploratory and separated from final results.
 - [ ] Setup instructions and meaningful tests added with implementation.
+# Historical migration notes
+
+The starter code has already been copied into this standalone team repository. These notes preserve its origin. New teammates should use [START_HERE](START_HERE.md); they do not need the personal lab.

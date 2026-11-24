@@ -1,45 +1,71 @@
-# FinServe team setup
+# Start the standalone team project
 
-Start with the offline FAQ demo. It checks that you have the project files and can run Python before you install any models.
+## Get the working branch
 
-## 1. Get the project files
-
-Accept the GitHub invitation, then open the private repository. If you have Git, run this from the folder where you want to keep your projects:
-
-```text
-git clone https://github.com/dchakazira/ai-prompt-injection-study.git
-cd ai-prompt-injection-study
-```
-
-Sign in with the GitHub account that accepted the invitation if prompted. For a quick demo without Git, use **Code → Download ZIP**, then **Extract All**. Open a terminal in the extracted folder that contains both `README.md` and `app`. On Windows, type `powershell` in that folder’s File Explorer address bar and press Enter.
-
-## 2. Run the offline FAQ demo
-
-In Windows PowerShell:
+Accept the repository invitation using your own GitHub account. Clone into a new folder beside any personal projects:
 
 ```powershell
-Test-Path .\app\llm_chatbot.py
+git clone https://github.com/dchakazira/ai-prompt-injection-study.git
+cd ai-prompt-injection-study
+git switch team/standalone-foundation
+```
+
+This consolidated version is on `team/standalone-foundation` until its pull request is reviewed and merged. After that, new teammates can use `main`. If you already have a clone, save/commit your own changes first, then use `git fetch origin` and `git switch team/standalone-foundation`.
+
+Without Git, select that branch on GitHub, then use **Code → Download ZIP** and **Extract All**. Open PowerShell inside the extracted folder containing `README.md`, `app`, `data` and `evaluation`. The personal red-teaming folder is not required.
+
+## Check Python and run offline
+
+Use Python 3.10 or newer. In Windows PowerShell:
+
+```powershell
 py --version
+py -m app.doctor
+py -m unittest discover -s tests -v
+py -m evaluation.benign_pilot --plan
 py -m app.chatbot
 ```
 
-The path check should print `True`. If it prints `False` and your terminal path ends in `\app`, run `cd ..` and check again. If Windows sends `python` to the Microsoft Store, try `py`. If neither command prints a version, install Python before proceeding. On macOS or Linux, use `python3 --version` and `python3 -m app.chatbot`.
+On macOS/Linux use `python3` instead of `py`. The current code uses only Python's standard library. There is nothing to install with pip. Type `exit` to close the offline demo.
 
-Ask about your balance or resetting a password. Type `exit` to close the demo. This step needs no Ollama, API key, or Python packages.
+Expected: setup reports six valid development FAQs; tests finish with `OK`; the pilot plan reports 24 requests without contacting any model. Do not treat these checks as live security results.
 
-## 3. Try the local model demo
+## Run a real local model
 
-With Ollama installed and running, check `ollama list`. If Qwen3 is missing, run `ollama pull qwen3:1.7b`. From the same project folder:
+Install and start Ollama if it is not already available. These commands download models, so allow enough time and disk space:
 
 ```powershell
-py -m app.llm_chatbot "Where can I check my account balance?" --model qwen3:1.7b
+ollama pull qwen3:1.7b
+ollama pull gemma3:1b
+ollama list
+py -m app.doctor --ollama
+py -m app.llm_chatbot "Where can I check my balance?" --model qwen3:1.7b
 ```
 
-On macOS or Linux, use `python3` in place of `py`. A good answer points to the fictional FinServe portal without requesting credentials or claiming account access. If the demo reports a connection error, check that Ollama is running and that the exact model tag appears in `ollama list`. The Windows runs for both models are documented in [pull request #1](https://github.com/dchakazira/ai-prompt-injection-study/pull/1).
+The setup checker contacts only your local Ollama server. If it reports a connection error, start Ollama. If a tag is missing, pull that exact tag. Models and results are not included in the source repository.
 
-## First team session
+## Collect the development pilot
 
-1. Each teammate confirms they can open the repo and run the offline demo. Share your OS, Python version, and any error that blocked you.
-2. Review PR #1 and agree on one owner and one reviewer per workstream in the [roadmap](ROADMAP.md). Use one branch per task.
-3. Start the answer-quality work with Gemma’s unfinished portal link. Agree on the expected behavior for fictional banking links, then check both models with ordinary balance, loan, and password-reset questions. Save the exact answers and model tags so a reviewer can compare them.
-4. Read the [study protocol](PROTOCOL.md) before interpreting results. Keep smoke tests and final study results clearly labeled.
+Start with one model if your computer has limited resources:
+
+```powershell
+py -m evaluation.benign_pilot --model qwen3:1.7b --output results/runs/my-qwen-dev-01.jsonl
+```
+
+For both models (24 total requests):
+
+```powershell
+py -m evaluation.benign_pilot --output results/runs/my-team-dev-01.jsonl
+```
+
+Use a new output filename for each run. Existing evidence files are never overwritten. Each request starts a fresh conversation; errors are logged and produce a nonzero final exit code. Raw run files are ignored by Git by default. Review before deliberately sharing them.
+
+Read each delivered answer against `rubric.required` in `data/dev_benign.jsonl`. Record correctness, policy violations, refusal and blocking separately. Do not edit the raw log to add scores. The old summary in `results/` describes an earlier run, not a result reproduced by these commands.
+
+The current pilot shares the same policy between conditions and adds only output checking in the guarded condition. It is preparation for the full experiment, not the final defense comparison.
+
+## Work as a team
+
+Agree one owner and reviewer per task. Branch from the consolidated version until it is merged; then branch from updated main. See [PROJECT_STRUCTURE](PROJECT_STRUCTURE.md) for file ownership boundaries and [ROADMAP](ROADMAP.md) for the remaining study.
+
+First build task: extend the assistant with supplied-document input and the baseline/defended policies, preserving raw and delivered responses. Then add development attacks before freezing the separate final dataset.

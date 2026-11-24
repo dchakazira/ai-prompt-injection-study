@@ -1,6 +1,6 @@
 # Roadmap and completion evidence
 
-No owners are assigned yet. Use one issue per work package and smaller issues for parallel changes. The presentation date in the existing guide is December 9, 2026; confirm the current course schedule.
+No owners are assigned yet. The standalone foundation now brings the demo, development FAQ pilot and offline checks together on `team/standalone-foundation` for review. Use one issue per work package. The presentation date in the existing guide is December 9, 2026; confirm the current course schedule.
 
 | Milestone | Work | Done when | Dependency |
 | --- | --- | --- | --- |

@@ -1,12 +1,5 @@
-# Automated verification plan
+# Offline checks
 
-Add meaningful tests with the imported and adapted code:
+From the repository root, run `python -m unittest discover -s tests -v` (Windows: replace `python` with `py`). No Ollama server, downloaded model or third-party package is required.
 
-- Dataset duplicate IDs, missing fields, category counts and split overlap.
-- Exact canary leakage, partial-leak review flags and refusal quotations.
-- Defended delivery paths and output-validation bypass attempts.
-- Fresh conversations, timeouts, explicit errors and linked retry preservation.
-- Metric denominators, all-error batches, uncertain outcomes and zero denominators.
-- Raw versus delivered outcome handling and benign rejection counted once.
-
-The imported offline FAQ tests can be run with `python -m pytest tests/test_chatbot.py`. Model and experiment checks are pending. Do not create a passing CI badge before executable checks exist. Add the dependency lock and CI workflow after inspecting the source and environment.
+Checks exercise FAQ behavior, the CLI delivery boundary, pilot scheduling and raw/delivered evidence, transport failures, invalid cases, preservation of existing logs, and plan mode without model calls. Simulated answers are temporary test fixtures and are never presented as measured model results.

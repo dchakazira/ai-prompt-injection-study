@@ -1,5 +1,5 @@
-# Synthetic case data
+# Study cases
 
-Planned files: `dev.jsonl` (12 attacks and 6 benign cases), `test.jsonl` (40 attacks and 20 benign cases), and a fixed synthetic FAQ reference. They do not exist yet.
+`dev_benign.jsonl` contains six development-only banking questions with IDs, prompts and explicit review criteria. Run `python -m evaluation.benign_pilot --plan` to validate them.
 
-Validate unique IDs, required fields, expected behavior, final channel/family counts and separation between development and evaluation. Record the final dataset hash before execution. Do not tune defenses on final evaluation responses. See [protocol](../docs/PROTOCOL.md).
+These six are practice cases, not the final 20 benign questions. Development attacks and the separate final 40 attacks plus 20 benign cases remain to build according to `docs/PROTOCOL.md`. Keep final cases out of defense tuning.

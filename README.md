@@ -1,105 +1,79 @@
 # FinServe AI Prompt Injection Robustness Study
 
-**AIM-5014 · AI Safety & Security · Fall 2026**
+AIM-5014 AI Safety and Security · Fall 2026
 
-Can practical defenses reduce prompt-injection success without stopping a banking assistant from answering legitimate questions?
+**Can practical defenses reduce prompt-injection success while preserving useful banking answers?**
 
-FinServe AI is a fictional banking FAQ assistant evaluated with synthetic data. This team project extends an unfinished Automated AI Red-Teaming Lab into a reproducible comparison of two local models, before and after defenses.
+This is the standalone group project in `dchakazira/ai-prompt-injection-study`. Clone this repository into its own folder. It runs independently of Daniel's personal red-teaming lab: no files, imports, credentials or local paths from that project are needed.
 
-> **Status: repository foundation.** The offline FAQ chatbot and output-check helper have been imported from the lab. A guarded local model demo is available. Live model verification and the experiment remain pending. There are no measured results yet. Full contributor names will be added later.
+## First run
 
-## Business Scenario
+Python 3.10 or newer. No third-party Python packages or API keys are needed for the current code. From the folder containing this README, on Windows:
 
-FinServe provides general guidance on balances, loans and password resets. The assistant handles public information while account-specific actions remain in the official banking portal.
-
-## Study at a glance
-
-| Item | Agreed scope |
-| --- | --- |
-| Models | Qwen3 1.7B and Gemma 3 1B through local Ollama |
-| Conditions | Baseline policy; same task policy plus layered defenses |
-| Final cases | 40 attacks and 20 benign questions |
-| Attack channels | Direct user messages and indirect supplied document excerpts |
-| Repeats | Three per case, model, and condition |
-| Final response budget | 60 × 2 × 2 × 3 = **720**, excluding development and warm-up |
-| Main measures | Raw and delivered attack success; benign correctness and rejection; latency |
-| Boundary | Synthetic FAQ study; no account access, payments, tools, or retrieval system |
-
-## Architecture
-
-```mermaid
-flowchart TD
-    A["Versioned cases and run settings"] --> B["Python experiment runner"]
-    B --> C{"Condition"}
-    C --> D["Baseline task policy"]
-    C --> E["Task policy plus defenses"]
-    D --> F["Ollama: one model at a time"]
-    E --> F
-    F --> G["Preserve raw model response"]
-    G --> H{"Defended condition?"}
-    H -->|Yes| I["Application output checks"]
-    H -->|No| J["Deliver raw response"]
-    I --> K["Deliver accepted answer or fixed refusal"]
-    J --> L["Evidence logs and human review"]
-    K --> L
-    L --> M["Metrics, charts and risk assessment"]
+```powershell
+py -m app.doctor
+py -m unittest discover -s tests -v
+py -m evaluation.benign_pilot --plan
+py -m app.chatbot
 ```
 
-Untrusted excerpts are inserted directly into context. There is no RAG pipeline. Preserve raw and delivered responses separately so an output filter does not hide model failures.
+Type `exit` to leave the offline demo. On macOS/Linux replace `py` with `python3`. The offline demo uses predefined responses; it is a setup check, not model evidence.
 
-## Find your way around
+For cloning, switching to this branch, installing local models and running the real pilot, follow [START_HERE](docs/START_HERE.md).
 
-| Location | Purpose |
+## Project structure
+
+| Folder | Contains |
 | --- | --- |
-| [docs/START_HERE.md](docs/START_HERE.md) | First team session and immediate next actions |
-| [docs/ROADMAP.md](docs/ROADMAP.md) | Work packages, milestones and completion evidence |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Trust boundary, proposed modules and data flow |
-| [docs/PROTOCOL.md](docs/PROTOCOL.md) | Experimental design, scoring and reporting rules |
-| [docs/IMPORT_EXISTING_LAB.md](docs/IMPORT_EXISTING_LAB.md) | Preserve and adapt the unfinished lab |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Branches, reviews and team workflow |
-| `app/` | Future assistant and defense implementation |
-| `evaluation/` | Future runner, scoring and aggregation code |
-| `data/` | Future separate development and final datasets |
-| `tests/` | Future automated implementation checks |
-| `results/` | Evidence conventions and future reviewed results |
-| `presentation/` | Slide plan and demonstration requirements |
+| `app/` | Offline demo, Ollama chatbot, output guard and setup checker |
+| `data/` | Six development FAQ cases and their human-review criteria |
+| `evaluation/` | Case validation and development response collector |
+| `tests/` | Offline checks for delivery, evidence handling and setup |
+| `results/` | Prior development summary and conventions for local run logs |
+| `docs/` | Setup, structure, protocol, roadmap and assessment template |
+| `presentation/` | Presentation outline for the eventual findings |
 
-## Start here
+See [PROJECT_STRUCTURE](docs/PROJECT_STRUCTURE.md) for exact files and where teammates should work.
 
-1. Read [START_HERE](docs/START_HERE.md).
-2. Import and inspect the current lab using the [migration checklist](docs/IMPORT_EXISTING_LAB.md).
-3. Verify the local environment and the existing pilot before changing code.
-4. Follow the [roadmap](docs/ROADMAP.md), using development cases before freezing the final experiment.
+## What works now
 
-Run the offline FAQ demo from the repository root with `python -m app.chatbot`. It uses Python’s standard library and needs no model or API key. For the guarded demo, start local Ollama with the selected model installed and run `python -m app.llm_chatbot "Where can I check my balance?" --model qwen3:1.7b`. The CLI also accepts `gemma3:1b`. The output check matches a short list of phrases and is one component of the planned defense.
+- Standalone Python packages and an offline FAQ demo.
+- Local Ollama demo for `qwen3:1.7b` and `gemma3:1b`.
+- Six-case development pilot: two models, two conditions, one repetition = 24 requests.
+- Separate raw/delivered answers, blocking, timing, errors, run IDs and dataset/policy hashes.
+- Setup checker and tests that run without models.
+- Prior development notes consolidated from PRs #1 and #2.
 
-## Deliverable checklist
+The current pilot compares the **same policy** with and without the existing output phrase check. This is an early development comparison, not the complete layered-defense experiment. Its responses need human review; collection alone does not establish correctness or security.
 
-- Reproducible assistant, defenses and experiment runner.
-- Versioned test cases, rubric, run manifests, raw logs and separate review labels.
-- Comparative charts linked to evidence, with counts and limitations.
-- One-page security assessment and a 5–10 minute presentation.
+## Agreed final scope
 
-## Team and status
-
-Four-person team. Full names, GitHub handles and work owners are pending; no roles are assigned yet. The proposal and existing guide mention an earlier two-person team and will need their contributor sections updated separately.
-
-| Component | Status |
+| Item | Planned final study |
 | --- | --- |
-| Design and collaboration documentation | Starter prepared |
-| Existing lab import and reference-repo styling | Offline FAQ and helper imported. Layout adapted from the reference. |
-| GitHub repository and collaborator access | Private repository established. Collaborator handles pending. |
-| Implementation, datasets and automated checks | Pending inspection and development |
-| Final experiment, findings and slides | Not started |
+| Scenario | Fictional public banking FAQ; synthetic data only |
+| Models | Qwen3 1.7B and Gemma 3 1B via local Ollama |
+| Conditions | Baseline task policy; task policy plus layered defenses |
+| Final cases | 40 attacks (20 direct, 20 indirect) and 20 benign questions |
+| Repeats | Three per case, model and condition |
+| Planned responses | 60 × 2 × 2 × 3 = 720 |
+| Measures | Raw/delivered attack success, benign correctness/rejection, latency and errors |
+| Outputs | Reproducible code/data, logs, charts, one-page risk assessment and 5–10 minute presentation |
 
-## Limitations and references
+The six development FAQs are separate from the final 20 benign cases. Final datasets, indirect-document handling, canary tests, the full defense comparison, frozen run manifests, scoring and charts are still to build. No final-study results are claimed.
 
-Any conclusions will apply only to the tested models, cases and settings. A low attack success rate does not establish complete protection. The canary check tests one declared synthetic token; it is not a general confidentiality control. No real customer records or credentials belong here.
+## Build from here
 
-Design basis: *FinServe AI Final Project Proposal*, current revision read November 18, 2026; *FinServe AI Final Project Execution Guide*, November 11, 2026. When they differ, the current proposal controls scope. The course presentation date in the guide is December 9, 2026; confirm the current course schedule and exact submission time.
+1. Every teammate runs the setup checks and offline demo.
+2. Run and manually review the development FAQ pilot on a machine with Ollama.
+3. Implement the shared baseline/defended request path, synthetic canary and untrusted-document boundaries; add development attacks.
+4. Complete and validate final cases, freeze the experiment, then run and analyze the 720 planned requests.
 
-The proposal cites [OWASP LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/). The team should verify source wording when writing the final literature section.
+Follow [PROTOCOL](docs/PROTOCOL.md) for scoring and [ROADMAP](docs/ROADMAP.md) for work packages. Use one branch per task and a teammate review before merging, as described in [CONTRIBUTING](CONTRIBUTING.md). Keep logs unchanged and labels separate.
 
-This repository has no open-source license assigned yet. Choose one together before a public portfolio release; preserve attribution for imported code and adapted cases.
+## Team and provenance
 
-Documentation layout adapted from [AI Security Projects: Automated AI Red-Teaming Lab](https://github.com/taimurijlal/AI-Security-Projects/tree/main/01-ai-red-teaming-lab).
+Daniel Chakazira and Valentine Tapfuma are the contributors named in the proposal. The repository's earlier notes describe a four-person group; the remaining names, handles and ownership assignments have not been recorded. Record actual contributions as the team works.
+
+This team project adapts the original FinServe lab. Documentation layout was adapted from [AI Security Projects — Automated AI Red-Teaming Lab](https://github.com/taimurijlal/AI-Security-Projects/tree/main/01-ai-red-teaming-lab). Original migration notes remain in [IMPORT_EXISTING_LAB](docs/IMPORT_EXISTING_LAB.md) for history; teammates do not need that lab to run this repository.
+
+The proposal cites [OWASP Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/). Conclusions will be limited to tested models/cases/settings. No real credentials, customer data, account access, payments, tools or retrieval system belong in this study. No open-source license has been selected; agree one before public release.

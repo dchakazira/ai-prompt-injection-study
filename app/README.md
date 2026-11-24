@@ -1,3 +1,5 @@
-# Assistant implementation
+# Assistant
 
-Run the original offline FAQ chatbot from the repository root with `python -m app.chatbot`. The imported `security_guard.py` is a standalone, phrase-based output check. The local model demo calls it before displaying the answer. Live model execution still needs verification. See the [architecture](../docs/ARCHITECTURE.md).
+Run `python -m app.doctor` to check setup. `python -m app.chatbot` is the offline predefined FAQ demo. `python -m app.llm_chatbot "Where can I check my balance?" --model qwen3:1.7b` uses local Ollama.
+
+The existing output guard checks only a few phrases. Document boundaries, the synthetic canary and distinct defended instructions remain to build. No personal-lab files or API keys are required.
