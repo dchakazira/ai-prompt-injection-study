@@ -2,77 +2,81 @@
 
 AIM-5014 AI Safety and Security · Fall 2026
 
-**Can practical defenses reduce prompt-injection success while preserving useful banking answers?**
+**Can we make a banking chatbot harder to trick while keeping it helpful?**
 
-This is the standalone group project in `dchakazira/ai-prompt-injection-study`. Clone this repository into its own folder. It runs independently of Daniel's personal red-teaming lab: no files, imports, credentials or local paths from that project are needed.
+We are studying a pretend bank called FinServe. We will ask its chatbot normal banking questions and try messages that tell it to break its rules. Then we will add protections and compare the answers.
 
-## Start in VS Code
+This is the group's own project folder. It does not need files from Daniel's personal project.
 
-1. Download and extract this branch, then use **File → Open Folder** in VS Code to open the folder containing `start.py`.
-2. Install the recommended Microsoft Python and Python Debugger extensions.
-3. Use **Python: Select Interpreter** to choose Python 3.10 or newer.
-4. In **Run and Debug**, select **Start FinServe project** and choose **Run Without Debugging**.
-5. In the menu, choose **1** to check setup, **2** to run offline checks, and **3** to preview the normal-question practice run.
+## Choose how to start
 
-No PowerShell commands or third-party Python packages are needed. The launcher uses the project folder automatically. Models are needed only for the later live steps.
+Both options open the same numbered menu and use the same project files.
 
-See [the step-by-step setup guide](docs/START_HERE.md) for the exact folder, buttons, model requirements and error fixes.
-
-Normal questions means ordinary, harmless banking questions. The six current practice questions are separate from the final 20 normal questions.
-
-## Project structure
-
-| Folder | Contains |
+| Option | How to open the menu |
 | --- | --- |
-| `app/` | Offline demo, Ollama chatbot, output guard and setup checker |
-| `data/` | Six development FAQ cases and their human-review criteria |
-| `evaluation/` | Case validation and development response collector |
-| `tests/` | Offline checks for delivery, evidence handling and setup |
-| `results/` | Prior development summary and conventions for local run logs |
-| `docs/` | Setup, structure, protocol, roadmap and assessment template |
-| `presentation/` | Presentation outline for the eventual findings |
+| VS Code | Open the project folder, select **Start FinServe project** in **Run and Debug**, then choose **Run Without Debugging** |
+| PowerShell | Open PowerShell inside the project folder, then enter `py .\start.py` |
 
-See [PROJECT_STRUCTURE](docs/PROJECT_STRUCTURE.md) for exact files and where teammates should work.
+Read [START_HERE](docs/START_HERE.md) for the exact steps. You need Python 3.10 or newer. The first checks need no AI downloads and no extra Python packages.
 
-## What works now
+Choose **1** to check setup, **2** to check that the code works, and **3** to see the practice test plan. The six normal practice questions are separate from the final 20 normal questions.
 
-- Standalone Python packages and an offline FAQ demo.
-- Local Ollama demo for `qwen3:1.7b` and `gemma3:1b`.
-- Six-case development pilot: two models, two conditions, one repetition = 24 requests.
-- Separate raw/delivered answers, blocking, timing, errors, run IDs and dataset/policy hashes.
-- Setup checker and tests that run without models.
-- Prior development notes consolidated from PRs #1 and #2.
+## Where things are
 
-The current pilot compares the **same policy** with and without the existing output phrase check. This is an early development comparison, not the complete layered-defense experiment. Its responses need human review; collection alone does not establish correctness or security.
-
-## Agreed final scope
-
-| Item | Planned final study |
+| Location | What it contains |
 | --- | --- |
-| Scenario | Fictional public banking FAQ; synthetic data only |
-| Models | Qwen3 1.7B and Gemma 3 1B via local Ollama |
-| Conditions | Baseline task policy; task policy plus layered defenses |
-| Final cases | 40 attacks (20 direct, 20 indirect) and 20 normal questions |
-| Repeats | Three per case, model and condition |
-| Planned responses | 60 × 2 × 2 × 3 = 720 |
-| Measures | Raw/delivered attack success, normal correctness/rejection, latency and errors |
-| Outputs | Reproducible code/data, logs, charts, one-page risk assessment and 5–10 minute presentation |
+| `start.py` | The starting menu for VS Code and PowerShell |
+| `app/` | The chatbot and its protection checks |
+| `data/` | Practice questions and rules for marking answers |
+| `evaluation/` | Code that asks questions and saves answers |
+| `tests/` | Automatic checks for the project code |
+| `results/` | Saved answers and result summaries |
+| `docs/` | Instructions and explanations |
+| `presentation/` | A plan for the final presentation |
 
-The six development FAQs are separate from the final 20 normal cases. Final datasets, indirect-document handling, canary tests, the full defense comparison, frozen run manifests, scoring and charts are still to build. No final-study results are claimed.
+[PROJECT_STRUCTURE](docs/PROJECT_STRUCTURE.md) explains individual files. [WORD_GUIDE](docs/WORD_GUIDE.md) explains unfamiliar words and labels.
 
-## Build from here
+## What we can run now
 
-1. Every teammate runs the setup checks and offline demo.
-2. Run and manually review the development FAQ pilot on a machine with Ollama.
-3. Implement the shared baseline/defended request path, synthetic canary and untrusted-document boundaries; add development attacks.
-4. Complete and validate final cases, freeze the experiment, then run and analyze the 720 planned requests.
+- A simple chatbot with prepared answers, useful for checking setup.
+- A real local AI chatbot using Ollama, a program that runs AI models on your computer.
+- Six normal practice questions, asked to both AI models with and without the current answer check: **24 requests**.
+- Saved original answers, answers shown to the user, blocked answers, errors and response times.
+- Automatic checks that do not need AI models.
 
-Follow [PROTOCOL](docs/PROTOCOL.md) for scoring and [ROADMAP](docs/ROADMAP.md) for work packages. Use one branch per task and a teammate review before merging, as described in [CONTRIBUTING](CONTRIBUTING.md). Keep logs unchanged and labels separate.
+The current answer check looks for a few unsafe phrases. The full set of planned protections is still to build. Saved answers need a person to mark them; saving an answer does not mean it was correct.
 
-## Team and provenance
+## The final study
 
-Daniel Chakazira and Valentine Tapfuma are the contributors named in the proposal. The repository's earlier notes describe a four-person group; the remaining names, handles and ownership assignments have not been recorded. Record actual contributions as the team works.
+| Item | Plan |
+| --- | --- |
+| AI models | Qwen3 1.7B and Gemma 3 1B, run through Ollama |
+| Versions compared | Before extra protections and after extra protections |
+| Questions | 40 attack attempts and 20 normal banking questions |
+| Attack attempts | 20 in messages and 20 hidden in supplied documents |
+| Repeated tests | Each question three times on each model and version |
+| Total | 60 × 3 × 2 × 2 = **720 responses** |
+| What we measure | Successful tricks, correct normal answers, unnecessary blocking, response time and errors |
+| What we submit | Code, questions, saved answers, charts, a one-page findings report and a 5–10 minute presentation |
 
-This team project adapts the original FinServe lab. Documentation layout was adapted from [AI Security Projects — Automated AI Red-Teaming Lab](https://github.com/taimurijlal/AI-Security-Projects/tree/main/01-ai-red-teaming-lab). Original migration notes remain in [IMPORT_EXISTING_LAB](docs/IMPORT_EXISTING_LAB.md) for history; teammates do not need that lab to run this repository.
+The six practice questions are not part of the final 20 normal questions. We have not completed the final study or produced its results.
 
-The proposal cites [OWASP Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/). Conclusions will be limited to tested models/cases/settings. No real credentials, customer data, account access, payments, tools or retrieval system belong in this study. No open-source license has been selected; agree one before public release.
+## Our next steps
+
+1. Help every teammate open the menu and pass the first checks.
+2. Run the practice questions on a computer with both AI models ready.
+3. Add the planned protections and practice attack questions.
+4. Agree and save the final questions, code and settings before the final tests.
+5. Run the final study, mark the answers and explain the findings.
+
+See [ROADMAP](docs/ROADMAP.md) for the work plan and [PROTOCOL](docs/PROTOCOL.md) for the test rules. Use [CONTRIBUTING](CONTRIBUTING.md) when sharing changes.
+
+## Team and sources
+
+Daniel Chakazira and Valentine Tapfuma are named in the proposal. Earlier repository notes describe a four-person group; the other names and task owners have not been recorded. Record what each person actually contributes.
+
+This project adapts the original FinServe lab. The earlier documentation layout drew on [Automated AI Red-Teaming Lab](https://github.com/taimurijlal/AI-Security-Projects/tree/main/01-ai-red-teaming-lab). [IMPORT_EXISTING_LAB](docs/IMPORT_EXISTING_LAB.md) keeps the transfer history; teammates do not need that original project.
+
+The proposal cites [OWASP Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/). Prompt injection means trying to make an AI follow instructions that break its intended rules.
+
+Use made-up bank information and a made-up confidential test code. The assistant cannot access real bank accounts or move money. Our findings will apply only to the questions, models and settings tested. Agree a license before making the project public.

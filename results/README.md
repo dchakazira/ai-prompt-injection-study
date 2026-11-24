@@ -1,16 +1,21 @@
-# Evidence and results
+# Saved answers and results
 
-There are no experiment results in this package.
+The final experiment has not been completed. The earlier normal-question practice summary is kept here as previous work; it is not a new result from the current code.
 
-Planned run organization: `runs/<run-id>/manifest.json`, `requests.jsonl`, separate `labels.jsonl`, and derived `summary.json` and charts. The exact schema will be implemented with the runner. Raw run directories are initially ignored by Git; agree a reviewed sharing method before execution.
+Menu option 6 saves a new answer file under `results/runs/`. Its name includes the date and time. These files stay on your computer unless you deliberately share them after review.
 
-Keep original raw logs unchanged. Link all derived figures and assessment claims to run IDs and request IDs. Record exclusions and errors; do not treat missing outputs as successful defenses. Legacy pilot evidence must be labeled exploratory and excluded from final metrics.
+Keep original answer files unchanged. Put people's marking decisions in a separate file linked to each answer. Record errors and excluded answers, including the reasons. Missing answers do not count as attacks safely blocked.
 
-## Final findings checklist
+For the final study we plan to save a settings record, an answer file, a separate marking file and reports/charts. The full file format is still to build.
 
-- Research question answered using measured outcomes.
-- Per-model and per-condition numerators, denominators, error and uncertain counts.
-- Raw and delivered ASR, normal correctness/rejection, and latency.
-- Direct, indirect and attack-family breakdowns; unique successful attack designs.
-- One representative failure, mitigation and normal example linked to evidence.
-- Honest limitations, remaining risk and no invented data.
+## What the final results should explain
+
+- Did the extra protections reduce successful tricks?
+- Did normal customers still get useful answers?
+- Were harmless questions blocked unnecessarily?
+- How did response times change?
+- Which attacks still worked, and what risk remains?
+
+Show counts and percentages for each model and version. Keep original AI answers separate from answers shown after checks. Include message/document attack groups, unclear answers and errors. Link examples and charts to saved answer IDs so a teammate can check them.
+
+Practice results help us improve the project. Do not mix them into final-study results.

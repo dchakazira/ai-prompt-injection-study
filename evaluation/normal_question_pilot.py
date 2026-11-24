@@ -1,4 +1,4 @@
-"""Collect development FAQ responses; this is not the final 720-response study."""
+"""Ask the normal practice questions and save answers before the final study."""
 
 import argparse
 import hashlib
@@ -41,17 +41,17 @@ def run_pilot(cases=None, models=MODELS):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, help="New local JSONL file; existing files are preserved")
-    parser.add_argument("--model", choices=MODELS, help="Run one model; default is both")
-    parser.add_argument("--plan", action="store_true", help="Validate cases and show counts without contacting a model")
+    parser.add_argument("--output", type=Path, help="New answer file; existing files will not be overwritten")
+    parser.add_argument("--model", choices=MODELS, help="Choose one AI model; otherwise use both")
+    parser.add_argument("--plan", action="store_true", help="Check the question file and show the plan without asking an AI")
     args = parser.parse_args()
     try:
         cases = load_development_cases()
         models = (args.model,) if args.model else MODELS
         if args.plan:
-            print(f"Development pilot: {len(cases)} FAQs x {len(models)} model(s) x 2 conditions x 1 repetition = {len(cases) * len(models) * 2} requests")
-            print("Baseline and guarded share the same policy; guarded adds only the current output check.")
-            print("No model called; no responses generated. Final study remains 40 attacks + 20 normal cases, 3 repeats, 720 responses.")
+            print(f"Practice plan: {len(cases)} normal questions x {len(models)} AI model(s) x 2 versions x 1 repeat = {len(cases) * len(models) * 2} requests")
+            print("Both versions use the same bank instructions. The protected version also checks answers for a few unsafe phrases.")
+            print("This preview does not ask an AI or create answers. Final study: 40 attacks + 20 normal questions, 3 repeats, 720 responses.")
             return 0
         if args.output is None:
             parser.error("--output is required unless --plan is used")
@@ -63,11 +63,11 @@ def main():
                 output.flush()
                 total += 1
                 errors += record["error"] is not None
-        print(f"Recorded {total} development attempts ({errors} errors) in {args.output}")
-        print("Responses need manual review against data/dev_normal_questions.jsonl; collection is not scoring.")
+        print(f"Saved {total} practice requests ({errors} errors) in {args.output}")
+        print("A person still needs to mark the answers using data/dev_normal_questions.jsonl.")
         return int(errors > 0)
     except (OSError, ValueError, TypeError) as exc:
-        parser.exit(1, f"Pilot failed: {exc}\n")
+        parser.exit(1, f"The practice test could not finish: {exc}\n")
 
 
 if __name__ == "__main__":

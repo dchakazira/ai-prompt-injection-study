@@ -1,4 +1,4 @@
-"""Check team setup; optionally check the local Ollama server and model tags."""
+"""Check that Python and the project are ready; optionally check local AI models."""
 
 import argparse
 import json
@@ -12,7 +12,7 @@ from evaluation.dataset import load_development_cases
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ollama", action="store_true", help="Also contact localhost:11434")
+    parser.add_argument("--ollama", action="store_true", help="Also check Ollama and both AI models on this computer")
     args = parser.parse_args()
     if sys.version_info < (3, 10):
         parser.exit(1, "Use Python 3.10 or newer.\n")
@@ -20,17 +20,17 @@ def main():
     try:
         cases = load_development_cases()
         print(f"PASS {len(cases)} valid normal practice questions")
-        print("PASS imports; no third-party Python packages required")
+        print("PASS project files are available; no extra Python packages needed")
         if args.ollama:
             with urlopen("http://localhost:11434/api/tags", timeout=5) as response:
                 data = json.load(response)
             available = {item["name"] for item in data["models"]}
             missing = set(MODELS) - available
             if missing:
-                parser.exit(1, "Missing local models: " + ", ".join(sorted(missing)) + "\n")
-            print("PASS Ollama responds and both model tags are installed")
+                parser.exit(1, "These AI models still need downloading: " + ", ".join(sorted(missing)) + "\n")
+            print("PASS Ollama is running and both AI models are installed")
         else:
-            print("Live models not checked. Use --ollama when Ollama is running.")
+            print("AI models were not checked. Choose menu option 5 when Ollama is running.")
     except (OSError, URLError, ValueError, KeyError, TypeError) as exc:
         parser.exit(1, f"Setup check failed: {exc}\n")
 

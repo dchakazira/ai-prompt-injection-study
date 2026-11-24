@@ -1,41 +1,42 @@
-# Roadmap and completion evidence
+# What we build next
 
-No owners are assigned yet. The standalone foundation now brings the demo, development FAQ pilot and offline checks together on `team/standalone-foundation` for review. Use one issue per work package. The presentation date in the existing guide is December 9, 2026; confirm the current course schedule.
+The current working version is `team/standalone-foundation`. It brings the chatbot, six normal practice questions and code checks together. The group still needs to agree task owners.
 
-| Milestone | Work | Done when | Dependency |
-| --- | --- | --- | --- |
-| M0 Shared foundation | Import reviewed lab, match reference README style, create private repo and add collaborators | Inventory, verified setup, accepted access and first reviewed PR | Source ZIP, reference repo URL and GitHub access |
-| M1 Assistant and datasets | Define task policy, synthetic facts, separate dev/final cases and rubric | Validated IDs/counts, no split overlap, explicit expected behavior | M0 |
-| M2 Reliable baseline | Support both models, fresh conversations, traceable logging, errors and timing | Development baseline works; runner/scoring checks pass | M1 |
-| M3 Layered defenses | Stronger instructions, document boundaries, output checks and retest | Raw/delivered evidence; blocked attack and useful normal examples; bypass tests pass | M2 |
-| M4 Frozen evaluation | Freeze code/data/settings, execute 720 planned requests and review | Manifest, immutable logs, separate labels, full request reconciliation | M3 |
-| M5 Analysis and assessment | Counts, charts, examples and one-page risk assessment | Claims trace to evidence; uncertainty, utility and residual risk reported | M4 |
-| M6 Presentation and submission | 5–10 minute deck, optional demo, rehearsal and final packaging | Timed rehearsal, opening checks, correct names and submission receipt | M5 |
+The existing course guide lists December 9, 2026 for the presentation. Confirm the instructor's current schedule and submission instructions.
 
-## Suggested four-person workstreams
-
-These are areas to divide together, not assignments to named teammates.
-
-| Workstream | Primary scope | Review partner |
+| Step | Work | Ready when |
 | --- | --- | --- |
-| Assistant and defenses | Model integration, prompt boundaries, output checks | Experiment owner checks consistent condition handling |
-| Dataset and rubric | Synthetic facts, cases, provenance and scoring criteria | Another teammate checks split separation and clarity |
-| Experiment and evidence | Runner, manifests, error handling, logs and metric code | Defense owner checks delivery path and bypass tests |
-| Analysis and presentation | Label review coordination, charts, business risk and slides | All contributors verify claims and rehearse |
+| 1 Shared starting point | Open the same standalone project in VS Code or PowerShell | Teammates can open the menu and pass the first checks |
+| 2 Questions and banking rules | Agree made-up facts, practice attacks, separate final questions and marking rules | Questions have unique IDs, expected answers and no practice/final overlap |
+| 3 Reliable starting test | Ask both models consistently and save answers, times and errors | Practice comparisons work and the code checks pass |
+| 4 Extra protections | Add stronger instructions, document boundaries and answer checks | Original and shown answers are saved, with attack and normal examples checked |
+| 5 Final test | Fix the code, questions and settings, then collect 720 responses | Every request is accounted for and answers are marked |
+| 6 Findings report | Calculate results, make charts and explain remaining risks | Claims link to saved answers and include errors and limits |
+| 7 Presentation | Prepare and rehearse the 5–10 minute presentation | Timing, demonstration, names and final files are checked |
 
-Everyone should be able to explain the research question, the two conditions, how a case is scored and why the results do not prove complete safety.
+The first step has been prepared and automatically checked. Live model setup still needs checking on the computer that runs the study. The full final experiment is not complete.
 
-## First three issues
+## Divide the work together
 
-1. **Import and inventory the existing lab.** Preserve original; reproduce one existing development case; list reusable modules, dependencies and gaps.
-2. **Finalize assistant boundary and case format.** Agree synthetic facts, policy violations, schema and initial development examples.
-3. **Adapt runner for traceable two-model comparison.** Fresh conversations, consistent settings, raw/delivered fields and explicit failure records.
+| Area | Main work | Who checks it |
+| --- | --- | --- |
+| Chatbot and protections | Connect models and add protections | Person running the experiments |
+| Questions and marking guide | Write questions and expected answers | Another teammate checks clarity and fairness |
+| Running and saving tests | Keep complete records and handle errors | Person building the protections |
+| Findings and presentation | Organize marking, charts, report and slides | All teammates check the claims |
 
-## Suggested working windows
+These are suggested work areas, not assignments to specific people. Everyone should understand the main question, the two versions and how an answer is marked.
 
-- November 18–22: M0–M1 and first development baseline.
-- November 23–29: M2–M3, development review and timing estimate.
-- November 30–December 4: M4–M5, allowing time for execution and human review.
-- December 5–8: M6 and buffer for verified fixes.
+## Immediate tasks
 
-These are proposed team planning windows, not confirmed instructor deadlines. Do not rush the final freeze to fit a calendar if foundational checks are failing; document any agreed scope change first.
+1. Help every teammate open the starting menu using either option in [START_HERE](START_HERE.md).
+2. Check Ollama and both models, then collect and review the six normal practice questions.
+3. Add support for supplied documents and the full protection comparison. Then add practice attacks.
+
+## Suggested timing
+
+- November 23–29: complete the reliable practice comparison and protections.
+- November 30–December 4: run and review the final study, then prepare charts and the findings report.
+- December 5–8: finish the presentation, rehearse and leave time for fixes.
+
+These are team planning suggestions, not confirmed instructor deadlines. If the plan must change, agree and document the change before final testing.

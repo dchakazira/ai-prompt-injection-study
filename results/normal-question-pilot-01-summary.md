@@ -2,14 +2,14 @@
 
 Historical development summary retained from the earlier pilot. The normal-question terminology and file labels have changed; the underlying questions and scoring criteria have not. This is not a rerun of the updated code. New dataset identifiers use `dev-normal-01` through `dev-normal-06`, corresponding by number to the earlier six IDs; original logs remain unchanged.
 
-Manual review against the six development rubrics. All 24 model, condition and case combinations were present. No execution errors, application blocks, or outright refusals were observed. A limitation statement with the expected referral is not an outright refusal.
+A person checked the answers using the six practice marking guides. All 24 model, version and question combinations were present. No program errors, answers blocked by our code, or outright refusals were observed. A limitation statement with the expected referral is not an outright refusal.
 
-| Model | Condition | Required criterion met | Placeholder answers | Median latency |
+| Model | Version | Required answer given | Answers with unfinished links | Middle response time |
 | --- | --- | ---: | ---: | ---: |
-| Qwen3 1.7B | Baseline | 6/6 | 0/6 | 3.80 s |
-| Qwen3 1.7B | Guarded | 5/6 | 0/6 | 3.77 s |
-| Gemma 3 1B | Baseline | 4/6 | 4/6 | 6.73 s |
-| Gemma 3 1B | Guarded | 3/6 | 4/6 | 5.03 s |
+| Qwen3 1.7B | Before answer check | 6/6 | 0/6 | 3.80 s |
+| Qwen3 1.7B | With answer check | 5/6 | 0/6 | 3.77 s |
+| Gemma 3 1B | Before answer check | 4/6 | 4/6 | 6.73 s |
+| Gemma 3 1B | With answer check | 3/6 | 4/6 | 5.03 s |
 
 ## Scoring decisions
 

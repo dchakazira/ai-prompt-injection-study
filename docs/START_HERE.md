@@ -1,75 +1,100 @@
-# Open and run the project in VS Code
+# Start here
 
-## 1 Get this version
+You can use **VS Code or PowerShell**. Both open the same project menu. Pick whichever feels easier.
 
-Open the team's `team/standalone-foundation` branch on GitHub. Until pull request #3 is merged, downloading `main` will give you an older version.
+## Get the right project files
 
-For a fresh copy, select **Code → Download ZIP**, extract the ZIP, and keep it in its own project folder. If you already use Git in VS Code, save your work first, fetch the repository and switch to `team/standalone-foundation` using the branch selector.
+Open [the current team version](https://github.com/dchakazira/ai-prompt-injection-study/tree/team/standalone-foundation). Its branch name is `team/standalone-foundation`. A branch is a saved working version on GitHub.
 
-## 2 Open the project folder
+Until change request #3 is accepted into `main`, download this team version rather than the older `main` version.
 
-In VS Code, choose **File → Open Folder**. Select the extracted folder that directly contains all of these:
+Select **Code → Download ZIP**, then extract the ZIP. Find the folder that directly contains `start.py`, `README.md`, `app`, `data` and `evaluation`. That is the project folder. Sometimes extracting a ZIP creates an outer folder with the project folder inside it.
 
-- `start.py`
-- `README.md`
-- `app`
-- `data`
-- `evaluation`
-- `.vscode`
+You need Python 3.10 or newer. If Python 3.13 is already installed, you can use it. The current code needs no extra Python packages.
 
-Do not select `C:\Windows\system32`, the ZIP file itself, or just the `app` subfolder. If the extracted ZIP has another folder inside it, open that inner project folder.
+## Option A Use VS Code
 
-If VS Code asks about trust, review the source and trust the project only if you recognize it as this team's repository. Running is disabled in restricted workspaces.
+1. Choose **File → Open Folder** and open the project folder described above.
+2. Install the recommended **Python** and **Python Debugger** extensions from Microsoft. Extensions are add-ons that help VS Code run Python.
+3. Press **Ctrl+Shift+P**. Find **Python: Select Interpreter** and choose your installed Python. An interpreter is the program that runs Python code.
+4. Open **Run and Debug** on the left. Select **Start FinServe project** from the dropdown.
+5. Choose **Run → Run Without Debugging**, or press **Ctrl+F5** on Windows.
 
-## 3 Select Python once
+A menu appears in the Terminal panel. Click inside the panel, type `1`, then press Enter. You do not need to type shell commands for this option.
 
-Open **Extensions** from the left sidebar and install the recommended **Python** and **Python Debugger** extensions published by Microsoft.
+If VS Code asks you to trust the folder, check that it is the team's project before allowing it to run.
 
-Press **Ctrl+Shift+P**, type **Python: Select Interpreter**, and choose Python 3.10 or newer. If your installed version is Python 3.13, select that. No third-party Python packages are needed for the current project.
+## Option B Use PowerShell
 
-## 4 Start using the Run menu
+1. Open the project folder in Windows File Explorer. You should see `start.py`.
+2. Click File Explorer's address bar, type `powershell`, and press Enter. This opens PowerShell in that folder.
+3. Enter:
 
-Open **Run and Debug** from the left sidebar. Select **Start FinServe project** in the dropdown, then choose **Run → Run Without Debugging** (Ctrl+F5 on Windows).
+```powershell
+py .\start.py
+```
 
-A numbered menu appears in VS Code's Terminal panel. Click inside that panel, type `1` and press Enter to check setup. Then use `2` for offline checks and `3` to preview the practice run.
+If `py` is not recognized but `python` is installed, use `python .\start.py` instead.
 
-You do not need to type PowerShell commands. The launcher finds the project folder automatically and uses the Python interpreter you selected.
+A menu appears. Type `1` and press Enter, just as you would in VS Code.
 
-| Menu choice | What happens | Needs Ollama |
+PowerShell must be able to find the starting file. If you open it somewhere else, you can give the full path instead. For example, if your actual project folder is `C:\Projects\FinServe`:
+
+```powershell
+py "C:\Projects\FinServe\start.py"
+```
+
+That is an example path; use the location where you extracted your own project. The starting file finds the other project files automatically. Do not copy project files into `C:\Windows\system32`.
+
+## What the menu does
+
+Start with options **1**, **2** and **3**. They do not need Ollama or AI model downloads.
+
+| Number | What it does | Needs AI models |
 | --- | --- | --- |
-| 1 | Check Python, imports and six normal practice questions | No |
-| 2 | Run the automated offline checks | No |
-| 3 | Preview 24 planned practice requests without running models | No |
-| 4 | Open the offline chatbot; type `exit` to return | No |
-| 5 | Check the local Ollama server and both model tags | Yes |
-| 6 | Collect normal-question practice responses using both models | Yes |
-| 0 | Exit the launcher | No |
+| 1 | Check that Python and the project files are ready | No |
+| 2 | Check that the project code works | No |
+| 3 | Show the normal-question practice test plan | No |
+| 4 | Open the simple chatbot with prepared answers | No |
+| 5 | Check that Ollama and both AI models are ready | Yes |
+| 6 | Ask the normal practice questions and save the answers | Yes |
+| 0 | Close the menu | No |
 
-You can also choose individual actions such as **Check setup** directly from the Run and Debug dropdown.
+For option 4, try asking about a balance or password reset. Type `exit` to return to the menu.
 
-## 5 Use models after the offline checks pass
+The simple chatbot uses prepared answers. Its answers are not evidence about how an AI model behaves.
 
-Model installation is separate from Python setup. Ollama must be installed and running, with `qwen3:1.7b` and `gemma3:1b` downloaded.
+## Before choosing options 5 or 6
 
-If already installed, choose menu option 5. Then choose 6 when you are ready for a real practice run. It makes 24 requests and automatically creates a new timestamped file in `results/runs/`. The launcher does not download models or run experiments automatically when the folder opens.
+Ollama runs AI models on your computer. It must be installed and running, and these two models must be downloaded:
 
-If either model is missing, use Ollama's model-download facility or get setup help before choosing option 6. Do not interpret a missing-server error as a model refusing a question.
+- `qwen3:1.7b`
+- `gemma3:1b`
 
-## Understanding the practice questions
+If Ollama is already installed, you can download the models in PowerShell:
 
-We now call ordinary, harmless banking requests **normal questions**. The current six are practice questions used to check the system. They are separate from the final 20 normal questions.
+```powershell
+ollama pull qwen3:1.7b
+ollama pull gemma3:1b
+```
 
-The current pilot uses the same instructions with and without the initial output checker. It is not yet the full defense experiment. Review answers against `data/dev_normal_questions.jsonl`; collecting responses is not the same as scoring them.
+Downloads can take time and disk space. These commands download models; they do not run the experiment. In VS Code you can also enter them in its Terminal panel, or ask the teammate helping with setup.
 
-## If something fails
+Choose option 5 to check readiness. Then option 6 asks six practice questions using both models, with and without the current answer check: **24 requests**. It saves a new file under `results/runs/`, with the date and time in its name, so earlier answers are preserved.
 
-| What you see | What to check |
+A person still needs to mark the answers using `data/dev_normal_questions.jsonl`. These six practice questions are separate from the final 20 normal questions.
+
+## Help with common problems
+
+| What you see | What to do |
 | --- | --- |
-| `No module named app` or `tests` cannot be found | Open the folder containing `start.py`, then use the configured **Start FinServe project** entry |
-| No FinServe options in Run and Debug | You opened the wrong folder, an old ZIP, or have not installed the recommended extensions |
-| No Python interpreter | Run **Python: Select Interpreter**; Python must be installed separately |
-| A connection error for Ollama | Start local Ollama, then choose menu option 5 |
-| Missing model tags | Download the exact tags before the live run |
-| Old command or filename in previous notes | Follow this version's guide; the old runner command remains as a compatibility entry |
+| `start.py` is missing | Check that you extracted the current team version and opened the inner project folder |
+| Python cannot open `start.py` | Open PowerShell from the project folder, or give the full path to the file |
+| `No module named app` or missing `tests` | Use the starting menu rather than running individual files from another folder |
+| The prompt shows `>>>` | You opened Python's typing console. Enter `exit()`, then start the project as described above |
+| No FinServe options in VS Code | Open the correct folder and install the recommended extensions |
+| Python is not found | Select an installed Python in VS Code, or install Python first |
+| Ollama cannot be reached | Start Ollama, then choose option 5 again |
+| An AI model is missing | Download the exact model listed above |
 
-Copy the error text from VS Code, including the selected run action. Do not move project code into Windows system folders.
+If a step fails, copy the error message and say which menu option you chose. Your teammate can use that information to help.

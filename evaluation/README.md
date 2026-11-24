@@ -1,7 +1,11 @@
-# Development evaluation
+# Run the practice questions
 
-Run `python -m evaluation.normal_question_pilot --plan` without models to validate the six development FAQs and preview 24 requests. Use `--output results/runs/NEW_NAME.jsonl` for a real run, optionally `--model qwen3:1.7b` for 12 requests.
+Open the starting menu in VS Code or PowerShell. Choose **3** to see the plan without asking an AI. Choose **6** for a real practice run when both models are ready.
 
-Both conditions use the same task policy. Guarded adds the current output checker. Each condition receives a fresh generation. Differences between independent generations do not establish a causal guard effect. Review responses manually using the case rubrics.
+The six normal questions are asked using two models, with and without the current answer check: **24 requests**. Each answer comes from a fresh conversation. Differences between separate AI answers do not by themselves prove that the answer check caused an improvement.
 
-The full final runner with 40 attacks, 20 normal cases, three repeats, frozen settings/manifests and scoring is pending. Never treat these development cases or offline test responses as final evidence.
+Answers are saved in a new dated file under `results/runs/`. Mark them using the rules in `data/dev_normal_questions.jsonl`. A saved answer is not automatically a correct answer.
+
+The full final test with 40 attacks, 20 normal questions, three repeats and final result calculations is still to build.
+
+For teammates working on code, the direct preview command is `python -m evaluation.normal_question_pilot --plan`. The starting menu handles the project location for you.

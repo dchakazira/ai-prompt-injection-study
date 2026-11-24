@@ -11,7 +11,7 @@
       "justMyCode": true
     },
     {
-      "name": "Check setup",
+      "name": "Check project setup",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/start.py",
@@ -24,7 +24,7 @@
       "justMyCode": true
     },
     {
-      "name": "Run offline checks",
+      "name": "Check that the project code works",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/start.py",
@@ -37,7 +37,7 @@
       "justMyCode": true
     },
     {
-      "name": "Preview normal-question practice",
+      "name": "See the normal-question practice plan",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/start.py",
@@ -50,7 +50,7 @@
       "justMyCode": true
     },
     {
-      "name": "Open offline chatbot",
+      "name": "Try the simple chatbot",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/start.py",
@@ -63,7 +63,7 @@
       "justMyCode": true
     },
     {
-      "name": "Check local models",
+      "name": "Check that the AI models are ready",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/start.py",
@@ -76,7 +76,7 @@
       "justMyCode": true
     },
     {
-      "name": "Run normal-question practice",
+      "name": "Ask normal practice questions",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}/start.py",

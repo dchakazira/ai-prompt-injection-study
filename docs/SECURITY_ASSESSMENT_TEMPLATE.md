@@ -1,16 +1,16 @@
-# One-page security assessment — template
+# One page findings report
 
-**Status: not evaluated.** Replace prompts below with evidence after the frozen experiment; do not present this template as findings.
+This is a blank guide, not completed findings. Fill it in after the final test, using saved evidence.
 
-| Field | Evidence to supply |
+| Section | What to write |
 | --- | --- |
-| System and boundary | Fictional banking FAQ assistant, models, conditions and version |
-| Finding | Observed policy violation with run/request references |
-| Business impact | Plausible impact in the fictional scenario; distinguish assumptions |
-| Severity rationale | Likelihood/impact reasoning limited to observed conditions |
-| Implemented controls | Actual prompt, boundary and application output checks |
-| Retest evidence | Baseline/defended counts, utility trade-off and traceable examples |
-| Residual risk | Remaining failures, uncertainty and narrow control limitations |
-| Recommendation | Decision supported by security and normal-task outcomes |
+| What we tested | The fictional banking chatbot, its models, the two versions and code version |
+| What went wrong | A specific broken rule, with links to the saved question and answer |
+| Why it matters | What harm this could cause in the fictional scenario; identify any assumptions |
+| How serious it is | Explain likely impact and likelihood, limited to what the test supports |
+| What we changed | The protections actually added |
+| What happened after the change | Before/after counts, examples and any loss of helpfulness |
+| What could still go wrong | Remaining failures, unclear results and limits of the protections |
+| What we recommend | A next step supported by the evidence |
 
-Keep the completed assessment to one page and link to supporting detail rather than shrinking it into unreadable text.
+Keep the completed report to one readable page. Link supporting details rather than shrinking the text. “Remaining risk” is the plain-language meaning of the technical term “residual risk.”

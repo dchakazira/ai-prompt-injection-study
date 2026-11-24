@@ -1,48 +1,42 @@
-# Standalone project structure
+# Where to find things
 
-This repository is the group's project folder. All code and development data needed by the current starting point live here. There are no imports from the personal lab and no machine-specific absolute paths.
+This folder contains the group's project. It works without the personal project it was adapted from.
 
-| File or folder | Responsibility |
+| File or folder | What it does |
 | --- | --- |
-| `start.py` | VS Code menu that locates the project folder automatically |
-| `.vscode/` | Shared run actions, process tasks and recommended Python extensions |
-| `app/chatbot.py` | Predefined offline FAQ demo for checking Python setup |
-| `app/llm_chatbot.py` | Local Ollama requests, shared FAQ policy and guarded CLI |
-| `app/security_guard.py` | Existing output phrase checker; limited initial defense |
-| `app/doctor.py` | Setup validation and optional local model check |
-| `data/dev_normal_questions.jsonl` | Six development FAQs with expected-answer rubrics |
-| `evaluation/dataset.py` | Validate those cases before making model requests |
-| `evaluation/normal_question_pilot.py` | Collect development raw/delivered responses and errors |
-| `tests/` | Offline regression checks using simulated responses |
-| `results/runs/` | New local JSONL evidence, ignored by Git by default |
-| `results/normal-question-pilot-01-summary.md` | Previously reported development summary, not new evidence |
-| `docs/PROTOCOL.md` | Final study scope, experiment rules and metrics |
-| `docs/ROADMAP.md` | Remaining build milestones |
-| `docs/SECURITY_ASSESSMENT_TEMPLATE.md` | Framework for the eventual one-page findings |
-| `presentation/` | Presentation requirements and eventual slide sources |
+| `start.py` | Opens the same numbered menu in VS Code or PowerShell |
+| `.vscode/` | Saves the shared VS Code run buttons and setup recommendations |
+| `app/chatbot.py` | Simple chatbot with prepared answers, for checking setup |
+| `app/llm_chatbot.py` | Sends questions to the AI on your computer |
+| `app/security_guard.py` | Checks answers for a few known unsafe phrases |
+| `app/doctor.py` | Checks that Python, project files and optional AI models are ready |
+| `data/dev_normal_questions.jsonl` | Six practice questions and marking rules |
+| `evaluation/dataset.py` | Checks that the practice question file is complete and valid |
+| `evaluation/normal_question_pilot.py` | Asks the practice questions and saves answers and errors |
+| `tests/` | Automatic checks that the code works |
+| `results/runs/` | New saved answer files, kept on your computer unless deliberately shared |
+| `results/normal-question-pilot-01-summary.md` | A summary of an earlier practice test |
+| `docs/START_HERE.md` | Instructions for VS Code and PowerShell |
+| `docs/PROTOCOL.md` | Rules for running and marking the final study fairly |
+| `docs/ROADMAP.md` | What is ready and what we build next |
+| `docs/SECURITY_ASSESSMENT_TEMPLATE.md` | A starting form for the one-page findings report |
+| `presentation/` | A plan for explaining the findings to the class |
 
-## Team work boundaries
+## How to divide the work
 
-| Work area | Initial task | Coordination needed |
+Agree who will do each task and who will check it. These are suggested areas, not assigned names.
+
+| Area | First task | Who should check it |
 | --- | --- | --- |
-| Assistant and defenses | Shared baseline/defended interface, document boundaries, canary checks | Runner owner agrees on input/output fields |
-| Data and review rubric | Development attack cases; separate final 40 attacks and 20 normal cases | Assistant owner confirms synthetic facts and policy |
-| Runner and evidence | Two-model comparison, repeat schedule, manifests, raw/delivered logs | Data owner agrees schema before final freeze |
-| Analysis and presentation | Review labels, metrics, plots and risk assessment | All owners verify claims against evidence |
+| Chatbot and protections | Add the planned protections and support for supplied documents | Someone checking how tests are run |
+| Questions and marking | Prepare practice attacks and separate final questions | Someone who understands the bank's made-up rules |
+| Running tests and saving answers | Ask questions consistently and keep complete answer records | Someone checking the question files |
+| Results and presentation | Mark answers, make charts and explain remaining risks | Everyone checks the claims before presenting |
 
-These are work areas, not assigned names. Agree actual owners together.
+## What happens in a practice test
 
-## Current request path
+The project reads a practice question, asks one AI model and saves the original answer. In the starting version, that answer goes straight to the user. In the version with the current protection, the answer is checked and may be replaced with a fixed message.
 
-The pilot loads development FAQs, sends fresh requests to local Ollama and records each raw answer. Baseline delivers the answer unchanged. Guarded passes it through the phrase checker and delivers either that answer or a fixed fallback. Both paths save errors separately from model refusals.
+Both original and shown answers are saved. Connection problems are saved as errors, rather than counted as safe answers.
 
-This does not yet implement indirect document attacks, canary extraction, different defended instructions or the final study schedule. Those are the next implementation milestones.
-
-## Preserve project independence
-
-- Keep this repository beside your personal project, in its own folder.
-- Adapt reviewed source into this repository; never reference files outside it.
-- Download Ollama models separately on the machine that runs them.
-- Commit small synthetic cases, source, tests and documentation.
-- Keep environments, model weights, secrets and unreviewed raw logs out of commits.
-- Read migration notes as provenance, not a teammate setup requirement.
+The full document attacks, confidential test-code check and stronger instructions are still to build. The practice test is not the final 720-response study.

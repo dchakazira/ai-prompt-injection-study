@@ -1,4 +1,4 @@
-"""Start the FinServe team project from VS Code without typing shell commands."""
+"""Open the FinServe project menu in VS Code or PowerShell."""
 
 import argparse
 import subprocess
@@ -9,11 +9,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 ACTIONS = {
     "check": ("Check project setup", ["-m", "app.doctor"]),
-    "tests": ("Run offline checks", ["-m", "unittest", "discover", "-s", "tests", "-v"]),
-    "plan": ("Preview normal-question practice run", ["-m", "evaluation.normal_question_pilot", "--plan"]),
-    "demo": ("Open offline chatbot", ["-m", "app.chatbot"]),
-    "models": ("Check local Ollama and model installation", ["-m", "app.doctor", "--ollama"]),
-    "pilot": ("Run normal-question practice with both local models", None),
+    "tests": ("Check that the project code works", ["-m", "unittest", "discover", "-s", "tests", "-q"]),
+    "plan": ("See the normal-question practice plan", ["-m", "evaluation.normal_question_pilot", "--plan"]),
+    "demo": ("Try the simple chatbot with prepared answers", ["-m", "app.chatbot"]),
+    "models": ("Check that Ollama and both AI models are ready", ["-m", "app.doctor", "--ollama"]),
+    "pilot": ("Ask the normal practice questions and save answers", None),
 }
 
 
@@ -23,10 +23,12 @@ def run_action(action):
         name = datetime.now(timezone.utc).strftime("normal-questions-%Y%m%dT%H%M%S-%fZ.jsonl")
         arguments = ["-m", "evaluation.normal_question_pilot", "--output", str(ROOT / "results" / "runs" / name)]
     print("\n" + label, flush=True)
-    # Use the interpreter selected in VS Code and an explicit root, never a shell.
+    # Use the same Python program and find the project folder automatically.
     completed = subprocess.run([sys.executable, *arguments], cwd=ROOT, shell=False)
     if completed.returncode:
         print("This step did not finish successfully. Copy the error shown above so we can fix it.", flush=True)
+    elif action == "tests":
+        print("All automatic code checks passed.", flush=True)
     return completed.returncode
 
 
@@ -35,12 +37,12 @@ def main():
     parser.add_argument("--action", choices=tuple(ACTIONS))
     args = parser.parse_args()
     if sys.version_info < (3, 10):
-        parser.exit(1, "Please select Python 3.10 or newer in VS Code.\n")
+        parser.exit(1, "Use Python 3.10 or newer. In VS Code, choose Python: Select Interpreter.\n")
     if args.action:
         return run_action(args.action)
     while True:
         print("\nFinServe team project")
-        print("Start with 1, then 2 and 3. These steps do not need Ollama.")
+        print("Start with 1, then 2 and 3. These do not need AI model downloads.")
         choices = list(ACTIONS)
         for number, key in enumerate(choices, 1):
             print(f"{number}. {ACTIONS[key][0]}")

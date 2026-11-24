@@ -1,38 +1,13 @@
-# Preserve and adapt the unfinished lab
+# Where the starting code came from
 
-The earlier working location was `C:\Users\dchak\Documents\AI-Security-Portfolio\01-AI-Red-Teaming`. The uploaded ZIP was inspected. The local Ollama chatbot imported the output-check helper but did not call it before printing responses. The offline FAQ chatbot, output-check helper and FAQ tests were carried forward. The Ollama request path was adapted into a guarded, single-question demo. The automated red-team runner, attack cases and raw pilot logs remain in the original archive.
+This team project was adapted from Daniel's personal FinServe red-teaming lab. Red-teaming means trying to find ways a system can be made to break its rules.
 
-## Before changing files
+The reusable starting code was copied into this repository. Teammates do not need the original lab, its folder or its files. They should follow [START_HERE](START_HERE.md) using VS Code or PowerShell.
 
-- Keep an untouched copy or existing clean commit of the original lab.
-- Capture the folder inventory, Python version, Ollama version and installed model list. Record `git status --short` if it already uses Git.
-- Exclude `.venv`, `venv`, `.env` files, API keys, downloaded model weights, caches and private data from the shared ZIP.
-- Include assistant code, dependency files, attack cases, runner and synthetic pilot results. Review pilot logs for unintended sensitive content before sharing.
+The earlier work from change requests #1 and #2 is brought together in the current team branch. Original source credits remain in the main README.
 
-## Expected candidates from earlier work
+## If the team later reuses more code
 
-Paths below are historical candidates to verify, not a completed migration.
+Keep the original project unchanged. Copy only reviewed source code needed for the task. Do not copy passwords, private information, downloaded models or full computer environments.
 
-| Existing candidate | Inspection question | Likely destination |
-| --- | --- | --- |
-| `app/llm_chatbot.py` | How does it construct messages and call the model? | `app/assistant.py` or retained original path |
-| `llm_chatbot_baseline.py` | Does it share task policy and facts with the defended version? | Shared assistant with explicit condition handling |
-| `security_guard.py` | What is checked, and can raw output bypass it? | `app/security_guard.py` |
-| `attack_cases.json` | Are objectives, expected behavior and provenance explicit? | Separate validated `data/dev.jsonl` and `data/test.jsonl` |
-| `run_red_team.py` | Fresh conversations, settings, errors, repeats and trace IDs? | `evaluation/runner.py` |
-| `red_team_results.json` / `red_team_evaluation.json` | Are these exploratory pilot outputs? | Clearly labeled legacy pilot evidence, excluded from final metrics |
-
-Retain compatible working code and adapt only where the study requires it. Record the original source and contribution history. Do not fabricate missing modules, evidence or previous outcomes.
-
-## Migration acceptance
-
-- [ ] Original preserved and file inventory recorded.
-- [ ] Existing setup reproduced or failure explained.
-- [ ] Reuse/adapt/retire decisions documented.
-- [ ] Dependency list derived from inspected code.
-- [ ] Local model call verified before refactoring.
-- [ ] Pilot evidence labeled exploratory and separated from final results.
-- [ ] Setup instructions and meaningful tests added with implementation.
-# Historical migration notes
-
-The starter code has already been copied into this standalone team repository. These notes preserve its origin. New teammates should use [START_HERE](START_HERE.md); they do not need the personal lab.
+Run the copied code inside this project and check it before accepting it. Record where it came from and what changed. Keep earlier personal-project results separate from measurements made for this team study.

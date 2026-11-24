@@ -1,5 +1,7 @@
-# Assistant
+# The chatbot
 
-Run `python -m app.doctor` to check setup. `python -m app.chatbot` is the offline predefined FAQ demo. `python -m app.llm_chatbot "Where can I check my balance?" --model qwen3:1.7b` uses local Ollama.
+Start the project menu from VS Code or PowerShell using [START_HERE](../docs/START_HERE.md).
 
-The existing output guard checks only a few phrases. Document boundaries, the synthetic canary and distinct defended instructions remain to build. No personal-lab files or API keys are required.
+The simple chatbot uses prepared answers and needs no AI download. The real AI chatbot uses Ollama on your computer. The setup check helps you tell whether the project and optional AI models are ready.
+
+The current protection checks only a few unsafe phrases. Document handling, a made-up confidential test-code check and stronger instructions are still to build.

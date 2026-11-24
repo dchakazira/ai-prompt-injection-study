@@ -1,28 +1,28 @@
-name: Project work item
-description: Define a focused task with completion evidence.
+name: Project task
+description: Agree a task and how to check that it is finished.
 title: "[Task] "
 body:
   - type: textarea
     id: goal
     attributes:
-      label: Goal and scope
-      description: State the outcome and relevant roadmap milestone.
+      label: What needs doing
+      description: Describe the result you want and which project step it supports.
     validations:
       required: true
   - type: textarea
     id: acceptance
     attributes:
-      label: Completion evidence
-      description: What must be demonstrated or checked?
+      label: How we will know it is finished
+      description: What should someone be able to see or check?
     validations:
       required: true
   - type: textarea
     id: dependencies
     attributes:
-      label: Dependencies, owner and reviewer
-      description: Link blocking issues and agree responsibility.
+      label: Who will do it and who will check it
+      description: Name the owner, reviewer and anything that must happen first.
   - type: textarea
     id: evidence
     attributes:
-      label: Results and evidence links
-      description: Fill in as work progresses; do not claim unrun checks.
+      label: What happened
+      description: Add results or links as you work. Say clearly if a check has not been run.

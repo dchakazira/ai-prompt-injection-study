@@ -1,5 +1,9 @@
-# Study cases
+# Questions and marking rules
 
-`dev_normal_questions.jsonl` contains six development-only banking questions with IDs, prompts and explicit review criteria. Run `python -m evaluation.normal_question_pilot --plan` to validate them.
+`dev_normal_questions.jsonl` contains six normal practice questions. Each line describes one question, its ID and what a correct answer should include.
 
-These six are practice cases, not the final 20 normal questions. Development attacks and the separate final 40 attacks plus 20 normal cases remain to build according to `docs/PROTOCOL.md`. Keep final cases out of defense tuning.
+Choose menu option **3** to check this file and see the practice plan. A person uses the marking rules to review answers after a real run.
+
+These are practice questions, not the final 20 normal questions. Practice attacks and the separate final 40 attacks plus 20 normal questions remain to build. Keep final questions out of protection development.
+
+See [WORD_GUIDE](../docs/WORD_GUIDE.md) for file labels and [PROTOCOL](../docs/PROTOCOL.md) for the test rules.
