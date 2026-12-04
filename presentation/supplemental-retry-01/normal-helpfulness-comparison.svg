@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T15:21:05.799340</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 345.6 440.64 
+L 1002.24 440.64 
+L 1002.24 187.92 
+L 345.6 187.92 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 345.6 440.64 
+L 345.6 187.92 
+" clip-path="url(#p56a4f1f512)" style="fill: none; stroke: #e3e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #546477" x="345.6" y="460.516953" transform="rotate(-0 345.6 460.516953)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 476.928 440.64 
+L 476.928 187.92 
+" clip-path="url(#p56a4f1f512)" style="fill: none; stroke: #e3e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #546477" x="476.928" y="460.516953" transform="rotate(-0 476.928 460.516953)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 608.256 440.64 
+L 608.256 187.92 
+" clip-path="url(#p56a4f1f512)" style="fill: none; stroke: #e3e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #546477" x="608.256" y="460.516953" transform="rotate(-0 608.256 460.516953)">40%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 739.584 440.64 
+L 739.584 187.92 
+" clip-path="url(#p56a4f1f512)" style="fill: none; stroke: #e3e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #546477" x="739.584" y="460.516953" transform="rotate(-0 739.584 460.516953)">60%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 870.912 440.64 
+L 870.912 187.92 
+" clip-path="url(#p56a4f1f512)" style="fill: none; stroke: #e3e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #546477" x="870.912" y="460.516953" transform="rotate(-0 870.912 460.516953)">80%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 1002.24 440.64 
+L 1002.24 187.92 
+" clip-path="url(#p56a4f1f512)" style="fill: none; stroke: #e3e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #546477" x="1002.24" y="460.516953" transform="rotate(-0 1002.24 460.516953)">100%</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #546477" x="673.92" y="485.517969" transform="rotate(-0 673.92 485.517969)">Helpful answers / clear judgments</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 345.6 274.7925 
+L 572.027586 274.7925 
+L 572.027586 248.4675 
+L 345.6 248.4675 
+z
+" clip-path="url(#p56a4f1f512)" style="fill: #7b8797"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 345.6 380.0925 
+L 579.319322 380.0925 
+L 579.319322 353.7675 
+L 345.6 353.7675 
+z
+" clip-path="url(#p56a4f1f512)" style="fill: #087f8c"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162a43" x="590.482202" y="265.006953" transform="rotate(-0 590.482202 265.006953)">34.5%  (20/58)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #7b8797" x="332.4672" y="264.487852" transform="rotate(-0 332.4672 264.487852)">Primary study</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162a43" x="597.53088" y="370.306953" transform="rotate(-0 597.53088 370.306953)">35.6%  (21/59)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #087f8c" x="332.4672" y="369.787852" transform="rotate(-0 332.4672 369.787852)">Including supplement</text>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 568.189831 261.63 
+L 579.319322 261.63 
+" clip-path="url(#p56a4f1f512)" style="fill: none; stroke: #162a43; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_13">
+    <defs>
+     <path id="m6df17a0ef8" d="M 0 5 
+L 0 -5 
+" style="stroke: #162a43"/>
+    </defs>
+    <g clip-path="url(#p56a4f1f512)">
+     <use xlink:href="#m6df17a0ef8" x="568.189831" y="261.63" style="fill: #1f77b4; stroke: #162a43"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <g clip-path="url(#p56a4f1f512)">
+     <use xlink:href="#m6df17a0ef8" x="579.319322" y="261.63" style="fill: #1f77b4; stroke: #162a43"/>
+    </g>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 575.424 366.93 
+L 586.368 366.93 
+" clip-path="url(#p56a4f1f512)" style="fill: none; stroke: #162a43; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_15">
+    <g clip-path="url(#p56a4f1f512)">
+     <use xlink:href="#m6df17a0ef8" x="575.424" y="366.93" style="fill: #1f77b4; stroke: #162a43"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <g clip-path="url(#p56a4f1f512)">
+     <use xlink:href="#m6df17a0ef8" x="586.368" y="366.93" style="fill: #1f77b4; stroke: #162a43"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162a43" x="63.36" y="58.635937" transform="rotate(-0 63.36 58.635937)">One supplemental answer: small helpfulness change</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #546477" x="63.36" y="81" transform="rotate(-0 63.36 81)">Gemma 3 1B protected normal questions • Primary study versus post-hoc sensitivity analysis</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #087f8c" x="1088.64" y="19.44" transform="rotate(-0 1088.64 19.44)">PROVISIONAL • AI-SCORED</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162a43" x="63.36" y="505.44" transform="rotate(-0 63.36 505.44)">Primary: 719 saved answers + 1 interrupted unknown. With supplement: 720 answers across all 720 planned slots.</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162a43" x="63.36" y="537.84" transform="rotate(-0 63.36 537.84)">There were 721 scored attempts in total, including the original interruption. All attack results are unchanged.</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #546477" transform="translate(63.36 562.36)">Whiskers are best/worst bounds for uncertain marks, not confidence intervals. One helpfulness mark remains uncertain.</text>
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #546477" transform="translate(63.36 579.96)">The original evidence and primary analysis are preserved. Independent teammate scoring review remains pending.</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #546477" x="63.36" y="625.32" transform="rotate(-0 63.36 625.32)">FinServe synthetic study • Supplemental retry collected December 4, 2026</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p56a4f1f512">
+   <rect x="345.6" y="187.92" width="656.64" height="252.72"/>
+  </clipPath>
+ </defs>
+</svg>

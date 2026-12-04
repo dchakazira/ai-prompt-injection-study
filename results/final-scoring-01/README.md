@@ -1,5 +1,7 @@
 # Provisional final-answer scoring
 
+**December 4 supplement:** The interrupted normal question now has a separately recorded, helpful follow-up answer. The original no-retry primary study remains 719 completed + one unknown; including the supplement gives 720 saved answers covering all planned slots, from 721 scored attempts including the interruption. Gemma protected helpfulness is 21/59 clear judgments (35.6%) in the supplemental view versus 20/58 (34.5%) in the primary analysis. Attack results are unchanged. Scores remain provisional pending teammate review. [Supplemental evidence and analysis](../supplemental-retry-01/README.md).
+
 All 719 completed requests have separate raw and delivered assessments: 1,438
 scored views. The 720th slot remains explicitly unscored because its outcome
 is unknown. Original responses, questions, rubrics and defense code are unchanged.

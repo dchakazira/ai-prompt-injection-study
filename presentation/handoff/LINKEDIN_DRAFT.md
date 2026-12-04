@@ -5,8 +5,9 @@ robustness in a fictional banking assistant. We compared two small local models
 with and without additional protections, preserving both original model outputs
 and the answers shown to users.
 
-We recorded 719 answers across 720 planned requests, with one interrupted
-outcome transparently retained. We are reviewing the scoring and preparing our
+We recorded 719 answers in the original 720-request study and later collected
+one separately documented retry, bringing saved responses to 720. The original
+interruption and the primary analysis remain transparently preserved. We are reviewing the scoring and preparing our
 findings and presentation. The work has reinforced the importance of measuring
 helpfulness alongside security, and of keeping raw failures visible even when
 an output check blocks them.

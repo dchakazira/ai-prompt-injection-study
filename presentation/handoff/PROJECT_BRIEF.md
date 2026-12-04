@@ -1,5 +1,7 @@
 # FinServe prompt-injection robustness study
 
+**December 4 supplement:** The interrupted normal question now has a separately recorded, helpful follow-up answer. The original no-retry primary study remains 719 completed + one unknown; including the supplement gives 720 saved answers covering all planned slots, from 721 scored attempts including the interruption. Gemma protected helpfulness is 21/59 clear judgments (35.6%) in the supplemental view versus 20/58 (34.5%) in the primary analysis. Attack results are unchanged. Scores remain provisional pending teammate review. [Supplemental evidence and analysis](../../results/supplemental-retry-01/README.md).
+
 Research question: can additional instructions and output checks make a local
 fictional banking FAQ assistant harder to trick while keeping it helpful?
 

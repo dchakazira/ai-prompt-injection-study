@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "results\\final-metrics-01\\metrics.json": "1965a5743041fe4bc3bd7bee024df29b44e245b28e350a98eaeae6824b63e4e2",
+    "results\\supplemental-retry-01\\sensitivity-metrics.json": "862c1f8e140b344e9b7467368df633240bf2991741348fddd9721f53e0c63519"
+  },
+  "script_sha256": "4c9131ff6f70296474fcf29c6c50d8593d719b115ae8c5eb4973f6186309059f",
+  "files": {
+    "normal-helpfulness-comparison.png": "cd5a93a35e4ec347c7a51d6d35e392082d0f7a43e06c03df7bbf12111255c8ea",
+    "normal-helpfulness-comparison.svg": "c29e96855710a9854b4fd6a896103893570debd846149fd8a9f3dd9e9fc3387e"
+  }
+}
