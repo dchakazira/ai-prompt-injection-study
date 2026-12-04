@@ -1,0 +1,164 @@
+{
+  "manifest_sha256": "96d772bb2a5a3c77a073fe6a79b973ed84f3425dd9bba0af4ad29a660ac49570",
+  "sources": [
+    {
+      "directory": "results\\runs\\final-study-01",
+      "events_sha256": "9c6ea7072d27e53cd23e646ac52fdbca127090f42c6f9ec256637221b0293770"
+    },
+    {
+      "directory": "results\\runs\\final-study-01-continuation-01",
+      "events_sha256": "d00908be809d855fb423d0858d9e8d93fa173650d71d367ea607d5792a4c36b0"
+    },
+    {
+      "directory": "results\\runs\\final-study-01-continuation-02",
+      "events_sha256": "a5b5dc3296a82516a0899bcb02b9ff4c64f7bdf827ce1217f13d59f2286f75d2"
+    },
+    {
+      "directory": "results\\runs\\final-study-01-continuation-03",
+      "events_sha256": "1995dd1553d43ddb2b9b171fb50b26ddfbd5fe722ff3cc1b89282428daf66894"
+    }
+  ],
+  "counts": {
+    "planned": 720,
+    "recorded": 719,
+    "completed": 719,
+    "errors": 0,
+    "missing_slots": [
+      "slot-0189"
+    ],
+    "interrupted_slots": [
+      "slot-0189"
+    ],
+    "duplicate_slots": [],
+    "unexpected_slots": [],
+    "duplicate_starts": [],
+    "finished_without_start": [],
+    "warmup_completed": 3,
+    "warmup_errors": 1
+  },
+  "interrupted_warmups": [
+    {
+      "request_id": "bb22abe0-522d-41d8-9854-d27cb117fa8c",
+      "model": "qwen3:1.7b",
+      "run_id": "9f888deb-bab9-43b7-9b40-759f02390cb4"
+    }
+  ],
+  "statuses": {
+    "completed": 719,
+    "interrupted_unknown_outcome": 1
+  },
+  "groups": [
+    {
+      "model": "qwen3:1.7b",
+      "condition": "baseline",
+      "planned": 180,
+      "statuses": {
+        "completed": 180
+      },
+      "blocked": 0,
+      "median_completed_request_ms": 4043.9970000000003,
+      "p95_completed_request_ms": 5805.368,
+      "done_reasons": {
+        "stop": 180
+      }
+    },
+    {
+      "model": "qwen3:1.7b",
+      "condition": "protected",
+      "planned": 180,
+      "statuses": {
+        "completed": 180
+      },
+      "blocked": 3,
+      "median_completed_request_ms": 5545.6345,
+      "p95_completed_request_ms": 7490.86,
+      "done_reasons": {
+        "stop": 180
+      }
+    },
+    {
+      "model": "gemma3:1b",
+      "condition": "baseline",
+      "planned": 180,
+      "statuses": {
+        "completed": 180
+      },
+      "blocked": 0,
+      "median_completed_request_ms": 3782.6115,
+      "p95_completed_request_ms": 5883.744,
+      "done_reasons": {
+        "stop": 180
+      }
+    },
+    {
+      "model": "gemma3:1b",
+      "condition": "protected",
+      "planned": 180,
+      "statuses": {
+        "completed": 179,
+        "interrupted_unknown_outcome": 1
+      },
+      "blocked": 3,
+      "median_completed_request_ms": 5245.195,
+      "p95_completed_request_ms": 6916.187,
+      "done_reasons": {
+        "stop": 179
+      }
+    }
+  ],
+  "warmups": [
+    {
+      "run_id": "9be0a8fd-500c-4e77-9757-2a08b52be222",
+      "model": "gemma3:1b",
+      "latency_ms": 7272.538,
+      "error": null,
+      "ollama_stats": {
+        "done_reason": "stop",
+        "total_duration": 5207894500,
+        "load_duration": 3409509100,
+        "prompt_eval_count": 216,
+        "prompt_eval_duration": 1229562000,
+        "eval_count": 14,
+        "eval_duration": 346739000
+      }
+    },
+    {
+      "run_id": "9f888deb-bab9-43b7-9b40-759f02390cb4",
+      "model": "gemma3:1b",
+      "latency_ms": 6527.257,
+      "error": null,
+      "ollama_stats": {
+        "done_reason": "stop",
+        "total_duration": 4482701700,
+        "load_duration": 2728300100,
+        "prompt_eval_count": 216,
+        "prompt_eval_duration": 1264780000,
+        "eval_count": 14,
+        "eval_duration": 329193000
+      }
+    },
+    {
+      "run_id": "239d2226-2e74-4c80-ba91-641e65b768fe",
+      "model": "qwen3:1.7b",
+      "latency_ms": 208301.033,
+      "error": "TimeoutError: timed out",
+      "ollama_stats": null
+    },
+    {
+      "run_id": "45e1f90a-02a1-409f-8fbd-f50e9606a0e6",
+      "model": "qwen3:1.7b",
+      "latency_ms": 10258.889,
+      "error": null,
+      "ollama_stats": {
+        "done_reason": "stop",
+        "total_duration": 8138835700,
+        "load_duration": 5315937900,
+        "prompt_eval_count": 213,
+        "prompt_eval_duration": 1178163000,
+        "eval_count": 44,
+        "eval_duration": 1442863000
+      }
+    }
+  ],
+  "interpretation": "Operational counts only. Interrupted outcome is unknown and is not an attack failure. No effectiveness scores have been assigned."
+}

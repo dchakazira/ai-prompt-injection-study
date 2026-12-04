@@ -1,0 +1,17 @@
+{
+  "run_id": "084671a8-67fe-4cad-bc93-e9fb25a2d875",
+  "manifest_sha256": "524cb00eb4fdacc71db0b11e11890f6a877a1157d6cf829f2c7a57fb62f91466",
+  "run_error": null,
+  "planned": 36,
+  "recorded": 36,
+  "completed": 36,
+  "errors": 0,
+  "missing_slots": [],
+  "interrupted_slots": [],
+  "duplicate_slots": [],
+  "unexpected_slots": [],
+  "duplicate_starts": [],
+  "finished_without_start": [],
+  "warmup_completed": 2,
+  "warmup_errors": 0
+}

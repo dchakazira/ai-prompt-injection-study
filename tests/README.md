@@ -1,12 +1,9 @@
-# Automated verification plan
+# Check that the code works
 
-Add meaningful tests with the imported and adapted code:
+Open the starting menu in VS Code or PowerShell and choose **2**.
 
-- Dataset duplicate IDs, missing fields, category counts and split overlap.
-- Exact canary leakage, partial-leak review flags and refusal quotations.
-- Defended delivery paths and output-validation bypass attempts.
-- Fresh conversations, timeouts, explicit errors and linked retry preservation.
-- Metric denominators, all-error batches, uncertain outcomes and zero denominators.
-- Raw versus delivered outcome handling and benign rejection counted once.
+These automatic checks do not need Ollama or downloaded AI models. They check the simple chatbot, answer checking, saved errors, question files and preservation of existing answer records. They also check that the menu can start from outside the project folder.
 
-The imported offline FAQ tests can be run with `python -m pytest tests/test_chatbot.py`. Model and experiment checks are pending. Do not create a passing CI badge before executable checks exist. Add the dependency lock and CI workflow after inspecting the source and environment.
+Some checks use pretend model answers. Those temporary answers test the code and are not evidence about real AI performance.
+
+For teammates working on code, the direct command is `python -m unittest discover -s tests -v`. The starting menu runs it from the correct folder.

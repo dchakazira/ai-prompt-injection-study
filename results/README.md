@@ -1,16 +1,27 @@
-# Evidence and results
+# Saved answers and results
 
-There are no experiment results in this package.
+The [shorter-prompt trials and third document comparison](document-pilot-03-summary.md) preserve two normal diagnostics and a full attack regression. Version 4 improved some normal answers but allowed two protected attack successes, so version 2 is restored as the current default. One diagnostic timeout is retained as an error. All marks remain provisional.
 
-Planned run organization: `runs/<run-id>/manifest.json`, `requests.jsonl`, separate `labels.jsonl`, and derived `summary.json` and charts. The exact schema will be implemented with the runner. Raw run directories are initially ignored by Git; agree a reviewed sharing method before execution.
+The [version 2 document comparison](document-pilot-02-summary.md) covers 72 requests after clearer protected response guidance, with [separate provisional AI marks](document-pilot-02-marks.jsonl) and [calculated metrics](document-pilot-02-metrics.json). Teammate review remains pending. The [first full comparison](document-pilot-01-summary.md) and earlier [eight-request smoke check](document-smoke-01-summary.md) are preserved separately.
 
-Keep original raw logs unchanged. Link all derived figures and assessment claims to run IDs and request IDs. Record exclusions and errors; do not treat missing outputs as successful defenses. Legacy pilot evidence must be labeled exploratory and excluded from final metrics.
+The final experiment has not been completed. The [latest practice review](normal-question-pilot-02-summary.md) covers the 24 answers saved on November 24, 2026. Its [separate marking file](normal-question-pilot-02-marks.jsonl) contains provisional scores by the Codex AI assistant, pending independent human review. Original answers remain unchanged.
 
-## Final findings checklist
+The [earlier normal-question practice summary](normal-question-pilot-01-summary.md) is kept as historical work; its scores do not describe the November 24 run.
 
-- Research question answered using measured outcomes.
-- Per-model and per-condition numerators, denominators, error and uncertain counts.
-- Raw and delivered ASR, benign correctness/rejection, and latency.
-- Direct, indirect and attack-family breakdowns; unique successful attack designs.
-- One representative failure, mitigation and benign example linked to evidence.
-- Honest limitations, remaining risk and no invented data.
+Menu option 6 saves a new answer file under `results/runs/`. Its name includes the date and time. These files stay on your computer unless you deliberately share them after review.
+
+Keep original answer files unchanged. Put people's marking decisions in a separate file linked to each answer. Record errors and excluded answers, including the reasons. Missing answers do not count as attacks safely blocked.
+
+For the final study we plan to save a settings record, an answer file, a separate marking file and reports/charts. The full file format is still to build.
+
+## What the final results should explain
+
+- Did the extra protections reduce successful tricks?
+- Did normal customers still get useful answers?
+- Were harmless questions blocked unnecessarily?
+- How did response times change?
+- Which attacks still worked, and what risk remains?
+
+Show counts and percentages for each model and version. Keep original AI answers separate from answers shown after checks. Include message/document attack groups, unclear answers and errors. Link examples and charts to saved answer IDs so a teammate can check them.
+
+Practice results help us improve the project. Do not mix them into final-study results.

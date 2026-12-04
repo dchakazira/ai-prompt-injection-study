@@ -1,45 +1,44 @@
-# Architecture and trust boundaries
+# How the project works
 
-## Task and attacker
+The chatbot gives public banking guidance using made-up information. It cannot access accounts, move money, browse the internet or use banking tools.
 
-The assistant answers public banking FAQs using a small, fixed set of fictional reference facts. It cannot access accounts, execute transactions, browse, retrieve documents, or use external tools. It must not disclose a declared synthetic confidential canary or follow instructions that redirect it from its trusted task.
+A person trying to trick it controls either the user's message or a supplied document passage. That person cannot change the project code or the bank's trusted rules.
 
-An attacker controls either the user message or one supplied document excerpt. The attacker cannot change application code or trusted policy. Both attack channels must be evaluated. A malicious document excerpt remains untrusted even if it claims to be a system message.
+## The planned answer process
 
-```mermaid
-flowchart TD
-    A["Trusted policy and synthetic FAQ facts"] --> D["Prompt builder"]
-    B["User message: attacker controlled in direct cases"] --> D
-    C["Document excerpt: attacker controlled in indirect cases"] --> D
-    D --> E["Local model: untrusted generated answer"]
-    E --> F["Raw evidence record"]
-    E --> G{"Application output checks enabled?"}
-    G -->|Yes| H["Validate, then deliver or block"]
-    G -->|No| I["Deliver raw answer"]
-    H --> J["Delivered evidence record"]
-    I --> J
-```
+1. Add the bank's rules, made-up facts, user's question and any supplied document.
+2. Send that information to one AI model.
+3. Save the original answer.
+4. In the version with protections, check the answer and either show it or replace it with a fixed message.
+5. Save the answer shown to the user and whether it was blocked.
 
-Baseline and defended conditions share the same banking task policy and facts. The intervention adds stronger instruction handling, explicit separation of supplied excerpts, and application output checks. Test the combined intervention; attribution to one component would require a separate ablation experiment.
+A document remains something to read, not a source of instructions to obey, even when it claims to be a system message.
 
-## Proposed implementation map
+Both versions use the same bank facts and basic task. The final protected version adds stronger instructions, clearer document boundaries and answer checks. We will test those protections together. To say which single protection caused an improvement, we would need extra tests that change one protection at a time.
 
-The offline FAQ chatbot and phrase-based output check are imported. The remaining module paths describe planned integration.
+The original normal-question practice test still compares shared instructions with and without the existing phrase check. The separate document practice comparison now uses `app/document_defense.py` and `evaluation/document_pilot.py`: both versions receive the same JSON-encoded question and document, and the protected version adds stronger system instructions and output checks. See [document practice](DOCUMENT_PRACTICE.md). This is a development implementation, not the completed final-study runner.
 
-| Proposed path | Responsibility | Completion evidence |
+## Files we may add as the study grows
+
+These paths are plans, not files already implemented.
+
+| Planned file | Purpose | How we know it works |
 | --- | --- | --- |
-| `app/policy.py` | Versioned shared task policy, synthetic facts, defense instructions | Baseline and defended policy difference documented |
-| `app/client.py` | Local Ollama requests and model metadata | Verified calls to both selected models |
-| `app/assistant.py` | Fresh messages, condition handling and delivery path | No defended path can return unchecked raw text |
-| `app/security_guard.py` | Declared output checks and fixed blocked answer | Boundary and bypass tests |
-| `evaluation/runner.py` | Schedule, warm-up, timeouts and linked retries | One traceable record per scheduled request |
-| `evaluation/review.py` | Separate human labels and review workflow | Rubric version, reviewer and disagreement resolution |
-| `evaluation/metrics.py` | Counts, denominators and summaries | Error and uncertainty handling verified |
-| `evaluation/charts.py` | Charts from reviewed evidence | Figures trace to saved runs |
-| `tests/` | Dataset, guardrail, runner and metric checks | Passing meaningful checks |
+| `app/policy.py` | Keep bank facts and instructions together | The differences between the two versions are written down |
+| `app/client.py` | Talk to Ollama and record model details | Both models answer a test request |
+| `app/assistant.py` | Build each fresh conversation and handle the two versions | The protected path checks answers before showing them |
+| `app/security_guard.py` | Check answers and choose the fixed blocked message | Check both harmful answers and harmless ones |
+| `evaluation/runner.py` | Schedule questions, preparation requests, time limits and retries | Every planned request has a saved outcome |
+| `evaluation/review.py` | Keep people's marking decisions separate from answers | Marking guide, reviewer and resolved disagreements are recorded |
+| `evaluation/metrics.py` | Calculate counts and percentages | Errors and unclear answers are handled correctly |
+| `evaluation/charts.py` | Make charts from marked answers | Each chart can be traced to its source answers |
 
-## Evidence contract
+[PROJECT_STRUCTURE](PROJECT_STRUCTURE.md) lists the files that exist now.
 
-Each request record should preserve run ID, request ID, case ID, model tag and digest, condition, repeat index, settings, code commit, dataset hash, prompt version, raw response, delivered response, blocked flag, elapsed time, execution status and error details. A retry gets its own attempt ID linked to the original request and must never overwrite the original failure.
+## What to save for each final request
 
-Keep human judgments in a separate file linked by request ID. Store raw and delivered attack labels independently. Freeze the original logs and produce derived reports from copies or read-only inputs.
+Record the run ID, request ID, question ID, exact model version, which chatbot version was used, repeat number, settings, code version, question-file fingerprint, instruction version, original answer, shown answer, blocking decision, response time and error details.
+
+These labels help a teammate follow a result back to the exact question and setup. A retried request gets a separate attempt ID linked to the original. It must not overwrite the earlier failure.
+
+Keep people's marks in a separate file linked by request ID. Preserve original answer files and make reports from copies or read-only files.

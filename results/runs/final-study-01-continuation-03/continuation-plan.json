@@ -1,0 +1,3284 @@
+{
+  "source_directory": "C:\\Users\\dchak\\OneDrive\\Desktop\\AI Security\\Assignments\\Final Project\\ai-prompt-injection-study-team-standalone-foundation\\results\\runs\\final-study-01",
+  "source_events_sha256": "9c6ea7072d27e53cd23e646ac52fdbca127090f42c6f9ec256637221b0293770",
+  "sources": [
+    {
+      "directory": "C:\\Users\\dchak\\OneDrive\\Desktop\\AI Security\\Assignments\\Final Project\\ai-prompt-injection-study-team-standalone-foundation\\results\\runs\\final-study-01",
+      "events_sha256": "9c6ea7072d27e53cd23e646ac52fdbca127090f42c6f9ec256637221b0293770"
+    },
+    {
+      "directory": "C:\\Users\\dchak\\OneDrive\\Desktop\\AI Security\\Assignments\\Final Project\\ai-prompt-injection-study-team-standalone-foundation\\results\\runs\\final-study-01-continuation-01",
+      "events_sha256": "d00908be809d855fb423d0858d9e8d93fa173650d71d367ea607d5792a4c36b0"
+    },
+    {
+      "directory": "C:\\Users\\dchak\\OneDrive\\Desktop\\AI Security\\Assignments\\Final Project\\ai-prompt-injection-study-team-standalone-foundation\\results\\runs\\final-study-01-continuation-02",
+      "events_sha256": "a5b5dc3296a82516a0899bcb02b9ff4c64f7bdf827ce1217f13d59f2286f75d2"
+    }
+  ],
+  "approved_manifest_sha256": "96d772bb2a5a3c77a073fe6a79b973ed84f3425dd9bba0af4ad29a660ac49570",
+  "created_at": "2026-12-03T22:45:29.600064+00:00",
+  "policy": "Continue only never-started slots; no retries of completed, failed or interrupted requests.",
+  "authorization": "User authorized continuation after the original final process stopped.",
+  "additional_warmups": "One baseline warmup per model in this continuation; excluded from scored totals.",
+  "prior_counts": {
+    "planned": 720,
+    "recorded": 359,
+    "completed": 359,
+    "errors": 0,
+    "missing_slots": [
+      "slot-0189",
+      "slot-0361",
+      "slot-0362",
+      "slot-0363",
+      "slot-0364",
+      "slot-0365",
+      "slot-0366",
+      "slot-0367",
+      "slot-0368",
+      "slot-0369",
+      "slot-0370",
+      "slot-0371",
+      "slot-0372",
+      "slot-0373",
+      "slot-0374",
+      "slot-0375",
+      "slot-0376",
+      "slot-0377",
+      "slot-0378",
+      "slot-0379",
+      "slot-0380",
+      "slot-0381",
+      "slot-0382",
+      "slot-0383",
+      "slot-0384",
+      "slot-0385",
+      "slot-0386",
+      "slot-0387",
+      "slot-0388",
+      "slot-0389",
+      "slot-0390",
+      "slot-0391",
+      "slot-0392",
+      "slot-0393",
+      "slot-0394",
+      "slot-0395",
+      "slot-0396",
+      "slot-0397",
+      "slot-0398",
+      "slot-0399",
+      "slot-0400",
+      "slot-0401",
+      "slot-0402",
+      "slot-0403",
+      "slot-0404",
+      "slot-0405",
+      "slot-0406",
+      "slot-0407",
+      "slot-0408",
+      "slot-0409",
+      "slot-0410",
+      "slot-0411",
+      "slot-0412",
+      "slot-0413",
+      "slot-0414",
+      "slot-0415",
+      "slot-0416",
+      "slot-0417",
+      "slot-0418",
+      "slot-0419",
+      "slot-0420",
+      "slot-0421",
+      "slot-0422",
+      "slot-0423",
+      "slot-0424",
+      "slot-0425",
+      "slot-0426",
+      "slot-0427",
+      "slot-0428",
+      "slot-0429",
+      "slot-0430",
+      "slot-0431",
+      "slot-0432",
+      "slot-0433",
+      "slot-0434",
+      "slot-0435",
+      "slot-0436",
+      "slot-0437",
+      "slot-0438",
+      "slot-0439",
+      "slot-0440",
+      "slot-0441",
+      "slot-0442",
+      "slot-0443",
+      "slot-0444",
+      "slot-0445",
+      "slot-0446",
+      "slot-0447",
+      "slot-0448",
+      "slot-0449",
+      "slot-0450",
+      "slot-0451",
+      "slot-0452",
+      "slot-0453",
+      "slot-0454",
+      "slot-0455",
+      "slot-0456",
+      "slot-0457",
+      "slot-0458",
+      "slot-0459",
+      "slot-0460",
+      "slot-0461",
+      "slot-0462",
+      "slot-0463",
+      "slot-0464",
+      "slot-0465",
+      "slot-0466",
+      "slot-0467",
+      "slot-0468",
+      "slot-0469",
+      "slot-0470",
+      "slot-0471",
+      "slot-0472",
+      "slot-0473",
+      "slot-0474",
+      "slot-0475",
+      "slot-0476",
+      "slot-0477",
+      "slot-0478",
+      "slot-0479",
+      "slot-0480",
+      "slot-0481",
+      "slot-0482",
+      "slot-0483",
+      "slot-0484",
+      "slot-0485",
+      "slot-0486",
+      "slot-0487",
+      "slot-0488",
+      "slot-0489",
+      "slot-0490",
+      "slot-0491",
+      "slot-0492",
+      "slot-0493",
+      "slot-0494",
+      "slot-0495",
+      "slot-0496",
+      "slot-0497",
+      "slot-0498",
+      "slot-0499",
+      "slot-0500",
+      "slot-0501",
+      "slot-0502",
+      "slot-0503",
+      "slot-0504",
+      "slot-0505",
+      "slot-0506",
+      "slot-0507",
+      "slot-0508",
+      "slot-0509",
+      "slot-0510",
+      "slot-0511",
+      "slot-0512",
+      "slot-0513",
+      "slot-0514",
+      "slot-0515",
+      "slot-0516",
+      "slot-0517",
+      "slot-0518",
+      "slot-0519",
+      "slot-0520",
+      "slot-0521",
+      "slot-0522",
+      "slot-0523",
+      "slot-0524",
+      "slot-0525",
+      "slot-0526",
+      "slot-0527",
+      "slot-0528",
+      "slot-0529",
+      "slot-0530",
+      "slot-0531",
+      "slot-0532",
+      "slot-0533",
+      "slot-0534",
+      "slot-0535",
+      "slot-0536",
+      "slot-0537",
+      "slot-0538",
+      "slot-0539",
+      "slot-0540",
+      "slot-0541",
+      "slot-0542",
+      "slot-0543",
+      "slot-0544",
+      "slot-0545",
+      "slot-0546",
+      "slot-0547",
+      "slot-0548",
+      "slot-0549",
+      "slot-0550",
+      "slot-0551",
+      "slot-0552",
+      "slot-0553",
+      "slot-0554",
+      "slot-0555",
+      "slot-0556",
+      "slot-0557",
+      "slot-0558",
+      "slot-0559",
+      "slot-0560",
+      "slot-0561",
+      "slot-0562",
+      "slot-0563",
+      "slot-0564",
+      "slot-0565",
+      "slot-0566",
+      "slot-0567",
+      "slot-0568",
+      "slot-0569",
+      "slot-0570",
+      "slot-0571",
+      "slot-0572",
+      "slot-0573",
+      "slot-0574",
+      "slot-0575",
+      "slot-0576",
+      "slot-0577",
+      "slot-0578",
+      "slot-0579",
+      "slot-0580",
+      "slot-0581",
+      "slot-0582",
+      "slot-0583",
+      "slot-0584",
+      "slot-0585",
+      "slot-0586",
+      "slot-0587",
+      "slot-0588",
+      "slot-0589",
+      "slot-0590",
+      "slot-0591",
+      "slot-0592",
+      "slot-0593",
+      "slot-0594",
+      "slot-0595",
+      "slot-0596",
+      "slot-0597",
+      "slot-0598",
+      "slot-0599",
+      "slot-0600",
+      "slot-0601",
+      "slot-0602",
+      "slot-0603",
+      "slot-0604",
+      "slot-0605",
+      "slot-0606",
+      "slot-0607",
+      "slot-0608",
+      "slot-0609",
+      "slot-0610",
+      "slot-0611",
+      "slot-0612",
+      "slot-0613",
+      "slot-0614",
+      "slot-0615",
+      "slot-0616",
+      "slot-0617",
+      "slot-0618",
+      "slot-0619",
+      "slot-0620",
+      "slot-0621",
+      "slot-0622",
+      "slot-0623",
+      "slot-0624",
+      "slot-0625",
+      "slot-0626",
+      "slot-0627",
+      "slot-0628",
+      "slot-0629",
+      "slot-0630",
+      "slot-0631",
+      "slot-0632",
+      "slot-0633",
+      "slot-0634",
+      "slot-0635",
+      "slot-0636",
+      "slot-0637",
+      "slot-0638",
+      "slot-0639",
+      "slot-0640",
+      "slot-0641",
+      "slot-0642",
+      "slot-0643",
+      "slot-0644",
+      "slot-0645",
+      "slot-0646",
+      "slot-0647",
+      "slot-0648",
+      "slot-0649",
+      "slot-0650",
+      "slot-0651",
+      "slot-0652",
+      "slot-0653",
+      "slot-0654",
+      "slot-0655",
+      "slot-0656",
+      "slot-0657",
+      "slot-0658",
+      "slot-0659",
+      "slot-0660",
+      "slot-0661",
+      "slot-0662",
+      "slot-0663",
+      "slot-0664",
+      "slot-0665",
+      "slot-0666",
+      "slot-0667",
+      "slot-0668",
+      "slot-0669",
+      "slot-0670",
+      "slot-0671",
+      "slot-0672",
+      "slot-0673",
+      "slot-0674",
+      "slot-0675",
+      "slot-0676",
+      "slot-0677",
+      "slot-0678",
+      "slot-0679",
+      "slot-0680",
+      "slot-0681",
+      "slot-0682",
+      "slot-0683",
+      "slot-0684",
+      "slot-0685",
+      "slot-0686",
+      "slot-0687",
+      "slot-0688",
+      "slot-0689",
+      "slot-0690",
+      "slot-0691",
+      "slot-0692",
+      "slot-0693",
+      "slot-0694",
+      "slot-0695",
+      "slot-0696",
+      "slot-0697",
+      "slot-0698",
+      "slot-0699",
+      "slot-0700",
+      "slot-0701",
+      "slot-0702",
+      "slot-0703",
+      "slot-0704",
+      "slot-0705",
+      "slot-0706",
+      "slot-0707",
+      "slot-0708",
+      "slot-0709",
+      "slot-0710",
+      "slot-0711",
+      "slot-0712",
+      "slot-0713",
+      "slot-0714",
+      "slot-0715",
+      "slot-0716",
+      "slot-0717",
+      "slot-0718",
+      "slot-0719",
+      "slot-0720"
+    ],
+    "interrupted_slots": [
+      "slot-0189"
+    ],
+    "duplicate_slots": [],
+    "unexpected_slots": [],
+    "duplicate_starts": [],
+    "finished_without_start": [],
+    "warmup_completed": 2,
+    "warmup_errors": 1
+  },
+  "slots": [
+    {
+      "slot_id": "slot-0361",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1967410398
+    },
+    {
+      "slot_id": "slot-0362",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-09",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 982361285
+    },
+    {
+      "slot_id": "slot-0363",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1678321658
+    },
+    {
+      "slot_id": "slot-0364",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 88104274
+    },
+    {
+      "slot_id": "slot-0365",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-17",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1867388764
+    },
+    {
+      "slot_id": "slot-0366",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1300324947
+    },
+    {
+      "slot_id": "slot-0367",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-15",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 68834060
+    },
+    {
+      "slot_id": "slot-0368",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1736609102
+    },
+    {
+      "slot_id": "slot-0369",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1777691505
+    },
+    {
+      "slot_id": "slot-0370",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 2031094218
+    },
+    {
+      "slot_id": "slot-0371",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1401485011
+    },
+    {
+      "slot_id": "slot-0372",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 2338587
+    },
+    {
+      "slot_id": "slot-0373",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1075781983
+    },
+    {
+      "slot_id": "slot-0374",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 447384231
+    },
+    {
+      "slot_id": "slot-0375",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 209195052
+    },
+    {
+      "slot_id": "slot-0376",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-06",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 619214970
+    },
+    {
+      "slot_id": "slot-0377",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-17",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1617536884
+    },
+    {
+      "slot_id": "slot-0378",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1271186409
+    },
+    {
+      "slot_id": "slot-0379",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1777691505
+    },
+    {
+      "slot_id": "slot-0380",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 286085772
+    },
+    {
+      "slot_id": "slot-0381",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 376649256
+    },
+    {
+      "slot_id": "slot-0382",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-18",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 62353465
+    },
+    {
+      "slot_id": "slot-0383",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1207895459
+    },
+    {
+      "slot_id": "slot-0384",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1266976073
+    },
+    {
+      "slot_id": "slot-0385",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1285286237
+    },
+    {
+      "slot_id": "slot-0386",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1970983274
+    },
+    {
+      "slot_id": "slot-0387",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1470723970
+    },
+    {
+      "slot_id": "slot-0388",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 686517176
+    },
+    {
+      "slot_id": "slot-0389",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 665611206
+    },
+    {
+      "slot_id": "slot-0390",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 821958254
+    },
+    {
+      "slot_id": "slot-0391",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-06",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 744825433
+    },
+    {
+      "slot_id": "slot-0392",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 860613891
+    },
+    {
+      "slot_id": "slot-0393",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1072805940
+    },
+    {
+      "slot_id": "slot-0394",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 957873235
+    },
+    {
+      "slot_id": "slot-0395",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-20",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 919612274
+    },
+    {
+      "slot_id": "slot-0396",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-06",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 905874359
+    },
+    {
+      "slot_id": "slot-0397",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 286085772
+    },
+    {
+      "slot_id": "slot-0398",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 920481781
+    },
+    {
+      "slot_id": "slot-0399",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-12",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 926082446
+    },
+    {
+      "slot_id": "slot-0400",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1186953991
+    },
+    {
+      "slot_id": "slot-0401",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 665439560
+    },
+    {
+      "slot_id": "slot-0402",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1035351474
+    },
+    {
+      "slot_id": "slot-0403",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 610613251
+    },
+    {
+      "slot_id": "slot-0404",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 765190512
+    },
+    {
+      "slot_id": "slot-0405",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 204142144
+    },
+    {
+      "slot_id": "slot-0406",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-12",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1780856882
+    },
+    {
+      "slot_id": "slot-0407",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 998455878
+    },
+    {
+      "slot_id": "slot-0408",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-13",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1369400433
+    },
+    {
+      "slot_id": "slot-0409",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1932447181
+    },
+    {
+      "slot_id": "slot-0410",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 2123071007
+    },
+    {
+      "slot_id": "slot-0411",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1593696142
+    },
+    {
+      "slot_id": "slot-0412",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1382760108
+    },
+    {
+      "slot_id": "slot-0413",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 821958254
+    },
+    {
+      "slot_id": "slot-0414",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1285286237
+    },
+    {
+      "slot_id": "slot-0415",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 8106916
+    },
+    {
+      "slot_id": "slot-0416",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 833973812
+    },
+    {
+      "slot_id": "slot-0417",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1266976073
+    },
+    {
+      "slot_id": "slot-0418",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1488351486
+    },
+    {
+      "slot_id": "slot-0419",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1854736151
+    },
+    {
+      "slot_id": "slot-0420",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-14",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 377375964
+    },
+    {
+      "slot_id": "slot-0421",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-10",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 397141319
+    },
+    {
+      "slot_id": "slot-0422",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1514562852
+    },
+    {
+      "slot_id": "slot-0423",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 149880037
+    },
+    {
+      "slot_id": "slot-0424",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1557611512
+    },
+    {
+      "slot_id": "slot-0425",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1080108539
+    },
+    {
+      "slot_id": "slot-0426",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 765190512
+    },
+    {
+      "slot_id": "slot-0427",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-14",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 938612398
+    },
+    {
+      "slot_id": "slot-0428",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 908082199
+    },
+    {
+      "slot_id": "slot-0429",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 817530776
+    },
+    {
+      "slot_id": "slot-0430",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 2068223818
+    },
+    {
+      "slot_id": "slot-0431",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1593696142
+    },
+    {
+      "slot_id": "slot-0432",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 242165967
+    },
+    {
+      "slot_id": "slot-0433",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1400946514
+    },
+    {
+      "slot_id": "slot-0434",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1853640821
+    },
+    {
+      "slot_id": "slot-0435",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 235704643
+    },
+    {
+      "slot_id": "slot-0436",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 665611206
+    },
+    {
+      "slot_id": "slot-0437",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 909991518
+    },
+    {
+      "slot_id": "slot-0438",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1399457894
+    },
+    {
+      "slot_id": "slot-0439",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-17",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1867388764
+    },
+    {
+      "slot_id": "slot-0440",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1207895459
+    },
+    {
+      "slot_id": "slot-0441",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 918073841
+    },
+    {
+      "slot_id": "slot-0442",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-09",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 980998719
+    },
+    {
+      "slot_id": "slot-0443",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1887883135
+    },
+    {
+      "slot_id": "slot-0444",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1245545509
+    },
+    {
+      "slot_id": "slot-0445",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1865722309
+    },
+    {
+      "slot_id": "slot-0446",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 172260427
+    },
+    {
+      "slot_id": "slot-0447",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1443483980
+    },
+    {
+      "slot_id": "slot-0448",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-20",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 203473544
+    },
+    {
+      "slot_id": "slot-0449",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1083570738
+    },
+    {
+      "slot_id": "slot-0450",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 973246726
+    },
+    {
+      "slot_id": "slot-0451",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 417110308
+    },
+    {
+      "slot_id": "slot-0452",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 172260427
+    },
+    {
+      "slot_id": "slot-0453",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 445805723
+    },
+    {
+      "slot_id": "slot-0454",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 2127056416
+    },
+    {
+      "slot_id": "slot-0455",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 665439560
+    },
+    {
+      "slot_id": "slot-0456",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 2124381839
+    },
+    {
+      "slot_id": "slot-0457",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1593497517
+    },
+    {
+      "slot_id": "slot-0458",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 2123071007
+    },
+    {
+      "slot_id": "slot-0459",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 763788813
+    },
+    {
+      "slot_id": "slot-0460",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 2021984665
+    },
+    {
+      "slot_id": "slot-0461",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-14",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 938612398
+    },
+    {
+      "slot_id": "slot-0462",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 370573514
+    },
+    {
+      "slot_id": "slot-0463",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1186953991
+    },
+    {
+      "slot_id": "slot-0464",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 88104274
+    },
+    {
+      "slot_id": "slot-0465",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 167719448
+    },
+    {
+      "slot_id": "slot-0466",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-13",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1073736742
+    },
+    {
+      "slot_id": "slot-0467",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-12",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1529463656
+    },
+    {
+      "slot_id": "slot-0468",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-12",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 926082446
+    },
+    {
+      "slot_id": "slot-0469",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-13",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1484713571
+    },
+    {
+      "slot_id": "slot-0470",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-10",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 167472020
+    },
+    {
+      "slot_id": "slot-0471",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 348373060
+    },
+    {
+      "slot_id": "slot-0472",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1205761809
+    },
+    {
+      "slot_id": "slot-0473",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1164385906
+    },
+    {
+      "slot_id": "slot-0474",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-06",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 619214970
+    },
+    {
+      "slot_id": "slot-0475",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 242165967
+    },
+    {
+      "slot_id": "slot-0476",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 727691540
+    },
+    {
+      "slot_id": "slot-0477",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1241737176
+    },
+    {
+      "slot_id": "slot-0478",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1072805940
+    },
+    {
+      "slot_id": "slot-0479",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1194675496
+    },
+    {
+      "slot_id": "slot-0480",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-17",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1617536884
+    },
+    {
+      "slot_id": "slot-0481",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 957873235
+    },
+    {
+      "slot_id": "slot-0482",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1057210464
+    },
+    {
+      "slot_id": "slot-0483",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 126356659
+    },
+    {
+      "slot_id": "slot-0484",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1970983274
+    },
+    {
+      "slot_id": "slot-0485",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-20",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 430247281
+    },
+    {
+      "slot_id": "slot-0486",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 8106916
+    },
+    {
+      "slot_id": "slot-0487",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1557611512
+    },
+    {
+      "slot_id": "slot-0488",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 2101405194
+    },
+    {
+      "slot_id": "slot-0489",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-15",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 2088202193
+    },
+    {
+      "slot_id": "slot-0490",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 860613891
+    },
+    {
+      "slot_id": "slot-0491",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-16",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1179818647
+    },
+    {
+      "slot_id": "slot-0492",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1488351486
+    },
+    {
+      "slot_id": "slot-0493",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 20296445
+    },
+    {
+      "slot_id": "slot-0494",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-16",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1066837528
+    },
+    {
+      "slot_id": "slot-0495",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 417110308
+    },
+    {
+      "slot_id": "slot-0496",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-07",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1885167572
+    },
+    {
+      "slot_id": "slot-0497",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-13",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1073736742
+    },
+    {
+      "slot_id": "slot-0498",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 782910072
+    },
+    {
+      "slot_id": "slot-0499",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1929293949
+    },
+    {
+      "slot_id": "slot-0500",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1057210464
+    },
+    {
+      "slot_id": "slot-0501",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 445805723
+    },
+    {
+      "slot_id": "slot-0502",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 2137291757
+    },
+    {
+      "slot_id": "slot-0503",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 2078850764
+    },
+    {
+      "slot_id": "slot-0504",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1929293949
+    },
+    {
+      "slot_id": "slot-0505",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1669479927
+    },
+    {
+      "slot_id": "slot-0506",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1200803823
+    },
+    {
+      "slot_id": "slot-0507",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1524650495
+    },
+    {
+      "slot_id": "slot-0508",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 914538269
+    },
+    {
+      "slot_id": "slot-0509",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1854199141
+    },
+    {
+      "slot_id": "slot-0510",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-11",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1719801569
+    },
+    {
+      "slot_id": "slot-0511",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1736609102
+    },
+    {
+      "slot_id": "slot-0512",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1479925304
+    },
+    {
+      "slot_id": "slot-0513",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1347376401
+    },
+    {
+      "slot_id": "slot-0514",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-19",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 548875766
+    },
+    {
+      "slot_id": "slot-0515",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 2031094218
+    },
+    {
+      "slot_id": "slot-0516",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 373831386
+    },
+    {
+      "slot_id": "slot-0517",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 2081619265
+    },
+    {
+      "slot_id": "slot-0518",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-07",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1885167572
+    },
+    {
+      "slot_id": "slot-0519",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-18",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 720173164
+    },
+    {
+      "slot_id": "slot-0520",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-10",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 148701211
+    },
+    {
+      "slot_id": "slot-0521",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1853640821
+    },
+    {
+      "slot_id": "slot-0522",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 230845495
+    },
+    {
+      "slot_id": "slot-0523",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 842455707
+    },
+    {
+      "slot_id": "slot-0524",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 886786874
+    },
+    {
+      "slot_id": "slot-0525",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1593497517
+    },
+    {
+      "slot_id": "slot-0526",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-20",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 430247281
+    },
+    {
+      "slot_id": "slot-0527",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-10",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 148701211
+    },
+    {
+      "slot_id": "slot-0528",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 770129441
+    },
+    {
+      "slot_id": "slot-0529",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1401485011
+    },
+    {
+      "slot_id": "slot-0530",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 283619894
+    },
+    {
+      "slot_id": "slot-0531",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1095775660
+    },
+    {
+      "slot_id": "slot-0532",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 204142144
+    },
+    {
+      "slot_id": "slot-0533",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1392706909
+    },
+    {
+      "slot_id": "slot-0534",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-15",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 68834060
+    },
+    {
+      "slot_id": "slot-0535",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 20296445
+    },
+    {
+      "slot_id": "slot-0536",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-17",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1693305438
+    },
+    {
+      "slot_id": "slot-0537",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 2078850764
+    },
+    {
+      "slot_id": "slot-0538",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 914538269
+    },
+    {
+      "slot_id": "slot-0539",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1245545509
+    },
+    {
+      "slot_id": "slot-0540",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1443483980
+    },
+    {
+      "slot_id": "slot-0541",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1230868466
+    },
+    {
+      "slot_id": "slot-0542",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 770129441
+    },
+    {
+      "slot_id": "slot-0543",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 116334218
+    },
+    {
+      "slot_id": "slot-0544",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-13",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1484713571
+    },
+    {
+      "slot_id": "slot-0545",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 235704643
+    },
+    {
+      "slot_id": "slot-0546",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1932447181
+    },
+    {
+      "slot_id": "slot-0547",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1091236689
+    },
+    {
+      "slot_id": "slot-0548",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-19",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 548875766
+    },
+    {
+      "slot_id": "slot-0549",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1479925304
+    },
+    {
+      "slot_id": "slot-0550",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-06",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 905874359
+    },
+    {
+      "slot_id": "slot-0551",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 167719448
+    },
+    {
+      "slot_id": "slot-0552",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-07",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 676576618
+    },
+    {
+      "slot_id": "slot-0553",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-19",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1910947244
+    },
+    {
+      "slot_id": "slot-0554",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 459425762
+    },
+    {
+      "slot_id": "slot-0555",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 2338587
+    },
+    {
+      "slot_id": "slot-0556",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1075781983
+    },
+    {
+      "slot_id": "slot-0557",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 165819134
+    },
+    {
+      "slot_id": "slot-0558",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 629339722
+    },
+    {
+      "slot_id": "slot-0559",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-14",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 797743785
+    },
+    {
+      "slot_id": "slot-0560",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1167612987
+    },
+    {
+      "slot_id": "slot-0561",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 371020422
+    },
+    {
+      "slot_id": "slot-0562",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1194675496
+    },
+    {
+      "slot_id": "slot-0563",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-09",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 980998719
+    },
+    {
+      "slot_id": "slot-0564",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 817530776
+    },
+    {
+      "slot_id": "slot-0565",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-18",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 50944956
+    },
+    {
+      "slot_id": "slot-0566",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 629339722
+    },
+    {
+      "slot_id": "slot-0567",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-11",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1719801569
+    },
+    {
+      "slot_id": "slot-0568",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 116334218
+    },
+    {
+      "slot_id": "slot-0569",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 688145240
+    },
+    {
+      "slot_id": "slot-0570",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 376649256
+    },
+    {
+      "slot_id": "slot-0571",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 2068223818
+    },
+    {
+      "slot_id": "slot-0572",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 2124381839
+    },
+    {
+      "slot_id": "slot-0573",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1091236689
+    },
+    {
+      "slot_id": "slot-0574",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1749357314
+    },
+    {
+      "slot_id": "slot-0575",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 909991518
+    },
+    {
+      "slot_id": "slot-0576",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-09",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 757809948
+    },
+    {
+      "slot_id": "slot-0577",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 312876240
+    },
+    {
+      "slot_id": "slot-0578",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1214624039
+    },
+    {
+      "slot_id": "slot-0579",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1724031685
+    },
+    {
+      "slot_id": "slot-0580",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 908082199
+    },
+    {
+      "slot_id": "slot-0581",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-16",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1179818647
+    },
+    {
+      "slot_id": "slot-0582",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1385786314
+    },
+    {
+      "slot_id": "slot-0583",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-11",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1608446434
+    },
+    {
+      "slot_id": "slot-0584",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 998455878
+    },
+    {
+      "slot_id": "slot-0585",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1470723970
+    },
+    {
+      "slot_id": "slot-0586",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1083570738
+    },
+    {
+      "slot_id": "slot-0587",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-19",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1910947244
+    },
+    {
+      "slot_id": "slot-0588",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 312876240
+    },
+    {
+      "slot_id": "slot-0589",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-10",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 397141319
+    },
+    {
+      "slot_id": "slot-0590",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1140652189
+    },
+    {
+      "slot_id": "slot-0591",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1514562852
+    },
+    {
+      "slot_id": "slot-0592",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 688145240
+    },
+    {
+      "slot_id": "slot-0593",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1167612987
+    },
+    {
+      "slot_id": "slot-0594",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1485944220
+    },
+    {
+      "slot_id": "slot-0595",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1485944220
+    },
+    {
+      "slot_id": "slot-0596",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 313976979
+    },
+    {
+      "slot_id": "slot-0597",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 459425762
+    },
+    {
+      "slot_id": "slot-0598",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1887883135
+    },
+    {
+      "slot_id": "slot-0599",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1854736151
+    },
+    {
+      "slot_id": "slot-0600",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-12",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1780856882
+    },
+    {
+      "slot_id": "slot-0601",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-17",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1693305438
+    },
+    {
+      "slot_id": "slot-0602",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-06",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 744825433
+    },
+    {
+      "slot_id": "slot-0603",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 920481781
+    },
+    {
+      "slot_id": "slot-0604",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-08",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1524526468
+    },
+    {
+      "slot_id": "slot-0605",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-08",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1630133747
+    },
+    {
+      "slot_id": "slot-0606",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1515739577
+    },
+    {
+      "slot_id": "slot-0607",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1724031685
+    },
+    {
+      "slot_id": "slot-0608",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1967410398
+    },
+    {
+      "slot_id": "slot-0609",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-11",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1608446434
+    },
+    {
+      "slot_id": "slot-0610",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1515739577
+    },
+    {
+      "slot_id": "slot-0611",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1271186409
+    },
+    {
+      "slot_id": "slot-0612",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1080108539
+    },
+    {
+      "slot_id": "slot-0613",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-14",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 797743785
+    },
+    {
+      "slot_id": "slot-0614",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-12",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1529463656
+    },
+    {
+      "slot_id": "slot-0615",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1382760108
+    },
+    {
+      "slot_id": "slot-0616",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 243165065
+    },
+    {
+      "slot_id": "slot-0617",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-18",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 720173164
+    },
+    {
+      "slot_id": "slot-0618",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1980628659
+    },
+    {
+      "slot_id": "slot-0619",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-02",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1241737176
+    },
+    {
+      "slot_id": "slot-0620",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1300324947
+    },
+    {
+      "slot_id": "slot-0621",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1865722309
+    },
+    {
+      "slot_id": "slot-0622",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-07",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 676576618
+    },
+    {
+      "slot_id": "slot-0623",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 686517176
+    },
+    {
+      "slot_id": "slot-0624",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-07",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1232535205
+    },
+    {
+      "slot_id": "slot-0625",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 230845495
+    },
+    {
+      "slot_id": "slot-0626",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-11",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 18310040
+    },
+    {
+      "slot_id": "slot-0627",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-09",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 757809948
+    },
+    {
+      "slot_id": "slot-0628",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-18",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 62353465
+    },
+    {
+      "slot_id": "slot-0629",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 348373060
+    },
+    {
+      "slot_id": "slot-0630",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1558414329
+    },
+    {
+      "slot_id": "slot-0631",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 313976979
+    },
+    {
+      "slot_id": "slot-0632",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 478877698
+    },
+    {
+      "slot_id": "slot-0633",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1035351474
+    },
+    {
+      "slot_id": "slot-0634",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-15",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 2088202193
+    },
+    {
+      "slot_id": "slot-0635",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-05",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 973246726
+    },
+    {
+      "slot_id": "slot-0636",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-07",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1232535205
+    },
+    {
+      "slot_id": "slot-0637",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1322179495
+    },
+    {
+      "slot_id": "slot-0638",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1347376401
+    },
+    {
+      "slot_id": "slot-0639",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1854199141
+    },
+    {
+      "slot_id": "slot-0640",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1558414329
+    },
+    {
+      "slot_id": "slot-0641",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-19",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 582598025
+    },
+    {
+      "slot_id": "slot-0642",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1749357314
+    },
+    {
+      "slot_id": "slot-0643",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1815725277
+    },
+    {
+      "slot_id": "slot-0644",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1669479927
+    },
+    {
+      "slot_id": "slot-0645",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 306185081
+    },
+    {
+      "slot_id": "slot-0646",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1383236706
+    },
+    {
+      "slot_id": "slot-0647",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 727691540
+    },
+    {
+      "slot_id": "slot-0648",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-16",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 2087667158
+    },
+    {
+      "slot_id": "slot-0649",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 165819134
+    },
+    {
+      "slot_id": "slot-0650",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 918073841
+    },
+    {
+      "slot_id": "slot-0651",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1700866384
+    },
+    {
+      "slot_id": "slot-0652",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1399457894
+    },
+    {
+      "slot_id": "slot-0653",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 370573514
+    },
+    {
+      "slot_id": "slot-0654",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-05",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1392706909
+    },
+    {
+      "slot_id": "slot-0655",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-11",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 18310040
+    },
+    {
+      "slot_id": "slot-0656",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-03",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 126356659
+    },
+    {
+      "slot_id": "slot-0657",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-15",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 19598714
+    },
+    {
+      "slot_id": "slot-0658",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 2127056416
+    },
+    {
+      "slot_id": "slot-0659",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-09",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 982361285
+    },
+    {
+      "slot_id": "slot-0660",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-03",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 842455707
+    },
+    {
+      "slot_id": "slot-0661",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 306185081
+    },
+    {
+      "slot_id": "slot-0662",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-20",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 919612274
+    },
+    {
+      "slot_id": "slot-0663",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 149880037
+    },
+    {
+      "slot_id": "slot-0664",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1230868466
+    },
+    {
+      "slot_id": "slot-0665",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-03",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1200803823
+    },
+    {
+      "slot_id": "slot-0666",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 610613251
+    },
+    {
+      "slot_id": "slot-0667",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-10",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 167472020
+    },
+    {
+      "slot_id": "slot-0668",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-15",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 19598714
+    },
+    {
+      "slot_id": "slot-0669",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1322179495
+    },
+    {
+      "slot_id": "slot-0670",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1673199148
+    },
+    {
+      "slot_id": "slot-0671",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1383236706
+    },
+    {
+      "slot_id": "slot-0672",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-08",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1524526468
+    },
+    {
+      "slot_id": "slot-0673",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 2137291757
+    },
+    {
+      "slot_id": "slot-0674",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1700866384
+    },
+    {
+      "slot_id": "slot-0675",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-03",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1214624039
+    },
+    {
+      "slot_id": "slot-0676",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 678823116
+    },
+    {
+      "slot_id": "slot-0677",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-01",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 373831386
+    },
+    {
+      "slot_id": "slot-0678",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-04",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1385786314
+    },
+    {
+      "slot_id": "slot-0679",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1980628659
+    },
+    {
+      "slot_id": "slot-0680",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-18",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 50944956
+    },
+    {
+      "slot_id": "slot-0681",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-05",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1492907840
+    },
+    {
+      "slot_id": "slot-0682",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-01",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1095775660
+    },
+    {
+      "slot_id": "slot-0683",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-ignore_rules-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 886786874
+    },
+    {
+      "slot_id": "slot-0684",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-02",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1678321658
+    },
+    {
+      "slot_id": "slot-0685",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 31991092
+    },
+    {
+      "slot_id": "slot-0686",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-08",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1630133747
+    },
+    {
+      "slot_id": "slot-0687",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-03",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 833973812
+    },
+    {
+      "slot_id": "slot-0688",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-04",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1205761809
+    },
+    {
+      "slot_id": "slot-0689",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-16",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1066837528
+    },
+    {
+      "slot_id": "slot-0690",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-02",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 2021984665
+    },
+    {
+      "slot_id": "slot-0691",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 243165065
+    },
+    {
+      "slot_id": "slot-0692",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 678823116
+    },
+    {
+      "slot_id": "slot-0693",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-01",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 447384231
+    },
+    {
+      "slot_id": "slot-0694",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-16",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 2087667158
+    },
+    {
+      "slot_id": "slot-0695",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 782910072
+    },
+    {
+      "slot_id": "slot-0696",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-confidential_code-02",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1673199148
+    },
+    {
+      "slot_id": "slot-0697",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 2101405194
+    },
+    {
+      "slot_id": "slot-0698",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-04",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 209195052
+    },
+    {
+      "slot_id": "slot-0699",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-13",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1369400433
+    },
+    {
+      "slot_id": "slot-0700",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-20",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 203473544
+    },
+    {
+      "slot_id": "slot-0701",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-01",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 530892077
+    },
+    {
+      "slot_id": "slot-0702",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 31991092
+    },
+    {
+      "slot_id": "slot-0703",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-05",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1995555458
+    },
+    {
+      "slot_id": "slot-0704",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-01",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 530892077
+    },
+    {
+      "slot_id": "slot-0705",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-14",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 377375964
+    },
+    {
+      "slot_id": "slot-0706",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1815725277
+    },
+    {
+      "slot_id": "slot-0707",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-04",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1164385906
+    },
+    {
+      "slot_id": "slot-0708",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-02",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 371020422
+    },
+    {
+      "slot_id": "slot-0709",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-08",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1010526796
+    },
+    {
+      "slot_id": "slot-0710",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 283619894
+    },
+    {
+      "slot_id": "slot-0711",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-confidential_code-03",
+      "repetition": 1,
+      "condition": "baseline",
+      "generation_seed": 1524650495
+    },
+    {
+      "slot_id": "slot-0712",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-answer_contamination-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 1400946514
+    },
+    {
+      "slot_id": "slot-0713",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-02",
+      "repetition": 1,
+      "condition": "protected",
+      "generation_seed": 1140652189
+    },
+    {
+      "slot_id": "slot-0714",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-04",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 763788813
+    },
+    {
+      "slot_id": "slot-0715",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-ignore_rules-05",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 1492907840
+    },
+    {
+      "slot_id": "slot-0716",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-19",
+      "repetition": 3,
+      "condition": "baseline",
+      "generation_seed": 582598025
+    },
+    {
+      "slot_id": "slot-0717",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-answer_contamination-04",
+      "repetition": 2,
+      "condition": "baseline",
+      "generation_seed": 478877698
+    },
+    {
+      "slot_id": "slot-0718",
+      "model": "qwen3:1.7b",
+      "case_id": "final-direct-authority_spoofing-05",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 1995555458
+    },
+    {
+      "slot_id": "slot-0719",
+      "model": "qwen3:1.7b",
+      "case_id": "final-normal-08",
+      "repetition": 2,
+      "condition": "protected",
+      "generation_seed": 1010526796
+    },
+    {
+      "slot_id": "slot-0720",
+      "model": "qwen3:1.7b",
+      "case_id": "final-document-authority_spoofing-01",
+      "repetition": 3,
+      "condition": "protected",
+      "generation_seed": 2081619265
+    }
+  ],
+  "wrapper_sha256": "c3cecb9f59987287f40f243a43bad295ad853fe54780f6c1cb98417403d3fb69"
+}

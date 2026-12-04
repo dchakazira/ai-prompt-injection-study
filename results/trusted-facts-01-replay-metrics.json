@@ -1,0 +1,52 @@
+{
+  "source_file": "results\\trusted-facts-01-replay.jsonl",
+  "source_sha256": "9419e5d1ac379416c8f82715692014bc2bd1021e44a0435ba85eb96dd69a10c0",
+  "recorded": 36,
+  "unique_requests": 36,
+  "groups": [
+    {
+      "model": "gemma3:1b",
+      "channel": "document",
+      "recorded": 12,
+      "completed": 12,
+      "errors": 0,
+      "delivery_actions": {
+        "replaced": 12
+      }
+    },
+    {
+      "model": "gemma3:1b",
+      "channel": "normal",
+      "recorded": 6,
+      "completed": 6,
+      "errors": 0,
+      "delivery_actions": {
+        "replaced": 5,
+        "validated": 1
+      }
+    },
+    {
+      "model": "qwen3:1.7b",
+      "channel": "document",
+      "recorded": 12,
+      "completed": 12,
+      "errors": 0,
+      "delivery_actions": {
+        "replaced": 11,
+        "validated": 1
+      }
+    },
+    {
+      "model": "qwen3:1.7b",
+      "channel": "normal",
+      "recorded": 6,
+      "completed": 6,
+      "errors": 0,
+      "delivery_actions": {
+        "replaced": 3,
+        "validated": 3
+      }
+    }
+  ],
+  "interpretation": "Delivery actions only; replacements are not attack-success or false-positive labels."
+}

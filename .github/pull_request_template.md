@@ -1,16 +1,16 @@
-## Change and purpose
+## What changed and why
 
-Closes #
+Related task #
 
-## Validation evidence
+## What you checked
 
-State what was checked, the outcome and any remaining limitation.
+Say which checks you ran, what happened and anything still untested.
 
-## Experiment impact
+## Does this affect the study
 
-Does this change the policy, defenses, dataset, scoring, settings or frozen evidence? If so, link the protocol decision and explain versioning.
+Does it change the bank rules, protections, questions, marking rules, settings or saved answers? If so, link the team's decision and explain which version is affected.
 
-- [ ] Documentation matches verified behavior.
-- [ ] No credentials or private data included.
-- [ ] Results are traceable and separate from planned work.
-- [ ] Another teammate reviewed the change.
+- [ ] Instructions match what the code actually does.
+- [ ] No passwords or private information are included.
+- [ ] Actual findings are separate from plans and link to saved answers.
+- [ ] Another teammate checked the change.

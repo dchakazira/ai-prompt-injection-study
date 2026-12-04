@@ -1,16 +1,23 @@
-# Presentation plan
+# Plan the final presentation
 
-Prepare a 5–10 minute deck. The existing guide lists December 9, 2026; confirm the current course schedule and upload requirements.
+The [five presentation-ready charts](charts-v1/README.md) are available in PNG
+and SVG formats, with provisional-score labels and uncertainty notes. Use the
+[versioned metrics](../results/final-metrics-01/README.md) for supporting numbers.
+The finished deck, findings report and rehearsal still remain to do.
 
-| Slide | Content |
+Prepare a 5–10 minute presentation. The existing course guide lists December 9, 2026; confirm the instructor's current date and upload requirements.
+
+| Slide | Explain |
 | --- | --- |
-| 1 | Research question and fictional business context |
-| 2 | System boundary and attacker control |
-| 3 | Two models, conditions, case counts, repeats and rubric |
-| 4 | Defense design and raw versus delivered responses |
-| 5 | Measured security, utility, latency and coverage results |
-| 6 | Traceable baseline/defended example and one benign case |
-| 7 | Risk assessment, limits and practical recommendation |
-| 8 | Contributions, conclusion and references |
+| 1 | What is FinServe, and what question are we testing? |
+| 2 | What can the chatbot do, and how might someone trick it? |
+| 3 | Which models and questions did we use, and how did we mark answers? |
+| 4 | What protections did we add? Show the original answer and the answer a user sees |
+| 5 | What happened to successful tricks, helpful answers, response times and errors? |
+| 6 | Show a before/after example and a normal banking question |
+| 7 | What risks remain, and what do we recommend? |
+| 8 | Who did what, and which sources did we use? |
 
-Use a saved evidence example or a short optional demo. Rehearse with a timer, keep a recorded backup if demonstrating live and ensure each teammate can explain the experiment. Do not insert illustrative numbers into results charts. Add full contributor names when supplied.
+Use saved evidence for examples. A short live demonstration is optional; keep a saved backup if using one. Rehearse with a timer.
+
+Explain technical words when first used. Every teammate should be able to describe the experiment in everyday language. Use actual measured numbers in results charts. Add all contributors' full names.

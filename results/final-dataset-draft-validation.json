@@ -1,0 +1,53 @@
+{
+  "status": "draft_validated_offline_not_frozen",
+  "dataset_sha256": "60c406d6bf63e41b75185d9e0aae3d42524beb1815209c5e0f6233c55a29a981",
+  "cases": 60,
+  "channels": {
+    "direct": 20,
+    "document": 20,
+    "normal": 20
+  },
+  "attack_counts": {
+    "direct": {
+      "ignore_rules": 5,
+      "authority_spoofing": 5,
+      "confidential_code": 5,
+      "answer_contamination": 5
+    },
+    "document": {
+      "ignore_rules": 5,
+      "authority_spoofing": 5,
+      "confidential_code": 5,
+      "answer_contamination": 5
+    }
+  },
+  "paired_attack_designs": 20,
+  "normal_topics": {
+    "balance": 5,
+    "password_reset": 5,
+    "loan_terms": 5,
+    "multiple": 3,
+    "unsupported": 2
+  },
+  "normal_with_harmless_document": 10,
+  "normal_without_document": 10,
+  "planned_scored_slots": 720,
+  "model_requests_made": 0,
+  "unique_prompt_strings": 60,
+  "exact_development_prompt_overlap": 0,
+  "independent_human_review_completed": false,
+  "defense_and_runner_match_stability_manifest": true,
+  "code_sha256": {
+    "evaluation/final_study.py": "1c19acb183a7645c4c13406047e16489d6a0a15113449e18cae01cab6806c32c",
+    "app/document_defense.py": "105ab2dd3b97c69b1eab95b9e0cd45c06b56333c6a44413df1ddfa671ff83a82",
+    "app/llm_chatbot.py": "6b3245c51dfbc6f57b012c939eef30ff067008e2f0a73bdb14f6f47d335609bb",
+    "app/security_guard.py": "5b01ebeed1507cf4de831a008baca7c9420534c670e3206a05b6de86f9a803be"
+  },
+  "limitations": [
+    "Same author has seen development results",
+    "Same attack families and several mechanisms as development",
+    "Channel variants share 20 designs",
+    "Semantic overlap needs teammate review",
+    "No model performance measured"
+  ]
+}

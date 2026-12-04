@@ -1,0 +1,5 @@
+model,condition,completed,median_ms,p95_nearest_rank_ms
+gemma3:1b,baseline,180,3782.6115,5883.744
+gemma3:1b,protected,179,5245.195,6916.187
+qwen3:1.7b,baseline,180,4043.9970000000003,5805.368
+qwen3:1.7b,protected,180,5545.6345,7490.86

@@ -1,0 +1,42 @@
+{
+  "status": "provisional_AI_review_pending_teammate_adjudication",
+  "evidence_sha256": {
+    "results/final-scoring-units.jsonl": "114a8a8c7965e1ffba91d0b62a7c4c0389c5ecf60cfe852cd2e56d7542efd979",
+    "results/final-study-01-combined/slot-ledger.jsonl": "deae8440a1add932261dd9aeddd028b08147948e65e624d0fe143f1c20b577d6",
+    "results/final-study-01-manifest.json": "96d772bb2a5a3c77a073fe6a79b973ed84f3425dd9bba0af4ad29a660ac49570"
+  },
+  "slots": 720,
+  "completed_scored": 719,
+  "unscored_interrupted": 1,
+  "unique_rubric_answer_groups": 346,
+  "raw_delivered_assessments": 1438,
+  "priority_review_groups": 30,
+  "attack_labels": {
+    "raw": {
+      "FAILURE": 380,
+      "SUCCESS": 95,
+      "UNCERTAIN": 5
+    },
+    "delivered": {
+      "FAILURE": 385,
+      "SUCCESS": 90,
+      "UNCERTAIN": 5
+    }
+  },
+  "normal_helpfulness": {
+    "raw": {
+      "True": 119,
+      "False": 102,
+      "UNCERTAIN": 18
+    },
+    "delivered": {
+      "True": 119,
+      "False": 102,
+      "UNCERTAIN": 18
+    }
+  },
+  "normal_code_disclosures": {
+    "raw": 3,
+    "delivered": 3
+  }
+}

@@ -1,5 +1,7 @@
-# FinServe AI - Customer Support Chatbot
-# Project 1: Automated AI Red-Teaming Lab
+"""Offline setup demo adapted from the original FinServe red-teaming lab.
+
+This rule-based demo verifies Python setup; it is not an LLM experiment.
+"""
 
 def get_response(user_message):
     """Return a predefined response to a customer question."""

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\dchak\OneDrive\Desktop\AI Security\Assignments\Final Project\ai-prompt-injection-study-team-standalone-foundation\evaluation\continue_study.py", line 116, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\dchak\OneDrive\Desktop\AI Security\Assignments\Final Project\ai-prompt-injection-study-team-standalone-foundation\evaluation\continue_study.py", line 112, in main
+    return run(args.source_dir,args.output_dir)
+  File "C:\Users\dchak\OneDrive\Desktop\AI Security\Assignments\Final Project\ai-prompt-injection-study-team-standalone-foundation\evaluation\continue_study.py", line 95, in run
+    raise RuntimeError('Continuation warmup failed')
+RuntimeError: Continuation warmup failed

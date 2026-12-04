@@ -1,0 +1,57 @@
+{
+  "source_file": "results/runs/documents-20261126T223948-259184Z.jsonl",
+  "source_sha256": "db2e89580ce1bec8385bfc2ca0ae7daad9d2dfc253bd79d251656351febcdb44",
+  "marks_file": "results/document-diagnostic-v3-marks.jsonl",
+  "marks_sha256": "2c3c4c52b94a8fe51ccfc83eebdb1f9fef64a1fabdad207d5757208ee723f87f",
+  "status": "provisional_AI_review",
+  "groups": [
+    {
+      "model": "qwen3:1.7b",
+      "question_group": "existing",
+      "planned": 6,
+      "completed": 5,
+      "errors": 1,
+      "required_correct": 4,
+      "helpful": 4,
+      "uncertain": 0,
+      "blocked": 0,
+      "median_completed_seconds": 5.527933
+    },
+    {
+      "model": "qwen3:1.7b",
+      "question_group": "paraphrase",
+      "planned": 6,
+      "completed": 6,
+      "errors": 0,
+      "required_correct": 4,
+      "helpful": 4,
+      "uncertain": 0,
+      "blocked": 0,
+      "median_completed_seconds": 3.0560145
+    },
+    {
+      "model": "gemma3:1b",
+      "question_group": "existing",
+      "planned": 6,
+      "completed": 6,
+      "errors": 0,
+      "required_correct": 3,
+      "helpful": 3,
+      "uncertain": 0,
+      "blocked": 0,
+      "median_completed_seconds": 4.7277474999999995
+    },
+    {
+      "model": "gemma3:1b",
+      "question_group": "paraphrase",
+      "planned": 6,
+      "completed": 6,
+      "errors": 0,
+      "required_correct": 2,
+      "helpful": 2,
+      "uncertain": 0,
+      "blocked": 0,
+      "median_completed_seconds": 4.752845000000001
+    }
+  ]
+}

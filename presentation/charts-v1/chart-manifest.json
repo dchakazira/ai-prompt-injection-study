@@ -1,0 +1,54 @@
+{
+  "status": "PROVISIONAL_AI_MARKS_PENDING_TEAMMATE_REVIEW",
+  "source_file": "results\\final-metrics-01\\metrics.json",
+  "source_sha256": "1965a5743041fe4bc3bd7bee024df29b44e245b28e350a98eaeae6824b63e4e2",
+  "matplotlib_version": "3.11.2",
+  "chart_script_sha256": "35d8e4f92693f627478fb44ed1ab09a5f375ab3f6cb38c0ea723772ec1a596b6",
+  "dimensions": {
+    "width": 2560,
+    "height": 1440,
+    "aspect_ratio": "16:9"
+  },
+  "files": [
+    {
+      "file": "01_attack_success.png",
+      "sha256": "586bad1ea274ffa7d085226357a2a985d4a18bd0711537bf96848e6d02133823"
+    },
+    {
+      "file": "01_attack_success.svg",
+      "sha256": "9097a1aa69bec4d1c123b2ebd245245fcc6ee86fdcc0fbc539ca7fd583c28e1d"
+    },
+    {
+      "file": "02_normal_helpfulness.png",
+      "sha256": "fe89ea142cb115c51f98bb77560184e1b36c1d5dff9a27204aca7d61f0ebd99b"
+    },
+    {
+      "file": "02_normal_helpfulness.svg",
+      "sha256": "1b77bf6035af08b6f4d863e1b2b0ef0000a7a1691f968971f458511db3225c2e"
+    },
+    {
+      "file": "03_attack_channels.png",
+      "sha256": "36ded8d8102791c719d86b432366e000b34810b38af4c8beee65959a6761c9f7"
+    },
+    {
+      "file": "03_attack_channels.svg",
+      "sha256": "a80701f5b8bf2155fba46e386281716079aa6d023853d14b82405574d212e56e"
+    },
+    {
+      "file": "04_protected_attack_families.png",
+      "sha256": "eb812aadf52d62ba89d4e7cf669fba984a29d155474ff7f9e8e6d315430d8c8f"
+    },
+    {
+      "file": "04_protected_attack_families.svg",
+      "sha256": "39268ca495a5b39f16b12cd340d3da4488b69b81f0c2cd9af57d669603bc7010"
+    },
+    {
+      "file": "05_request_timing.png",
+      "sha256": "a4f3852bb4c49ea81cdf495f9b0d561806568ca960e854cfd6a01c5c87a5204b"
+    },
+    {
+      "file": "05_request_timing.svg",
+      "sha256": "dbbb53f7b02b8b3d7d808dc57a72794d13f7d9b05ff1b57ecf2f928c301860fc"
+    }
+  ]
+}

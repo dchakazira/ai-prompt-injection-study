@@ -1,5 +1,8 @@
 # Local environments and Python caches
 .venv/
+.chart-deps/
+.chart-cache/
+deliverables/
 venv/
 env/
 __pycache__/
@@ -30,7 +33,28 @@ results/runs/*
 
 # Editor and operating-system files
 .idea/
-.vscode/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+!.vscode/settings.json
 .DS_Store
 Thumbs.db
 *.log
+
+# Existing synthetic study evidence reviewed for this private team upload.
+!results/runs/documents-20261126T203121-836087Z.jsonl
+!results/runs/documents-20261126T204140-391219Z.jsonl
+!results/runs/documents-20261126T205705-620484Z.jsonl
+!results/runs/documents-20261126T223948-259184Z.jsonl
+!results/runs/documents-20261126T224829-562591Z.jsonl
+!results/runs/documents-20261126T225103-317854Z.jsonl
+!results/runs/final-study-01/
+!results/runs/final-study-01-continuation-01/
+!results/runs/final-study-01-continuation-02/
+!results/runs/final-study-01-continuation-03/
+!results/runs/normal-questions-20261124T072928-658811Z.jsonl
+!results/runs/stability-01/
+!results/runs/trusted-facts-01-smoke-gemma.jsonl
+!results/runs/trusted-facts-01.jsonl
+!results/runs/trusted-facts-02.jsonl

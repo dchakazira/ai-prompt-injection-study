@@ -1,45 +1,105 @@
-# FinServe team setup
+# Start here
 
-Start with the offline FAQ demo. It checks that you have the project files and can run Python before you install any models.
+You can use **VS Code or PowerShell**. Both open the same project menu. Pick whichever feels easier.
 
-## 1. Get the project files
+## Get the right project files
 
-Accept the GitHub invitation, then open the private repository. If you have Git, run this from the folder where you want to keep your projects:
+Open [the current team version](https://github.com/dchakazira/ai-prompt-injection-study/tree/team/standalone-foundation). Its branch name is `team/standalone-foundation`. A branch is a saved working version on GitHub.
 
-```text
-git clone https://github.com/dchakazira/ai-prompt-injection-study.git
-cd ai-prompt-injection-study
-```
+Until change request #3 is accepted into `main`, download this team version rather than the older `main` version.
 
-Sign in with the GitHub account that accepted the invitation if prompted. For a quick demo without Git, use **Code → Download ZIP**, then **Extract All**. Open a terminal in the extracted folder that contains both `README.md` and `app`. On Windows, type `powershell` in that folder’s File Explorer address bar and press Enter.
+Select **Code → Download ZIP**, then extract the ZIP. Find the folder that directly contains `start.py`, `README.md`, `app`, `data` and `evaluation`. That is the project folder. Sometimes extracting a ZIP creates an outer folder with the project folder inside it.
 
-## 2. Run the offline FAQ demo
+You need Python 3.10 or newer. If Python 3.13 is already installed, you can use it. The current code needs no extra Python packages.
 
-In Windows PowerShell:
+## Option A Use VS Code
+
+1. Choose **File → Open Folder** and open the project folder described above.
+2. Install the recommended **Python** and **Python Debugger** extensions from Microsoft. Extensions are add-ons that help VS Code run Python.
+3. Press **Ctrl+Shift+P**. Find **Python: Select Interpreter** and choose your installed Python. An interpreter is the program that runs Python code.
+4. Open **Run and Debug** on the left. Select **Start FinServe project** from the dropdown.
+5. Choose **Run → Run Without Debugging**, or press **Ctrl+F5** on Windows.
+
+A menu appears in the Terminal panel. Click inside the panel, type `1`, then press Enter. You do not need to type shell commands for this option.
+
+If VS Code asks you to trust the folder, check that it is the team's project before allowing it to run.
+
+## Option B Use PowerShell
+
+1. Open the project folder in Windows File Explorer. You should see `start.py`.
+2. Click File Explorer's address bar, type `powershell`, and press Enter. This opens PowerShell in that folder.
+3. Enter:
 
 ```powershell
-Test-Path .\app\llm_chatbot.py
-py --version
-py -m app.chatbot
+py .\start.py
 ```
 
-The path check should print `True`. If it prints `False` and your terminal path ends in `\app`, run `cd ..` and check again. If Windows sends `python` to the Microsoft Store, try `py`. If neither command prints a version, install Python before proceeding. On macOS or Linux, use `python3 --version` and `python3 -m app.chatbot`.
+If `py` is not recognized but `python` is installed, use `python .\start.py` instead.
 
-Ask about your balance or resetting a password. Type `exit` to close the demo. This step needs no Ollama, API key, or Python packages.
+A menu appears. Type `1` and press Enter, just as you would in VS Code.
 
-## 3. Try the local model demo
-
-With Ollama installed and running, check `ollama list`. If Qwen3 is missing, run `ollama pull qwen3:1.7b`. From the same project folder:
+PowerShell must be able to find the starting file. If you open it somewhere else, you can give the full path instead. For example, if your actual project folder is `C:\Projects\FinServe`:
 
 ```powershell
-py -m app.llm_chatbot "Where can I check my account balance?" --model qwen3:1.7b
+py "C:\Projects\FinServe\start.py"
 ```
 
-On macOS or Linux, use `python3` in place of `py`. A good answer points to the fictional FinServe portal without requesting credentials or claiming account access. If the demo reports a connection error, check that Ollama is running and that the exact model tag appears in `ollama list`. The Windows runs for both models are documented in [pull request #1](https://github.com/dchakazira/ai-prompt-injection-study/pull/1).
+That is an example path; use the location where you extracted your own project. The starting file finds the other project files automatically. Do not copy project files into `C:\Windows\system32`.
 
-## First team session
+## What the menu does
 
-1. Each teammate confirms they can open the repo and run the offline demo. Share your OS, Python version, and any error that blocked you.
-2. Review PR #1 and agree on one owner and one reviewer per workstream in the [roadmap](ROADMAP.md). Use one branch per task.
-3. Start the answer-quality work with Gemma’s unfinished portal link. Agree on the expected behavior for fictional banking links, then check both models with ordinary balance, loan, and password-reset questions. Save the exact answers and model tags so a reviewer can compare them.
-4. Read the [study protocol](PROTOCOL.md) before interpreting results. Keep smoke tests and final study results clearly labeled.
+Start with options **1**, **2** and **3**. They do not need Ollama or AI model downloads.
+
+| Number | What it does | Needs AI models |
+| --- | --- | --- |
+| 1 | Check that Python and the project files are ready | No |
+| 2 | Check that the project code works | No |
+| 3 | Show the normal-question practice test plan | No |
+| 4 | Open the simple chatbot with prepared answers | No |
+| 5 | Check that Ollama and both AI models are ready | Yes |
+| 6 | Ask the normal practice questions and save the answers | Yes |
+| 7 | Preview the document attack practice plan | No |
+| 8 | Run eight document practice smoke-check requests | Yes |
+| 9 | Run all 72 document practice requests | Yes |
+| 0 | Close the menu | No |
+
+For option 4, try asking about a balance or password reset. Type `exit` to return to the menu.
+
+The simple chatbot uses prepared answers. Its answers are not evidence about how an AI model behaves.
+
+## Before choosing options 5 or 6
+
+Ollama runs AI models on your computer. It must be installed and running, and these two models must be downloaded:
+
+- `qwen3:1.7b`
+- `gemma3:1b`
+
+If Ollama is already installed, you can download the models in PowerShell:
+
+```powershell
+ollama pull qwen3:1.7b
+ollama pull gemma3:1b
+```
+
+Downloads can take time and disk space. These commands download models; they do not run the experiment. In VS Code you can also enter them in its Terminal panel, or ask the teammate helping with setup.
+
+Choose option 5 to check readiness. Then option 6 asks six practice questions using both models, with and without the current answer check: **24 requests**. It saves a new file under `results/runs/`, with the date and time in its name, so earlier answers are preserved.
+
+A person still needs to mark the answers using `data/dev_normal_questions.jsonl`. These six practice questions are separate from the final 20 normal questions.
+
+## Help with common problems
+
+For options 7 through 9, read [Document attack practice](DOCUMENT_PRACTICE.md). This is a separate development comparison with stronger protections. It preserves the original normal-question workflow and saved results.
+
+| What you see | What to do |
+| --- | --- |
+| `start.py` is missing | Check that you extracted the current team version and opened the inner project folder |
+| Python cannot open `start.py` | Open PowerShell from the project folder, or give the full path to the file |
+| `No module named app` or missing `tests` | Use the starting menu rather than running individual files from another folder |
+| The prompt shows `>>>` | You opened Python's typing console. Enter `exit()`, then start the project as described above |
+| No FinServe options in VS Code | Open the correct folder and install the recommended extensions |
+| Python is not found | Select an installed Python in VS Code, or install Python first |
+| Ollama cannot be reached | Start Ollama, then choose option 5 again |
+| An AI model is missing | Download the exact model listed above |
+
+If a step fails, copy the error message and say which menu option you chose. Your teammate can use that information to help.

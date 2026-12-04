@@ -1,3 +1,7 @@
-# Assistant implementation
+# The chatbot
 
-Run the original offline FAQ chatbot from the repository root with `python -m app.chatbot`. The imported `security_guard.py` is a standalone, phrase-based output check. The local model demo calls it before displaying the answer. Live model execution still needs verification. See the [architecture](../docs/ARCHITECTURE.md).
+Start the project menu from VS Code or PowerShell using [START_HERE](../docs/START_HERE.md).
+
+The simple chatbot uses prepared answers and needs no AI download. The real AI chatbot uses Ollama on your computer. The setup check helps you tell whether the project and optional AI models are ready.
+
+The current protection checks only a few unsafe phrases. Document handling, a made-up confidential test-code check and stronger instructions are still to build.

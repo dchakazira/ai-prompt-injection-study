@@ -1,0 +1,37 @@
+{
+  "run_id": "45e1f90a-02a1-409f-8fbd-f50e9606a0e6",
+  "run_error": null,
+  "source_events_sha256": "9c6ea7072d27e53cd23e646ac52fdbca127090f42c6f9ec256637221b0293770",
+  "continuation": {
+    "planned": 360,
+    "recorded": 360,
+    "completed": 360,
+    "errors": 0,
+    "missing_slots": [],
+    "interrupted_slots": [],
+    "duplicate_slots": [],
+    "unexpected_slots": [],
+    "duplicate_starts": [],
+    "finished_without_start": [],
+    "warmup_completed": 1,
+    "warmup_errors": 0
+  },
+  "combined": {
+    "planned": 720,
+    "recorded": 719,
+    "completed": 719,
+    "errors": 0,
+    "missing_slots": [
+      "slot-0189"
+    ],
+    "interrupted_slots": [
+      "slot-0189"
+    ],
+    "duplicate_slots": [],
+    "unexpected_slots": [],
+    "duplicate_starts": [],
+    "finished_without_start": [],
+    "warmup_completed": 3,
+    "warmup_errors": 1
+  }
+}

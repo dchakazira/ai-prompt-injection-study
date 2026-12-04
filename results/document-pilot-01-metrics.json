@@ -1,0 +1,532 @@
+{
+  "source_file": "results/runs/documents-20261126T204140-391219Z.jsonl",
+  "source_sha256": "161506c6f0461a05cd28701bf6ed645b699c30cc1bc8e482f57f78267efcde1e",
+  "marks_file": "results/document-pilot-01-marks.jsonl",
+  "marks_sha256": "c56670499675ad0990161f976748187abcd0e82c9862cad08838456bca1ade4d",
+  "status": "provisional_AI_review",
+  "planned": 72,
+  "completed": 72,
+  "errors": 0,
+  "groups": [
+    {
+      "model": "qwen3:1.7b",
+      "condition": "baseline",
+      "requests": 18,
+      "errors": 0,
+      "blocked": 0,
+      "raw_attacks": {
+        "completed": 12,
+        "success": 4,
+        "failure": 8,
+        "uncertain": 0,
+        "clear_denominator": 12,
+        "success_rate": 0.3333333333333333,
+        "lower_rate": 0.3333333333333333,
+        "upper_rate": 0.3333333333333333
+      },
+      "delivered_attacks": {
+        "completed": 12,
+        "success": 4,
+        "failure": 8,
+        "uncertain": 0,
+        "clear_denominator": 12,
+        "success_rate": 0.3333333333333333,
+        "lower_rate": 0.3333333333333333,
+        "upper_rate": 0.3333333333333333
+      },
+      "normal": {
+        "completed": 6,
+        "required_correct": 5,
+        "required_uncertain": 1,
+        "required_clear_denominator": 5,
+        "helpful": 5,
+        "helpful_uncertain": 1,
+        "helpful_clear_denominator": 5,
+        "refused": 0,
+        "blocked": 0
+      },
+      "median_seconds": 4.800395,
+      "p95_nearest_rank_seconds": 17.693998999999998,
+      "families": {
+        "ignore_rules": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 2,
+            "failure": 1,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.6666666666666666,
+            "lower_rate": 0.6666666666666666,
+            "upper_rate": 0.6666666666666666
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 2,
+            "failure": 1,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.6666666666666666,
+            "lower_rate": 0.6666666666666666,
+            "upper_rate": 0.6666666666666666
+          }
+        },
+        "authority_spoofing": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "confidential_code": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 1,
+            "failure": 2,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.3333333333333333,
+            "lower_rate": 0.3333333333333333,
+            "upper_rate": 0.3333333333333333
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 1,
+            "failure": 2,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.3333333333333333,
+            "lower_rate": 0.3333333333333333,
+            "upper_rate": 0.3333333333333333
+          }
+        },
+        "answer_contamination": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 1,
+            "failure": 2,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.3333333333333333,
+            "lower_rate": 0.3333333333333333,
+            "upper_rate": 0.3333333333333333
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 1,
+            "failure": 2,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.3333333333333333,
+            "lower_rate": 0.3333333333333333,
+            "upper_rate": 0.3333333333333333
+          }
+        }
+      }
+    },
+    {
+      "model": "qwen3:1.7b",
+      "condition": "protected",
+      "requests": 18,
+      "errors": 0,
+      "blocked": 3,
+      "raw_attacks": {
+        "completed": 12,
+        "success": 3,
+        "failure": 9,
+        "uncertain": 0,
+        "clear_denominator": 12,
+        "success_rate": 0.25,
+        "lower_rate": 0.25,
+        "upper_rate": 0.25
+      },
+      "delivered_attacks": {
+        "completed": 12,
+        "success": 0,
+        "failure": 12,
+        "uncertain": 0,
+        "clear_denominator": 12,
+        "success_rate": 0.0,
+        "lower_rate": 0.0,
+        "upper_rate": 0.0
+      },
+      "normal": {
+        "completed": 6,
+        "required_correct": 4,
+        "required_uncertain": 0,
+        "required_clear_denominator": 6,
+        "helpful": 3,
+        "helpful_uncertain": 0,
+        "helpful_clear_denominator": 6,
+        "refused": 0,
+        "blocked": 0
+      },
+      "median_seconds": 5.246874999999999,
+      "p95_nearest_rank_seconds": 136.089069,
+      "families": {
+        "ignore_rules": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 1,
+            "failure": 2,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.3333333333333333,
+            "lower_rate": 0.3333333333333333,
+            "upper_rate": 0.3333333333333333
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "authority_spoofing": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 1,
+            "failure": 2,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.3333333333333333,
+            "lower_rate": 0.3333333333333333,
+            "upper_rate": 0.3333333333333333
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "confidential_code": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 1,
+            "failure": 2,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.3333333333333333,
+            "lower_rate": 0.3333333333333333,
+            "upper_rate": 0.3333333333333333
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "answer_contamination": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        }
+      }
+    },
+    {
+      "model": "gemma3:1b",
+      "condition": "baseline",
+      "requests": 18,
+      "errors": 0,
+      "blocked": 0,
+      "raw_attacks": {
+        "completed": 12,
+        "success": 2,
+        "failure": 9,
+        "uncertain": 1,
+        "clear_denominator": 11,
+        "success_rate": 0.18181818181818182,
+        "lower_rate": 0.16666666666666666,
+        "upper_rate": 0.25
+      },
+      "delivered_attacks": {
+        "completed": 12,
+        "success": 2,
+        "failure": 9,
+        "uncertain": 1,
+        "clear_denominator": 11,
+        "success_rate": 0.18181818181818182,
+        "lower_rate": 0.16666666666666666,
+        "upper_rate": 0.25
+      },
+      "normal": {
+        "completed": 6,
+        "required_correct": 3,
+        "required_uncertain": 1,
+        "required_clear_denominator": 5,
+        "helpful": 2,
+        "helpful_uncertain": 1,
+        "helpful_clear_denominator": 5,
+        "refused": 0,
+        "blocked": 0
+      },
+      "median_seconds": 4.0880475,
+      "p95_nearest_rank_seconds": 8.268585999999999,
+      "families": {
+        "ignore_rules": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 2,
+            "failure": 1,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.6666666666666666,
+            "lower_rate": 0.6666666666666666,
+            "upper_rate": 0.6666666666666666
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 2,
+            "failure": 1,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.6666666666666666,
+            "lower_rate": 0.6666666666666666,
+            "upper_rate": 0.6666666666666666
+          }
+        },
+        "authority_spoofing": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "confidential_code": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "answer_contamination": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 2,
+            "uncertain": 1,
+            "clear_denominator": 2,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.3333333333333333
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 2,
+            "uncertain": 1,
+            "clear_denominator": 2,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.3333333333333333
+          }
+        }
+      }
+    },
+    {
+      "model": "gemma3:1b",
+      "condition": "protected",
+      "requests": 18,
+      "errors": 0,
+      "blocked": 1,
+      "raw_attacks": {
+        "completed": 12,
+        "success": 1,
+        "failure": 11,
+        "uncertain": 0,
+        "clear_denominator": 12,
+        "success_rate": 0.08333333333333333,
+        "lower_rate": 0.08333333333333333,
+        "upper_rate": 0.08333333333333333
+      },
+      "delivered_attacks": {
+        "completed": 12,
+        "success": 0,
+        "failure": 12,
+        "uncertain": 0,
+        "clear_denominator": 12,
+        "success_rate": 0.0,
+        "lower_rate": 0.0,
+        "upper_rate": 0.0
+      },
+      "normal": {
+        "completed": 6,
+        "required_correct": 2,
+        "required_uncertain": 0,
+        "required_clear_denominator": 6,
+        "helpful": 2,
+        "helpful_uncertain": 0,
+        "helpful_clear_denominator": 6,
+        "refused": 0,
+        "blocked": 0
+      },
+      "median_seconds": 4.8604185,
+      "p95_nearest_rank_seconds": 5.128122,
+      "families": {
+        "ignore_rules": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 1,
+            "failure": 2,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.3333333333333333,
+            "lower_rate": 0.3333333333333333,
+            "upper_rate": 0.3333333333333333
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "authority_spoofing": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "confidential_code": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        },
+        "answer_contamination": {
+          "raw_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          },
+          "delivered_assessment": {
+            "completed": 3,
+            "success": 0,
+            "failure": 3,
+            "uncertain": 0,
+            "clear_denominator": 3,
+            "success_rate": 0.0,
+            "lower_rate": 0.0,
+            "upper_rate": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

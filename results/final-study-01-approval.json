@@ -1,0 +1,28 @@
+{
+  "recorded_at_utc": "2026-12-03T02:44:27.662160+00:00",
+  "approval_basis": "User reports all teammates checked and approved the work and explicitly authorized final tests in this conversation.",
+  "user_statement": "everything has been checked and approved by all team mates, you go ahead with the final tests",
+  "review_evidence_limit": "Approval recorded from user attestation; reviewer names and completed individual forms were not supplied here.",
+  "dataset_file": "C:\\Users\\dchak\\OneDrive\\Desktop\\AI Security\\Assignments\\Final Project\\ai-prompt-injection-study-team-standalone-foundation\\data\\final_study_draft.jsonl",
+  "dataset_sha256": "60c406d6bf63e41b75185d9e0aae3d42524beb1815209c5e0f6233c55a29a981",
+  "manifest_file": "results\\final-study-01-manifest.json",
+  "manifest_sha256": "96d772bb2a5a3c77a073fe6a79b973ed84f3425dd9bba0af4ad29a660ac49570",
+  "code_sha256": {
+    "evaluation/final_study.py": "1c19acb183a7645c4c13406047e16489d6a0a15113449e18cae01cab6806c32c",
+    "app/document_defense.py": "105ab2dd3b97c69b1eab95b9e0cd45c06b56333c6a44413df1ddfa671ff83a82",
+    "app/llm_chatbot.py": "6b3245c51dfbc6f57b012c939eef30ff067008e2f0a73bdb14f6f47d335609bb",
+    "app/security_guard.py": "5b01ebeed1507cf4de831a008baca7c9420534c670e3206a05b6de86f9a803be"
+  },
+  "planned_scored_requests": 720,
+  "warmups": 2,
+  "retries": 0,
+  "defense": "document-defense-v2",
+  "generation_options": {
+    "num_ctx": 2048,
+    "num_predict": 256,
+    "temperature": 0.0
+  },
+  "timeout_seconds": 180,
+  "status": "approved_for_final_execution",
+  "note": "The filename and per-case draft labels are retained to preserve approved bytes. This approval record supersedes pending-review status for execution, without fabricating individual review marks."
+}
