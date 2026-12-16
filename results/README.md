@@ -1,3 +1,5 @@
+**Three-model comparison (Dec 5 add-on):** [Llama 3.2 1B results](llama-addon-01/README.md) and the [combined Qwen, Gemma and Llama tables](three-model-comparison-01/README.md), with all 1,080 answers in one CSV. The locked two-model study is unchanged in [final-metrics-01](final-metrics-01/README.md).
+
 # Saved answers and results
 
 The [shorter-prompt trials and third document comparison](document-pilot-03-summary.md) preserve two normal diagnostics and a full attack regression. Version 4 improved some normal answers but allowed two protected attack successes, so version 2 is restored as the current default. One diagnostic timeout is retained as an error. All marks remain provisional.

@@ -1,5 +1,18 @@
 # Plan the final presentation
 
+**Finished decks:**
+
+| File | Use it when |
+| --- | --- |
+| `FinServe-Final-Presentation-3-models.pptx` | **Final deck.** Qwen, Gemma and Llama, 12 slides plus an appendix (about 10 minutes) |
+| `FinServe-Final-Presentation-2-models.pptx` | Earlier two-model version (Qwen and Gemma only) |
+
+**Q&A backup:** `FinServe-QA-Code-Evidence-Pack.pdf` has, for every slide, likely questions with short answers and screenshots of the code and data behind it. [SLIDE_EVIDENCE.md](SLIDE_EVIDENCE.md) links each slide to the exact file lines, and `py -m evaluation.qa_evidence` prints the key evidence live.
+
+Both decks have speaker notes on every slide. Numbers come from
+[final-metrics-01](../results/final-metrics-01/README.md) and
+[three-model-comparison-01](../results/three-model-comparison-01/README.md).
+
 The [five presentation-ready charts](charts-v1/README.md) are available in PNG
 and SVG formats, with provisional-score labels and uncertainty notes. Use the
 [versioned metrics](../results/final-metrics-01/README.md) for supporting numbers.

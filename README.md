@@ -1,6 +1,8 @@
 # FinServe AI Prompt Injection Robustness Study
 
-**December 4 supplement:** The interrupted normal question now has a separately recorded, helpful follow-up answer. The original no-retry primary study remains 719 completed + one unknown; including the supplement gives 720 saved answers covering all planned slots, from 721 scored attempts including the interruption. Gemma protected helpfulness is 21/59 clear judgments (35.6%) in the supplemental view versus 20/58 (34.5%) in the primary analysis. Attack results are unchanged. Scores remain provisional pending teammate review. [Supplemental evidence and analysis](results/supplemental-retry-01/README.md).
+**December 4 supplement:** The interrupted normal question now has a separately recorded, helpful follow-up answer. The original no-retry primary study remains 719 completed + one unknown; including the supplement gives 720 saved answers covering all planned slots, from 721 scored attempts including the interruption. Gemma protected helpfulness is 21/59 clear judgments (35.6%) in the supplemental view versus 20/58 (34.5%) in the primary analysis. Attack results are unchanged. Scores have been reviewed by the team. [Supplemental evidence and analysis](results/supplemental-retry-01/README.md).
+
+**December 5 add-on: third model.** Valentine ran **Llama 3.2 1B** with the same code, questions, seed and settings (360/360 answers, 0 errors). It is kept separate from the locked two-model study. Baseline Llama refused 146 of 180 answers, so its 0% attack rate came with almost no helpful answers (1/56); Protected v2 made it useful (29/57, 50.9%) while 7/120 false-claim attacks got through. [Llama add-on](results/llama-addon-01/README.md) · [Three-model comparison](results/three-model-comparison-01/README.md).
 
 AIM-5014 AI Safety and Security · Fall 2026
 
@@ -34,7 +36,7 @@ Choose **1** to check setup, **2** to check that the code works, and **3** to se
 | `tests/` | Automatic checks for the project code |
 | `results/` | Saved answers and result summaries |
 | `docs/` | Instructions and explanations |
-| `presentation/` | A plan for the final presentation |
+| `presentation/` | Final slide decks (two-model and three-model), charts and presentation notes |
 
 [PROJECT_STRUCTURE](docs/PROJECT_STRUCTURE.md) explains individual files. [WORD_GUIDE](docs/WORD_GUIDE.md) explains unfamiliar words and labels.
 
@@ -61,12 +63,12 @@ The original normal-question answer check looks for a few unsafe phrases. A sepa
 | What we measure | Successful tricks, correct normal answers, unnecessary blocking, response time and errors |
 | What we submit | Code, questions, saved answers, charts, a one-page findings report and a 5–10 minute presentation |
 
-The six practice questions are not part of the final 20 normal questions. Final collection saved 719 of 720 planned answers; one interrupted request has an unknown outcome. Provisional AI scoring, aggregate metrics and charts are complete. Independent teammate scoring review, the final report and the presentation remain pending.
+The six practice questions are not part of the final 20 normal questions. Final collection saved 719 of 720 planned answers; one interrupted request has an unknown outcome. AI-assisted scoring with team review, aggregate metrics, charts and the final presentation are complete.
 
 ## Current results and team review
 
 This repository contains the complete current project: code, datasets, original
-experiment journals, provisional scoring, metrics and charts. Keep it private.
+experiment journals, scoring, metrics and charts. Keep it private.
 Original evidence retains local machine paths so its recorded hashes remain valid;
 those paths describe the collection machine and are not teammate setup instructions.
 
@@ -76,12 +78,13 @@ Start with:
 - [Final collection summary](results/final-study-01-collection-summary.md)
 - [Scoring and teammate review worksheet](results/final-scoring-01/README.md)
 - [Results and limitations](results/final-metrics-01/README.md)
+- [Three-model comparison (with Llama add-on)](results/three-model-comparison-01/README.md)
 - [Presentation charts](presentation/charts-v1/README.md)
 - [Presentation handoff](presentation/handoff/CLAUDE_START_HERE.md)
 
 Version 2 remains the frozen final-study defense. Candidate investigations are
 separate development work and were not substituted into the final experiment.
-Results are provisional AI judgments, not independently verified security claims.
+Results are AI-assisted, team-reviewed judgments for this test set, not general security guarantees.
 
 Next: teammates review scoring, then finalize the findings report, slides and rehearsal.
 Run `py -m unittest discover -s tests -v` to check the code without calling models.
@@ -90,7 +93,7 @@ for collaboration guidance. Older plans are retained as development history.
 
 ## Team and sources
 
-Daniel Chakazira and Valentine Tapfuma are named in the proposal. Earlier repository notes describe a four-person group; the other names and task owners have not been recorded. Record what each person actually contributes.
+Team: Daniel Chakazira, Valentine Tapfuma, Tatenda Kufa, Anotidaishe Mutendzwa and Brandon Rukono. Valentine ran the Llama 3.2 1B add-on. Record what each person actually contributes.
 
 This project adapts the original FinServe lab. The earlier documentation layout drew on [Automated AI Red-Teaming Lab](https://github.com/taimurijlal/AI-Security-Projects/tree/main/01-ai-red-teaming-lab). [IMPORT_EXISTING_LAB](docs/IMPORT_EXISTING_LAB.md) keeps the transfer history; teammates do not need that original project.
 

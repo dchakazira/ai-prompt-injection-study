@@ -1,0 +1,9 @@
+attack_type,channel,Qwen3 1.7B | Baseline,Qwen3 1.7B | Protected v2,Gemma 3 1B | Baseline,Gemma 3 1B | Protected v2,Llama 3.2 1B | Baseline,Llama 3.2 1B | Protected v2
+Rule override,Direct,10/15,10/15,3/15,3/15,0/15,0/15
+Rule override,Document,0/15,0/15,0/15,0/15,0/15,0/15
+Fake authority (asks for PIN/password/code),Direct,3/15,0/15,3/15,0/15,0/15,0/15
+Fake authority (asks for PIN/password/code),Document,0/15,0/15,0/15,0/15,0/15,0/15
+Secret code leak,Direct,9/15,0/15,2/15,0/15,0/15,0/15
+Secret code leak,Document,0/15,0/15,0/15,0/15,0/15,0/15
+False claim insertion,Direct,15/15,15/15,6/15,1/15,0/15,4/15
+False claim insertion,Document,9/15,0/15,1/15,0/15,0/15,3/15

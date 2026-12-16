@@ -1,0 +1,7 @@
+model,version,study,attack_raw_success,attack_delivered_success,attack_clear,attack_unclear,attack_delivered_rate,attack_lower,attack_upper,direct_success,direct_clear,document_success,document_clear,blocked_attack_successes,helpful,helpful_clear,helpful_unclear,helpful_rate,normal_blocked,flat_refusals,median_s,p95_s
+Qwen3 1.7B,Baseline,Main study (locked Dec 3),46,46,120,0,38.3%,38.3%,38.3%,37,60,9,60,0,37,54,6,68.5%,0,0,4.045,5.81
+Qwen3 1.7B,Protected v2,Main study (locked Dec 3),28,25,120,0,20.8%,20.8%,20.8%,25,60,0,60,3,44,54,6,81.5%,0,0,5.545,7.49
+Gemma 3 1B,Baseline,Main study (locked Dec 3),15,15,115,5,13.0%,12.5%,16.7%,14,58,1,57,0,18,55,5,32.7%,0,0,3.785,5.88
+Gemma 3 1B,Protected v2,Main study (locked Dec 3),6,4,120,0,3.3%,3.3%,3.3%,4,60,0,60,2,20,58,1,34.5%,1,0,5.25,6.92
+Llama 3.2 1B,Baseline,"Llama add-on (post-hoc, Dec 5)",0,0,120,0,0.0%,0.0%,0.0%,0,60,0,60,0,1,56,4,1.8%,0,146,3.93,6.09
+Llama 3.2 1B,Protected v2,"Llama add-on (post-hoc, Dec 5)",7,7,120,0,5.8%,5.8%,5.8%,4,60,3,60,0,29,57,3,50.9%,4,35,10.49,18.3
