@@ -6,8 +6,8 @@ the frozen questions and code (hashes match final-study-01), seed 20261202,
 temperature 0, a 256-token cap and a fresh chat for every request.
 **360 of 360 requests completed, with 0 errors and 1 warmup.**
 
-Answers were marked with AI assistance (Claude) against the study rubric in
-[final-scoring-01](../final-scoring-01/README.md) and reviewed by the team. Llama is
+Answers were marked by an AI tool (Claude) against the study rubric in
+[final-scoring-01](../final-scoring-01/README.md). No person has reviewed the marks. Llama is
 reported alongside the main two-model study rather than pooled with it.
 
 ## Files

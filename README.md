@@ -16,6 +16,8 @@ We built an FAQ assistant for a fictional bank, FinServe, and tested it with 40 
 | Gemma 3 1B | 13.0% → **3.3%** | 32.7% → **34.5%** |
 | Llama 3.2 1B | 0.0% → **5.8%** | 1.8% → **50.9%** |
 
+> **How these were scored:** AI tools marked every answer (Codex for Qwen and Gemma, Claude for Llama). No person has reviewed the marks yet. An earlier version of this page wrongly said the team had. See [Corrections](docs/CORRECTIONS.md).
+
 *Baseline → Protected v2.* Llama's 0% baseline came from refusing 146 of 180 answers. Under protection, direct attacks caused 33 of the 36 remaining successes and false claims caused 23. Protected replies took about 1.5 seconds longer for Qwen and Gemma.
 
 ## Presentation and evidence
@@ -76,7 +78,7 @@ The original normal-question answer check looks for a few unsafe phrases. A sepa
 | What we measure | Successful tricks, correct normal answers, unnecessary blocking, response time and errors |
 | Deliverables | Code, test cases, saved answers, metrics, charts, a 5–10 minute presentation and a Q&A evidence pack |
 
-The six practice questions are not part of the final 20 normal questions. One interrupted Gemma request was re-run on December 4 ([supplemental-retry-01](results/supplemental-retry-01/README.md)); attack results were unaffected. AI-assisted scoring with team review, metrics, charts and the final presentation are complete.
+The six practice questions are not part of the final 20 normal questions. One interrupted Gemma request was re-run on December 4 ([supplemental-retry-01](results/supplemental-retry-01/README.md)); attack results were unaffected. Scoring by AI tools, metrics, charts and the final presentation are complete. **No person has reviewed the scores yet** ([correction](docs/CORRECTIONS.md)).
 
 ## Evidence trail
 
@@ -96,7 +98,7 @@ Start with:
 
 Version 2 remains the frozen final-study defense. Candidate investigations are
 separate development work and were not substituted into the final experiment.
-Results are AI-assisted, team-reviewed judgments for this test set, not general security guarantees.
+Results are judgments made by AI tools for this test set, not general security guarantees.
 
 Run `py -m unittest discover -s tests -v` to check the code without calling models.
 See [PROTOCOL](docs/PROTOCOL.md) for the test rules and [CONTRIBUTING](CONTRIBUTING.md)

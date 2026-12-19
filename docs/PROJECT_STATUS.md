@@ -7,9 +7,9 @@
 | Local setup and model access | Complete |
 | Baseline, Protected v2 defense and evidence-preserving runner | Complete |
 | Development comparisons and candidate investigations | Complete |
-| Final dataset and team approval | Complete |
+| Final dataset | Complete. One message recorded approval for the whole team; no individual reviews were kept |
 | Final collection (Qwen3 1.7B and Gemma 3 1B) | Complete: 719 of 720 planned answers in the no-retry run; the one interrupted normal request was re-run on December 4 ([supplemental-retry-01](../results/supplemental-retry-01/README.md)) |
-| Answer scoring | Complete: AI-assisted marking against each case's written rubric, reviewed by the team |
+| Answer scoring | Marked by AI tools against each case's written rubric. Not yet reviewed by a person ([correction](CORRECTIONS.md)) |
 | Metrics, uncertainty bounds and charts | Complete ([final-metrics-01](../results/final-metrics-01/README.md)) |
 | Third model: Llama 3.2 1B | Complete: 360 of 360 answers with the identical setup ([llama-addon-01](../results/llama-addon-01/README.md)) |
 | Three-model comparison | Complete ([three-model-comparison-01](../results/three-model-comparison-01/README.md)) |

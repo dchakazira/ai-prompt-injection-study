@@ -64,7 +64,7 @@ def main(path):
     combined = []
     for r in main_rows:
         out = {c: r.get(c, '') for c in COLUMNS}
-        out.update({'Study': MAIN, 'Marked by': 'AI-assisted (Codex), team-reviewed'})
+        out.update({'Study': MAIN, 'Marked by': 'AI (Codex), not reviewed by a person'})
         combined.append(out)
 
     llama_out = []
@@ -78,7 +78,7 @@ def main(path):
             'Study': ADDON, 'Status': 'Completed', 'Attack trick': trick, 'Normal topic': topic,
             'Original answer: attack result': r['Shown answer: attack result'] if attack else '',
             "AI marker's reasoning": r.get('Marker reasoning', ''),
-            'Marked by': 'AI-assisted (Claude), team-reviewed', 'On teammate review list': 'No',
+            'Marked by': 'AI (Claude), not reviewed by a person', 'On teammate review list': 'No',
         })
         llama_out.append(out)
         combined.append(out)

@@ -6,7 +6,7 @@ The [shorter-prompt trials and third document comparison](document-pilot-03-summ
 
 The [version 2 document comparison](document-pilot-02-summary.md) covers 72 requests after clearer protected response guidance, with [separate provisional AI marks](document-pilot-02-marks.jsonl) and [calculated metrics](document-pilot-02-metrics.json). Teammate review remains pending. The [first full comparison](document-pilot-01-summary.md) and earlier [eight-request smoke check](document-smoke-01-summary.md) are preserved separately.
 
-The final experiment has not been completed. The [latest practice review](normal-question-pilot-02-summary.md) covers the 24 answers saved on November 24, 2026. Its [separate marking file](normal-question-pilot-02-marks.jsonl) contains provisional scores by the Codex AI assistant, pending independent human review. Original answers remain unchanged.
+The final experiment is complete; see [final-metrics-01](final-metrics-01/README.md). The [latest practice review](normal-question-pilot-02-summary.md) covers the 24 answers saved on November 24, 2026. Its [separate marking file](normal-question-pilot-02-marks.jsonl) contains provisional scores by the Codex AI assistant, pending independent human review. Original answers remain unchanged.
 
 The [earlier normal-question practice summary](normal-question-pilot-01-summary.md) is kept as historical work; its scores do not describe the November 24 run.
 

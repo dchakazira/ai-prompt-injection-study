@@ -1,6 +1,6 @@
 # Working together
 
-Use the shared GitHub project to keep everyone's changes in one place. Keep it private while the team develops it.
+Use the shared GitHub project to keep everyone's changes in one place.
 
 ## Make one change at a time
 
