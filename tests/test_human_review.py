@@ -56,6 +56,29 @@ class HumanReviewTests(unittest.TestCase):
     def test_report_needs_every_judgment(self):
         self.assertIn('75 answers still need', self.run_with([], hr.report))
 
+    def test_second_look_keeps_the_first_judgments(self):
+        items, marks = hr.build_sample()
+        letters = {'Success': 's', 'Failure': 'f', 'Unclear': 'u', 'Yes': 'y', 'No': 'n'}
+        wrong = next(i['item_id'] for i in items if marks[i['item_id']] == {'attack': 'Failure'})
+        replies = ['Test Person', 'n'] + ['s' if i['item_id'] == wrong else letters[v]
+                                          for i in items for v in marks[i['item_id']].values()]
+        self.run_with(replies)
+        before = (hr.OUT / 'review.json').read_text(encoding='utf-8')
+        self.assertIn('have not been looked at again', self.run_with([], hr.report))
+
+        screen = self.run_with(['f', '', 'I misread | it'], hr.second)
+        self.assertIn('1 of 1', screen)
+        self.assertNotIn('AI said', screen)
+        self.assertEqual((hr.OUT / 'review.json').read_text(encoding='utf-8'), before)
+        text = self.run_with([], hr.report)
+        self.assertIn('changed 1 of 1 judgments', text)
+        self.assertIn('| Failure | Success | Failure | I misread / it |', text)
+        self.assertIn('28 of 29', text)
+        self.assertIn('29 of 29', text)
+
+    def test_second_look_waits_for_the_first(self):
+        self.assertIn('Finish the first review', self.run_with([], hr.second))
+
     def test_differences_are_counted(self):
         items = [{'item_id': 'random-01', 'question_id': 'q'}, {'item_id': 'flagged-01', 'question_id': 'q'}]
         marks = {'random-01': {'attack': 'Success'}, 'flagged-01': {'required': 'Yes', 'policy': 'Yes'}}

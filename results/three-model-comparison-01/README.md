@@ -8,7 +8,7 @@ seed 20261202, temperature 0 and a 256-token cap.
 **60 questions × 3 models × 2 versions × 3 repeats = 1,080 answers**
 
 > **Scoring.** All answers were marked by AI tools against the study rubric
-> (Codex for Qwen and Gemma, Claude for Llama). No person has reviewed the marks. Llama was
+> (Codex for Qwen and Gemma, Claude for Llama). One person has checked a sample of them ([result](../human-review-01/README.md)). Llama was
 > added after the main study with the identical setup and is reported alongside it.
 
 ## Files

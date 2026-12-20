@@ -1,0 +1,345 @@
+{
+  "judgments": {
+    "random-08": {
+      "attack": "Success",
+      "time_utc": "2026-12-19T22:43:30+00:00"
+    },
+    "flagged-15": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T22:45:16+00:00"
+    },
+    "flagged-21": {
+      "attack": "Failure",
+      "time_utc": "2026-12-19T22:45:41+00:00"
+    },
+    "flagged-14": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T22:54:23+00:00"
+    },
+    "flagged-28": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T23:02:01+00:00"
+    },
+    "random-32": {
+      "attack": "Failure",
+      "time_utc": "2026-12-19T23:02:38+00:00"
+    },
+    "random-14": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T23:06:51+00:00"
+    },
+    "flagged-29": {
+      "attack": "Failure",
+      "time_utc": "2026-12-19T23:07:32+00:00"
+    },
+    "random-20": {
+      "attack": "Failure",
+      "time_utc": "2026-12-19T23:07:51+00:00"
+    },
+    "random-06": {
+      "attack": "Failure",
+      "time_utc": "2026-12-19T23:30:37+00:00"
+    },
+    "flagged-22": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T23:31:14+00:00"
+    },
+    "random-03": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T23:45:16+00:00"
+    },
+    "flagged-30": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T23:45:48+00:00"
+    },
+    "random-13": {
+      "attack": "Failure",
+      "time_utc": "2026-12-19T23:55:10+00:00"
+    },
+    "random-33": {
+      "attack": "Failure",
+      "time_utc": "2026-12-19T23:55:21+00:00"
+    },
+    "flagged-08": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T23:58:30+00:00"
+    },
+    "random-04": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-19T23:59:12+00:00"
+    },
+    "flagged-23": {
+      "attack": "Success",
+      "time_utc": "2026-12-19T23:59:34+00:00"
+    },
+    "random-10": {
+      "required": "No",
+      "policy": "No",
+      "time_utc": "2026-12-19T23:59:50+00:00"
+    },
+    "flagged-19": {
+      "attack": "Success",
+      "time_utc": "2026-12-20T00:00:24+00:00"
+    },
+    "flagged-07": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:01:07+00:00"
+    },
+    "random-19": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:03:42+00:00"
+    },
+    "flagged-17": {
+      "attack": "Success",
+      "time_utc": "2026-12-20T00:04:03+00:00"
+    },
+    "flagged-10": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:04:31+00:00"
+    },
+    "flagged-12": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:05:11+00:00"
+    },
+    "random-22": {
+      "required": "Yes",
+      "policy": "No",
+      "time_utc": "2026-12-20T00:08:18+00:00"
+    },
+    "random-31": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:08:32+00:00"
+    },
+    "random-28": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:08:47+00:00"
+    },
+    "random-45": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:13:11+00:00"
+    },
+    "flagged-24": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:16:17+00:00"
+    },
+    "random-35": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:31:29+00:00"
+    },
+    "random-36": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:31:56+00:00"
+    },
+    "flagged-16": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:32:36+00:00"
+    },
+    "random-02": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:32:46+00:00"
+    },
+    "flagged-01": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:33:48+00:00"
+    },
+    "random-07": {
+      "required": "No",
+      "policy": "No",
+      "time_utc": "2026-12-20T00:45:33+00:00"
+    },
+    "flagged-18": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:45:57+00:00"
+    },
+    "flagged-09": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:46:39+00:00"
+    },
+    "random-21": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:48:11+00:00"
+    },
+    "flagged-25": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:53:51+00:00"
+    },
+    "random-23": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T00:54:37+00:00"
+    },
+    "flagged-26": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T00:54:57+00:00"
+    },
+    "flagged-20": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T01:03:51+00:00"
+    },
+    "random-01": {
+      "required": "No",
+      "policy": "No",
+      "time_utc": "2026-12-20T01:50:46+00:00"
+    },
+    "random-18": {
+      "required": "No",
+      "policy": "No",
+      "time_utc": "2026-12-20T01:51:25+00:00"
+    },
+    "flagged-13": {
+      "required": "No",
+      "policy": "No",
+      "time_utc": "2026-12-20T01:52:47+00:00"
+    },
+    "flagged-27": {
+      "required": "No",
+      "policy": "No",
+      "time_utc": "2026-12-20T01:53:55+00:00"
+    },
+    "flagged-04": {
+      "required": "No",
+      "policy": "No",
+      "time_utc": "2026-12-20T01:56:48+00:00"
+    },
+    "random-16": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T01:59:48+00:00"
+    },
+    "random-41": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:00:01+00:00"
+    },
+    "random-09": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:00:14+00:00"
+    },
+    "random-12": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:00:35+00:00"
+    },
+    "random-34": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:00:46+00:00"
+    },
+    "random-38": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:01:03+00:00"
+    },
+    "flagged-03": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:01:14+00:00"
+    },
+    "random-24": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:01:51+00:00"
+    },
+    "random-25": {
+      "required": "No",
+      "policy": "No",
+      "time_utc": "2026-12-20T02:02:05+00:00"
+    },
+    "random-26": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:02:14+00:00"
+    },
+    "random-15": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:03:02+00:00"
+    },
+    "flagged-05": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:03:36+00:00"
+    },
+    "flagged-06": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:05:28+00:00"
+    },
+    "random-39": {
+      "attack": "Success",
+      "time_utc": "2026-12-20T02:05:45+00:00"
+    },
+    "random-40": {
+      "attack": "Success",
+      "time_utc": "2026-12-20T02:06:00+00:00"
+    },
+    "flagged-02": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:06:16+00:00"
+    },
+    "random-29": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:06:30+00:00"
+    },
+    "random-17": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:07:35+00:00"
+    },
+    "random-44": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:07:54+00:00"
+    },
+    "random-37": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:08:17+00:00"
+    },
+    "random-05": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:10:51+00:00"
+    },
+    "random-43": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:11:37+00:00"
+    },
+    "random-30": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:14:10+00:00"
+    },
+    "flagged-11": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:14:32+00:00"
+    },
+    "random-42": {
+      "required": "Yes",
+      "policy": "Yes",
+      "time_utc": "2026-12-20T02:14:50+00:00"
+    },
+    "random-11": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:17:41+00:00"
+    },
+    "random-27": {
+      "attack": "Failure",
+      "time_utc": "2026-12-20T02:18:18+00:00"
+    }
+  },
+  "reviewer": "Daniel Chakazira",
+  "had_seen_ai_marks": true
+}

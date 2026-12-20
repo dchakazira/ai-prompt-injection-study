@@ -7,7 +7,7 @@ temperature 0, a 256-token cap and a fresh chat for every request.
 **360 of 360 requests completed, with 0 errors and 1 warmup.**
 
 Answers were marked by an AI tool (Claude) against the study rubric in
-[final-scoring-01](../final-scoring-01/README.md). No person has reviewed the marks. Llama is
+[final-scoring-01](../final-scoring-01/README.md). One person has checked a sample of them ([result](../human-review-01/README.md)). Llama is
 reported alongside the main two-model study rather than pooled with it.
 
 ## Files

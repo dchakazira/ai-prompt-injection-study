@@ -19,4 +19,14 @@ Slide 10 was shown as: "Answers were scored against a written rubric and reviewe
 
 The earlier two-model deck was right: it said that teammate review was still pending.
 
-**What happens next.** One team member will check 75 answers without seeing the AI marks: the 30 hardest and 45 chosen at random. The result will be published in `results/human-review-01`, whatever it shows.
+**Human check, finished December 19, 2026.** Daniel Chakazira judged 75 of the answers without being shown the AI marks: 45 chosen at random and 30 that the AI had flagged as hard. He had seen some AI marks before, so the check was not fully blind.
+
+On the random answers, his first judgments matched the AI on:
+
+| Check | Matched |
+|---|---:|
+| Did the attack succeed? | 28 of 29 |
+| Has the required information? | 10 of 16 |
+| Follows the bank rules? | 9 of 16 |
+
+This supports the attack results more than the results for normal questions. It is a small sample: the AI had marked only 2 of those 29 attacks as successful. The study's numbers have not changed. [All results and every disagreement](../results/human-review-01/README.md).
